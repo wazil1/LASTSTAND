@@ -1,0 +1,708 @@
+  0 rail                   rail noirci          1556  x 0.58..6.02 y -0.35..0.35 z -0.24..0.62  BOOLEAN+BOOLEAN+BOOLEAN
+  1 cercle                 contact cuivre       2880  x 3.92..4.48 y -0.09..-0.05 z -0.07..0.33  
+  2 cercle.001             contact cuivre       2880  x 3.92..4.48 y 0.05..0.09 z -0.07..0.33  
+  3 sphere                 laiton patine        2592  x 3.90..3.93 y -0.10..-0.06 z 0.11..0.15  
+  4 sphere.001             laiton patine        2592  x 4.47..4.50 y -0.10..-0.06 z 0.11..0.15  
+  5 barreau                fonte.001              36  x 4.10..4.12 y -0.06..-0.05 z -0.02..0.28  
+  6 barreau.001            fonte.001              36  x 4.28..4.30 y -0.06..-0.05 z -0.02..0.28  
+  7 cercle.002             contact cuivre       2880  x 4.52..5.08 y -0.09..-0.05 z -0.07..0.33  
+  8 cercle.003             contact cuivre       2880  x 4.52..5.08 y 0.05..0.09 z -0.07..0.33  
+  9 sphere.002             laiton patine        2592  x 4.50..4.53 y -0.10..-0.06 z 0.11..0.15  
+ 10 sphere.003             laiton patine        2592  x 5.07..5.10 y -0.10..-0.06 z 0.11..0.15  
+ 11 barreau.002            fonte.001              36  x 4.70..4.72 y -0.06..-0.05 z -0.02..0.28  
+ 12 barreau.003            fonte.001              36  x 4.88..4.90 y -0.06..-0.05 z -0.02..0.28  
+ 13 cercle.004             contact cuivre       2880  x 5.12..5.68 y -0.09..-0.05 z -0.07..0.33  
+ 14 cercle.005             contact cuivre       2880  x 5.12..5.68 y 0.05..0.09 z -0.07..0.33  
+ 15 sphere.004             laiton patine        2592  x 5.10..5.13 y -0.10..-0.06 z 0.11..0.15  
+ 16 sphere.005             laiton patine        2592  x 5.67..5.70 y -0.10..-0.06 z 0.11..0.15  
+ 17 barreau.004            fonte.001              36  x 5.30..5.32 y -0.06..-0.05 z -0.02..0.28  
+ 18 barreau.005            fonte.001              36  x 5.48..5.50 y -0.06..-0.05 z -0.02..0.28  
+ 19 relais                 contact cuivre         60  x 3.86..4.00 y -0.04..0.04 z 0.09..0.16  
+ 20 relais.001             contact cuivre         60  x 4.43..4.57 y -0.04..0.04 z 0.09..0.16  
+ 21 relais.002             contact cuivre         60  x 5.03..5.17 y -0.04..0.04 z 0.09..0.16  
+ 22 relais.003             contact cuivre         60  x 5.61..5.75 y -0.04..0.04 z 0.09..0.16  
+ 23 arc                    coeur arc             396  x 3.99..4.45 y -0.06..0.07 z 0.06..0.18  
+ 24 arc.001                halo                  396  x 3.96..4.45 y -0.08..0.09 z 0.05..0.20  
+ 25 arc.002                coeur arc             436  x 4.00..4.45 y -0.05..0.07 z 0.05..0.20  
+ 26 arc.003                halo                  436  x 3.99..4.46 y -0.06..0.08 z 0.05..0.20  
+ 27 arc.004                coeur arc             396  x 4.54..5.05 y -0.03..0.06 z 0.10..0.20  
+ 28 arc.005                halo                  396  x 4.52..5.06 y -0.06..0.08 z 0.08..0.22  
+ 29 arc.006                coeur arc             436  x 4.55..5.05 y -0.05..0.05 z 0.06..0.22  
+ 30 arc.007                halo                  436  x 4.54..5.06 y -0.06..0.06 z 0.06..0.23  
+ 31 arc.008                coeur arc             396  x 5.14..5.64 y -0.05..0.07 z 0.06..0.19  
+ 32 arc.009                halo                  396  x 5.12..5.67 y -0.07..0.09 z 0.04..0.22  
+ 33 arc.010                coeur arc             436  x 5.15..5.63 y -0.06..0.09 z 0.04..0.21  
+ 34 arc.011                halo                  436  x 5.14..5.65 y -0.06..0.10 z 0.03..0.21  
+ 35 table de roulement     table polie           188  x 0.61..5.91 y -0.12..0.12 z 0.62..0.63  
+ 36 lame                   lames claires         660  x 0.58..1.80 y -0.20..0.20 z -1.11..-0.38  
+ 37 lame.001               lames grises          660  x 0.71..1.69 y -0.20..0.20 z -1.05..-0.45  
+ 38 lame.002               lames claires         660  x 0.84..1.60 y -0.19..0.19 z -1.01..-0.54  
+ 39 lame.003               lames grises          660  x 0.96..1.51 y -0.19..0.19 z -0.97..-0.63  
+ 40 lame.004               lames claires         660  x 1.08..1.43 y -0.18..0.18 z -0.95..-0.72  
+ 41 lame.005               lames grises          660  x 1.20..1.37 y -0.18..0.18 z -0.94..-0.81  
+ 42 lame.006               lames claires         660  x 1.29..1.34 y -0.18..0.18 z -0.95..-0.90  
+ 43 etrier                 fonte.001             188  x 1.15..1.45 y -0.23..0.23 z -0.96..-0.51  
+ 44 rondelle               acier brosse          164  x 1.17..1.28 y -0.25..-0.22 z -0.65..-0.55  
+ 45 ecrou                  nickel                 32  x 1.19..1.26 y -0.30..-0.25 z -0.63..-0.57  
+ 46 ondule                 acier brosse         1372  x 1.20..1.24 y -0.32..-0.25 z -0.62..-0.58  
+ 47 rondelle.001           acier brosse          164  x 1.33..1.43 y -0.25..-0.22 z -0.92..-0.81  
+ 48 ecrou.001              nickel                 32  x 1.34..1.42 y -0.30..-0.25 z -0.90..-0.83  
+ 49 ondule.001             acier brosse         1372  x 1.36..1.40 y -0.32..-0.25 z -0.89..-0.84  
+ 50 etrier.001             fonte.001             188  x 1.01..1.30 y -0.23..0.23 z -1.04..-0.60  
+ 51 rondelle.002           acier brosse          164  x 1.02..1.13 y -0.25..-0.22 z -0.74..-0.63  
+ 52 ecrou.002              nickel                 32  x 1.04..1.12 y -0.30..-0.25 z -0.72..-0.65  
+ 53 ondule.002             acier brosse         1372  x 1.06..1.10 y -0.32..-0.25 z -0.71..-0.67  
+ 54 rondelle.003           acier brosse          164  x 1.18..1.28 y -0.25..-0.22 z -1.00..-0.90  
+ 55 ecrou.003              nickel                 32  x 1.19..1.27 y -0.30..-0.25 z -0.98..-0.92  
+ 56 ondule.003             acier brosse         1372  x 1.21..1.25 y -0.32..-0.25 z -0.97..-0.93  
+ 57 oeil                   fonte.001             156  x 1.72..1.88 y -0.23..0.23 z -0.48..-0.32  
+ 58 rondelle.004           fonte.001             164  x 1.73..1.87 y -0.26..-0.22 z -0.47..-0.33  
+ 59 ecrou.004              acier brosse          220  x 1.74..1.86 y -0.35..-0.26 z -0.46..-0.34  
+ 60 ondule.004             acier brosse         1716  x 1.77..1.83 y -0.41..-0.26 z -0.43..-0.37  
+ 61 oeil.001               fonte.001             156  x 0.53..0.68 y -0.23..0.23 z -1.18..-1.02  
+ 62 rondelle.005           fonte.001             164  x 0.53..0.67 y -0.26..-0.22 z -1.17..-1.03  
+ 63 ecrou.005              acier brosse          220  x 0.54..0.66 y -0.35..-0.26 z -1.16..-1.04  
+ 64 ondule.005             acier brosse         1716  x 0.57..0.63 y -0.41..-0.26 z -1.13..-1.07  
+ 65 jumelle                fonte.001             188  x 1.72..1.88 y -0.27..-0.22 z -0.45..-0.15  
+ 66 jumelle.001            fonte.001             188  x 1.72..1.88 y 0.22..0.27 z -0.45..-0.15  
+ 67 ressort                acier brosse         7716  x 0.71..1.03 y -0.14..0.14 z -0.89..-0.21  
+ 68 assiette               fonte.001             188  x 0.74..1.06 y -0.18..0.18 z -0.28..-0.23  
+ 69 plaque de couche       fonte.001             284  x 0.31..0.60 y -0.27..0.27 z -1.24..0.66  
+ 70 strie                  caoutchouc            188  x 0.33..0.40 y -0.25..0.25 z 0.43..0.49  
+ 71 strie.001              caoutchouc            188  x 0.32..0.40 y -0.25..0.25 z 0.31..0.37  
+ 72 strie.002              caoutchouc            188  x 0.32..0.40 y -0.25..0.25 z 0.19..0.25  
+ 73 strie.003              caoutchouc            188  x 0.32..0.39 y -0.25..0.25 z 0.07..0.13  
+ 74 strie.004              caoutchouc            188  x 0.31..0.39 y -0.25..0.25 z -0.05..0.01  
+ 75 strie.005              caoutchouc            188  x 0.31..0.39 y -0.25..0.25 z -0.17..-0.11  
+ 76 strie.006              caoutchouc            188  x 0.31..0.38 y -0.25..0.25 z -0.29..-0.23  
+ 77 strie.007              caoutchouc            188  x 0.31..0.38 y -0.25..0.25 z -0.41..-0.35  
+ 78 strie.008              caoutchouc            188  x 0.30..0.38 y -0.25..0.25 z -0.53..-0.47  
+ 79 strie.009              caoutchouc            188  x 0.30..0.37 y -0.25..0.25 z -0.65..-0.59  
+ 80 strie.010              caoutchouc            188  x 0.30..0.37 y -0.25..0.25 z -0.77..-0.71  
+ 81 strie.011              caoutchouc            188  x 0.29..0.37 y -0.25..0.25 z -0.89..-0.83  
+ 82 strie.012              caoutchouc            188  x 0.29..0.36 y -0.25..0.25 z -1.01..-0.95  
+ 83 strie.013              caoutchouc            188  x 0.29..0.36 y -0.25..0.25 z -1.13..-1.07  
+ 84 vis                    nickel                188  x 0.43..0.54 y -0.32..-0.27 z 0.36..0.48  
+ 85 fente                  ombre                  12  x 0.45..0.52 y -0.32..-0.31 z 0.41..0.43  
+ 86 vis.001                nickel                188  x 0.43..0.54 y -0.32..-0.27 z -1.08..-0.96  
+ 87 fente.001              ombre                  12  x 0.46..0.51 y -0.32..-0.31 z -1.06..-0.98  
+ 88 poignee                caoutchouc           2156  x 1.75..2.49 y -0.18..0.18 z -1.49..-0.44  
+ 89 talon                  nickel                188  x 1.75..2.16 y -0.18..0.18 z -1.52..-1.40  
+ 90 lien                   gaine tressee        1920  x 1.94..2.49 y -0.25..0.25 z -0.67..-0.53  
+ 91 lien.001               gaine tressee        1920  x 1.93..2.48 y -0.25..0.25 z -0.74..-0.59  
+ 92 lien.002               gaine tressee        1920  x 1.93..2.47 y -0.25..0.25 z -0.80..-0.65  
+ 93 lien.003               gaine tressee        1920  x 1.91..2.45 y -0.25..0.25 z -0.86..-0.72  
+ 94 lien.004               gaine tressee        1920  x 1.90..2.42 y -0.25..0.25 z -0.93..-0.78  
+ 95 lien.005               gaine tressee        1920  x 1.88..2.40 y -0.25..0.25 z -0.99..-0.84  
+ 96 lien.006               gaine tressee        1920  x 1.86..2.37 y -0.25..0.25 z -1.05..-0.91  
+ 97 lien.007               gaine tressee        1920  x 1.84..2.35 y -0.25..0.25 z -1.12..-0.97  
+ 98 lien.008               gaine tressee        1920  x 1.80..2.33 y -0.25..0.25 z -1.18..-1.03  
+ 99 lien.009               gaine tressee        1920  x 1.77..2.31 y -0.25..0.25 z -1.24..-1.10  
+100 lien.010               gaine tressee        1920  x 1.74..2.30 y -0.25..0.25 z -1.31..-1.16  
+101 lien.011               gaine tressee        1920  x 1.71..2.28 y -0.25..0.25 z -1.37..-1.22  
+102 lien.012               gaine tressee        1920  x 1.72..2.25 y -0.25..0.25 z -1.43..-1.29  
+103 culasse                fonte.001             284  x 1.90..3.12 y -0.25..0.25 z -0.50..-0.24  
+104 pontet                 fonte.001            3236  x 2.40..3.14 y -0.04..0.04 z -0.90..-0.45  
+105 detente                nickel               1316  x 2.71..2.84 y -0.04..0.04 z -0.71..-0.43  
+106 rivet                  acier brosse          108  x 1.99..2.05 y -0.27..-0.24 z -0.36..-0.30  
+107 rivet.001              acier brosse          108  x 2.23..2.29 y -0.27..-0.24 z -0.36..-0.30  
+108 rivet.002              acier brosse          108  x 2.47..2.53 y -0.27..-0.24 z -0.36..-0.30  
+109 rivet.003              acier brosse          108  x 2.71..2.77 y -0.27..-0.24 z -0.36..-0.30  
+110 rivet.004              acier brosse          108  x 2.95..3.01 y -0.27..-0.24 z -0.36..-0.30  
+111 socle                  porcelaine craquelee    188  x 1.92..2.18 y -0.18..0.18 z 0.61..0.70  
+112 machoire               contact cuivre        188  x 1.97..2.12 y -0.09..-0.06 z 0.68..0.88  
+113 machoire.001           contact cuivre        188  x 1.97..2.12 y 0.06..0.09 z 0.68..0.88  
+114 socle.001              porcelaine craquelee    188  x 2.49..2.75 y -0.18..0.18 z 0.61..0.70  
+115 machoire.002           contact cuivre        188  x 2.54..2.69 y -0.09..-0.06 z 0.68..0.88  
+116 machoire.003           contact cuivre        188  x 2.54..2.69 y 0.06..0.09 z 0.68..0.88  
+117 pivot                  nickel                 20  x 2.57..2.66 y -0.13..0.13 z 0.75..0.83  
+118 couteau                contact cuivre        220  x 1.95..2.73 y -0.04..0.04 z 0.69..1.06  
+119 manche                 bakelite             2620  x 1.57..2.07 y -0.09..0.09 z 0.93..1.22  
+120 eclisse                fonte.001             380  x 2.02..3.16 y -0.19..-0.07 z -0.07..0.31  
+121 rondelle.006           fonte.001             164  x 2.07..2.27 y -0.14..-0.10 z 0.03..0.23  
+122 ecrou.006              acier brosse          316  x 2.09..2.25 y -0.24..-0.14 z 0.05..0.21  
+123 ondule.006             acier brosse         1716  x 2.12..2.22 y -0.30..-0.14 z 0.08..0.18  
+124 rondelle.007           fonte.001             164  x 2.35..2.55 y -0.14..-0.10 z 0.03..0.23  
+125 ecrou.007              acier brosse          316  x 2.37..2.53 y -0.24..-0.14 z 0.05..0.21  
+126 ondule.007             acier brosse         1716  x 2.40..2.50 y -0.30..-0.14 z 0.08..0.18  
+127 rondelle.008           fonte.001             164  x 2.63..2.83 y -0.14..-0.10 z 0.03..0.23  
+128 ecrou.008              acier brosse          316  x 2.65..2.81 y -0.24..-0.14 z 0.05..0.21  
+129 ondule.008             acier brosse         1716  x 2.68..2.78 y -0.30..-0.14 z 0.08..0.18  
+130 rondelle.009           fonte.001             164  x 2.91..3.11 y -0.14..-0.10 z 0.03..0.23  
+131 ecrou.009              acier brosse          316  x 2.93..3.09 y -0.24..-0.14 z 0.05..0.21  
+132 ondule.009             acier brosse         1716  x 2.96..3.06 y -0.30..-0.14 z 0.08..0.18  
+133 eclisse.001            fonte.001             380  x 2.02..3.16 y 0.07..0.19 z -0.07..0.31  
+134 rondelle.010           fonte.001             164  x 2.07..2.27 y 0.10..0.14 z 0.03..0.23  
+135 ecrou.010              acier brosse          316  x 2.10..2.24 y 0.14..0.24 z 0.06..0.20  
+136 ondule.010             acier brosse         1716  x 2.12..2.22 y 0.14..0.30 z 0.08..0.18  
+137 rondelle.011           fonte.001             164  x 2.35..2.55 y 0.10..0.14 z 0.03..0.23  
+138 ecrou.011              acier brosse          316  x 2.37..2.53 y 0.14..0.24 z 0.05..0.21  
+139 ondule.011             acier brosse         1716  x 2.40..2.50 y 0.14..0.30 z 0.08..0.18  
+140 rondelle.012           fonte.001             164  x 2.63..2.83 y 0.10..0.14 z 0.03..0.23  
+141 ecrou.012              acier brosse          316  x 2.66..2.80 y 0.14..0.24 z 0.06..0.20  
+142 ondule.012             acier brosse         1716  x 2.68..2.78 y 0.14..0.30 z 0.08..0.18  
+143 rondelle.013           fonte.001             164  x 2.91..3.11 y 0.10..0.14 z 0.03..0.23  
+144 ecrou.013              acier brosse          316  x 2.94..3.08 y 0.14..0.24 z 0.06..0.20  
+145 ondule.013             acier brosse         1716  x 2.96..3.06 y 0.14..0.30 z 0.08..0.18  
+146 berceau                fonte.001             188  x 3.11..4.57 y -0.31..0.31 z -0.48..-0.24  
+147 bride                  fonte.001             188  x 3.16..3.40 y -0.45..-0.29 z -0.31..-0.07  
+148 rondelle.014           fonte.001             164  x 3.19..3.37 y -0.48..-0.44 z -0.30..-0.12  
+149 ecrou.014              acier brosse          220  x 3.21..3.35 y -0.57..-0.48 z -0.28..-0.14  
+150 ondule.014             acier brosse         1716  x 3.24..3.32 y -0.63..-0.48 z -0.25..-0.17  
+151 bride.001              fonte.001             188  x 3.16..3.40 y 0.29..0.45 z -0.31..-0.07  
+152 rondelle.015           fonte.001             164  x 3.19..3.37 y 0.44..0.48 z -0.30..-0.12  
+153 ecrou.015              acier brosse          220  x 3.21..3.35 y 0.48..0.57 z -0.28..-0.14  
+154 ondule.015             acier brosse         1716  x 3.24..3.32 y 0.48..0.63 z -0.25..-0.17  
+155 bride.002              fonte.001             188  x 4.28..4.52 y -0.45..-0.29 z -0.31..-0.07  
+156 rondelle.016           fonte.001             164  x 4.31..4.49 y -0.48..-0.44 z -0.30..-0.12  
+157 ecrou.016              acier brosse          220  x 4.33..4.47 y -0.57..-0.48 z -0.28..-0.14  
+158 ondule.016             acier brosse         1716  x 4.36..4.44 y -0.63..-0.48 z -0.25..-0.17  
+159 bride.003              fonte.001             188  x 4.28..4.52 y 0.29..0.45 z -0.31..-0.07  
+160 rondelle.017           fonte.001             164  x 4.31..4.49 y 0.44..0.48 z -0.30..-0.12  
+161 ecrou.017              acier brosse          220  x 4.33..4.47 y 0.48..0.57 z -0.28..-0.14  
+162 ondule.017             acier brosse         1716  x 4.36..4.44 y 0.48..0.63 z -0.25..-0.17  
+163 arbre                  nickel                188  x 3.10..4.10 y -0.10..0.10 z -1.00..-0.80  
+164 inducteur              peinture sarcelle     572  x 3.72..4.10 y -0.54..0.54 z -1.44..-0.36  
+165 ailette                peinture sarcelle     188  x 3.78..4.05 y 0.52..0.61 z -0.91..-0.88  
+166 ailette.001            peinture sarcelle     188  x 3.78..4.05 y 0.51..0.59 z -0.79..-0.74  
+167 ailette.002            peinture sarcelle     188  x 3.78..4.05 y 0.46..0.54 z -0.67..-0.61  
+168 ailette.003            peinture sarcelle     188  x 3.78..4.05 y 0.38..0.46 z -0.56..-0.49  
+169 ailette.004            peinture sarcelle     188  x 3.78..4.05 y 0.29..0.35 z -0.48..-0.39  
+170 ailette.005            peinture sarcelle     188  x 3.78..4.05 y 0.17..0.23 z -0.41..-0.33  
+171 ailette.006            peinture sarcelle     188  x 3.78..4.05 y 0.05..0.09 z -0.38..-0.30  
+172 ailette.007            peinture sarcelle     188  x 3.78..4.05 y -0.09..-0.05 z -0.38..-0.30  
+173 ailette.008            peinture sarcelle     188  x 3.78..4.05 y -0.23..-0.17 z -0.41..-0.33  
+174 ailette.009            peinture sarcelle     188  x 3.78..4.05 y -0.35..-0.29 z -0.48..-0.39  
+175 ailette.010            peinture sarcelle     188  x 3.78..4.05 y -0.46..-0.38 z -0.56..-0.49  
+176 ailette.011            peinture sarcelle     188  x 3.78..4.05 y -0.54..-0.46 z -0.67..-0.61  
+177 ailette.012            peinture sarcelle     188  x 3.78..4.05 y -0.59..-0.51 z -0.79..-0.74  
+178 ailette.013            peinture sarcelle     188  x 3.78..4.05 y -0.61..-0.52 z -0.91..-0.88  
+179 ailette.014            peinture sarcelle     188  x 3.78..4.05 y -0.59..-0.51 z -1.06..-1.01  
+180 ailette.015            peinture sarcelle     188  x 3.78..4.05 y -0.54..-0.46 z -1.19..-1.13  
+181 ailette.016            peinture sarcelle     188  x 3.78..4.05 y -0.46..-0.38 z -1.31..-1.24  
+182 ailette.017            peinture sarcelle     188  x 3.78..4.05 y -0.35..-0.29 z -1.41..-1.32  
+183 ailette.018            peinture sarcelle     188  x 3.78..4.05 y -0.23..-0.17 z -1.47..-1.39  
+184 ailette.019            peinture sarcelle     188  x 3.78..4.05 y -0.09..-0.05 z -1.50..-1.42  
+185 ailette.020            peinture sarcelle     188  x 3.78..4.05 y 0.05..0.09 z -1.50..-1.42  
+186 ailette.021            peinture sarcelle     188  x 3.78..4.05 y 0.17..0.23 z -1.47..-1.39  
+187 ailette.022            peinture sarcelle     188  x 3.78..4.05 y 0.29..0.35 z -1.41..-1.32  
+188 ailette.023            peinture sarcelle     188  x 3.78..4.05 y 0.38..0.46 z -1.31..-1.24  
+189 ailette.024            peinture sarcelle     188  x 3.78..4.05 y 0.46..0.54 z -1.19..-1.13  
+190 ailette.025            peinture sarcelle     188  x 3.78..4.05 y 0.51..0.59 z -1.06..-1.01  
+191 pole                   peinture sarcelle     188  x 3.81..4.01 y -0.63..-0.53 z -1.03..-0.77  
+192 rondelle.018           fonte.001             164  x 3.84..3.98 y -0.66..-0.62 z -0.97..-0.83  
+193 ecrou.018              acier brosse          220  x 3.85..3.97 y -0.75..-0.66 z -0.96..-0.84  
+194 ondule.018             acier brosse         1716  x 3.87..3.95 y -0.81..-0.66 z -0.94..-0.86  
+195 tour                   ombre                 252  x 3.24..3.56 y -0.34..0.34 z -1.25..-0.55  
+196 lame.007               contact cuivre        188  x 3.25..3.55 y 0.34..0.37 z -0.92..-0.88  
+197 tete de bobine         fil de cuivre         756  x 3.53..3.78 y 0.34..0.48 z -0.92..-0.82  
+198 lame.008               contact cuivre        188  x 3.25..3.55 y 0.33..0.37 z -0.87..-0.83  
+199 tete de bobine.001     fil de cuivre         756  x 3.53..3.78 y 0.33..0.47 z -0.87..-0.76  
+200 lame.009               contact cuivre        188  x 3.25..3.55 y 0.32..0.36 z -0.82..-0.78  
+201 tete de bobine.002     fil de cuivre         756  x 3.53..3.78 y 0.31..0.45 z -0.82..-0.70  
+202 lame.010               contact cuivre        188  x 3.25..3.55 y 0.30..0.34 z -0.78..-0.73  
+203 tete de bobine.003     fil de cuivre         756  x 3.53..3.78 y 0.28..0.43 z -0.77..-0.65  
+204 lame.011               contact cuivre        188  x 3.25..3.55 y 0.27..0.32 z -0.73..-0.69  
+205 tete de bobine.004     fil de cuivre         756  x 3.53..3.78 y 0.25..0.39 z -0.72..-0.59  
+206 lame.012               contact cuivre        188  x 3.25..3.55 y 0.24..0.29 z -0.69..-0.65  
+207 tete de bobine.005     fil de cuivre         756  x 3.53..3.78 y 0.21..0.35 z -0.68..-0.55  
+208 lame.013               contact cuivre        188  x 3.25..3.55 y 0.21..0.25 z -0.66..-0.61  
+209 tete de bobine.006     fil de cuivre         756  x 3.53..3.78 y 0.17..0.30 z -0.64..-0.51  
+210 lame.014               contact cuivre        188  x 3.25..3.55 y 0.17..0.21 z -0.63..-0.58  
+211 tete de bobine.007     fil de cuivre         756  x 3.53..3.78 y 0.12..0.25 z -0.61..-0.47  
+212 lame.015               contact cuivre        188  x 3.25..3.55 y 0.12..0.17 z -0.60..-0.56  
+213 tete de bobine.008     fil de cuivre         756  x 3.53..3.78 y 0.07..0.19 z -0.59..-0.45  
+214 lame.016               contact cuivre        188  x 3.25..3.55 y 0.08..0.12 z -0.58..-0.54  
+215 tete de bobine.009     fil de cuivre         756  x 3.53..3.78 y 0.02..0.13 z -0.57..-0.43  
+216 lame.017               contact cuivre        188  x 3.25..3.55 y 0.03..0.07 z -0.57..-0.53  
+217 tete de bobine.010     fil de cuivre         756  x 3.53..3.78 y -0.03..0.08 z -0.56..-0.42  
+218 lame.018               contact cuivre        188  x 3.25..3.55 y -0.02..0.02 z -0.56..-0.53  
+219 tete de bobine.011     fil de cuivre         756  x 3.53..3.78 y -0.08..0.02 z -0.56..-0.42  
+220 lame.019               contact cuivre        188  x 3.25..3.55 y -0.07..-0.03 z -0.57..-0.53  
+221 tete de bobine.012     fil de cuivre         756  x 3.53..3.78 y -0.14..-0.03 z -0.57..-0.43  
+222 lame.020               contact cuivre        188  x 3.25..3.55 y -0.12..-0.08 z -0.58..-0.54  
+223 tete de bobine.013     fil de cuivre         756  x 3.53..3.78 y -0.20..-0.08 z -0.59..-0.45  
+224 lame.021               contact cuivre        188  x 3.25..3.55 y -0.17..-0.12 z -0.60..-0.56  
+225 tete de bobine.014     fil de cuivre         756  x 3.53..3.78 y -0.25..-0.13 z -0.62..-0.47  
+226 lame.022               contact cuivre        188  x 3.25..3.55 y -0.21..-0.17 z -0.63..-0.58  
+227 tete de bobine.015     fil de cuivre         756  x 3.53..3.78 y -0.31..-0.18 z -0.65..-0.51  
+228 lame.023               contact cuivre        188  x 3.25..3.55 y -0.25..-0.21 z -0.66..-0.61  
+229 tete de bobine.016     fil de cuivre         756  x 3.53..3.78 y -0.35..-0.22 z -0.69..-0.55  
+230 lame.024               contact cuivre        188  x 3.25..3.55 y -0.29..-0.24 z -0.69..-0.65  
+231 tete de bobine.017     fil de cuivre         756  x 3.53..3.78 y -0.39..-0.26 z -0.73..-0.60  
+232 lame.025               contact cuivre        188  x 3.25..3.55 y -0.32..-0.27 z -0.73..-0.69  
+233 tete de bobine.018     fil de cuivre         756  x 3.53..3.78 y -0.43..-0.29 z -0.78..-0.65  
+234 lame.026               contact cuivre        188  x 3.25..3.55 y -0.34..-0.30 z -0.78..-0.73  
+235 tete de bobine.019     fil de cuivre         756  x 3.53..3.78 y -0.45..-0.31 z -0.83..-0.71  
+236 lame.027               contact cuivre        188  x 3.25..3.55 y -0.36..-0.32 z -0.82..-0.78  
+237 tete de bobine.020     fil de cuivre         756  x 3.53..3.78 y -0.47..-0.33 z -0.88..-0.77  
+238 lame.028               contact cuivre        188  x 3.25..3.55 y -0.37..-0.33 z -0.87..-0.83  
+239 tete de bobine.021     fil de cuivre         756  x 3.53..3.78 y -0.48..-0.34 z -0.93..-0.82  
+240 lame.029               contact cuivre        188  x 3.25..3.55 y -0.37..-0.34 z -0.92..-0.88  
+241 tete de bobine.022     fil de cuivre         756  x 3.53..3.78 y -0.48..-0.34 z -0.98..-0.88  
+242 lame.030               contact cuivre        188  x 3.25..3.55 y -0.37..-0.33 z -0.97..-0.93  
+243 tete de bobine.023     fil de cuivre         756  x 3.53..3.78 y -0.47..-0.33 z -1.04..-0.93  
+244 lame.031               contact cuivre        188  x 3.25..3.55 y -0.36..-0.32 z -1.02..-0.98  
+245 tete de bobine.024     fil de cuivre         756  x 3.53..3.78 y -0.45..-0.31 z -1.10..-0.98  
+246 lame.032               contact cuivre        188  x 3.25..3.55 y -0.34..-0.30 z -1.07..-1.02  
+247 tete de bobine.025     fil de cuivre         756  x 3.53..3.78 y -0.43..-0.28 z -1.15..-1.03  
+248 lame.033               contact cuivre        188  x 3.25..3.55 y -0.32..-0.27 z -1.11..-1.07  
+249 tete de bobine.026     fil de cuivre         756  x 3.53..3.78 y -0.39..-0.25 z -1.21..-1.08  
+250 lame.034               contact cuivre        188  x 3.25..3.55 y -0.29..-0.24 z -1.15..-1.11  
+251 tete de bobine.027     fil de cuivre         756  x 3.53..3.78 y -0.35..-0.21 z -1.25..-1.12  
+252 lame.035               contact cuivre        188  x 3.25..3.55 y -0.25..-0.21 z -1.19..-1.14  
+253 tete de bobine.028     fil de cuivre         756  x 3.53..3.78 y -0.30..-0.17 z -1.29..-1.16  
+254 lame.036               contact cuivre        188  x 3.25..3.55 y -0.21..-0.17 z -1.22..-1.17  
+255 tete de bobine.029     fil de cuivre         756  x 3.53..3.78 y -0.25..-0.12 z -1.33..-1.19  
+256 lame.037               contact cuivre        188  x 3.25..3.55 y -0.17..-0.12 z -1.24..-1.20  
+257 tete de bobine.030     fil de cuivre         756  x 3.53..3.78 y -0.19..-0.07 z -1.35..-1.21  
+258 lame.038               contact cuivre        188  x 3.25..3.55 y -0.12..-0.08 z -1.26..-1.22  
+259 tete de bobine.031     fil de cuivre         756  x 3.53..3.78 y -0.13..-0.02 z -1.37..-1.23  
+260 lame.039               contact cuivre        188  x 3.25..3.55 y -0.07..-0.03 z -1.27..-1.23  
+261 tete de bobine.032     fil de cuivre         756  x 3.53..3.78 y -0.08..0.03 z -1.38..-1.24  
+262 lame.040               contact cuivre        188  x 3.25..3.55 y -0.02..0.02 z -1.27..-1.24  
+263 tete de bobine.033     fil de cuivre         756  x 3.53..3.78 y -0.02..0.08 z -1.38..-1.24  
+264 lame.041               contact cuivre        188  x 3.25..3.55 y 0.03..0.07 z -1.27..-1.23  
+265 tete de bobine.034     fil de cuivre         756  x 3.53..3.78 y 0.03..0.14 z -1.37..-1.23  
+266 lame.042               contact cuivre        188  x 3.25..3.55 y 0.08..0.12 z -1.26..-1.22  
+267 tete de bobine.035     fil de cuivre         756  x 3.53..3.78 y 0.08..0.20 z -1.35..-1.21  
+268 lame.043               contact cuivre        188  x 3.25..3.55 y 0.12..0.17 z -1.24..-1.20  
+269 tete de bobine.036     fil de cuivre         756  x 3.53..3.78 y 0.13..0.25 z -1.33..-1.18  
+270 lame.044               contact cuivre        188  x 3.25..3.55 y 0.17..0.21 z -1.22..-1.17  
+271 tete de bobine.037     fil de cuivre         756  x 3.53..3.78 y 0.18..0.31 z -1.29..-1.15  
+272 lame.045               contact cuivre        188  x 3.25..3.55 y 0.21..0.25 z -1.19..-1.14  
+273 tete de bobine.038     fil de cuivre         756  x 3.53..3.78 y 0.22..0.35 z -1.25..-1.11  
+274 lame.046               contact cuivre        188  x 3.25..3.55 y 0.24..0.29 z -1.15..-1.11  
+275 tete de bobine.039     fil de cuivre         756  x 3.53..3.78 y 0.26..0.39 z -1.20..-1.07  
+276 lame.047               contact cuivre        188  x 3.25..3.55 y 0.27..0.32 z -1.11..-1.07  
+277 tete de bobine.040     fil de cuivre         756  x 3.53..3.78 y 0.29..0.43 z -1.15..-1.02  
+278 lame.048               contact cuivre        188  x 3.25..3.55 y 0.30..0.34 z -1.07..-1.02  
+279 tete de bobine.041     fil de cuivre         756  x 3.53..3.78 y 0.31..0.45 z -1.09..-0.97  
+280 lame.049               contact cuivre        188  x 3.25..3.55 y 0.32..0.36 z -1.02..-0.98  
+281 tete de bobine.042     fil de cuivre         756  x 3.53..3.78 y 0.33..0.47 z -1.03..-0.92  
+282 lame.050               contact cuivre        188  x 3.25..3.55 y 0.33..0.37 z -0.97..-0.93  
+283 tete de bobine.043     fil de cuivre         756  x 3.53..3.78 y 0.34..0.48 z -0.98..-0.87  
+284 flasque arriere        fonte.001             768  x 3.10..3.23 y -0.59..0.59 z -1.49..-0.31  
+285 tour.001               fonte.001             284  x 3.08..3.20 y -0.24..0.24 z -1.14..-0.66  
+286 tour.002               laiton patine         284  x 3.02..3.10 y -0.13..0.13 z -1.03..-0.77  
+287 rayon                  fonte.001             188  x 3.13..3.20 y 0.10..0.36 z -0.80..-0.54  
+288 montant                fonte.001             188  x 3.19..3.75 y 0.35..0.43 z -0.55..-0.47  
+289 rayon.001              fonte.001             188  x 3.13..3.20 y -0.36..-0.10 z -0.80..-0.54  
+290 montant.001            fonte.001             188  x 3.19..3.75 y -0.43..-0.35 z -0.55..-0.47  
+291 rayon.002              fonte.001             188  x 3.13..3.20 y -0.36..-0.10 z -1.26..-1.00  
+292 montant.002            fonte.001             188  x 3.19..3.75 y -0.43..-0.35 z -1.33..-1.25  
+293 rayon.003              fonte.001             188  x 3.13..3.20 y 0.10..0.36 z -1.26..-1.00  
+294 montant.003            fonte.001             188  x 3.19..3.75 y 0.35..0.43 z -1.33..-1.25  
+295 porte-balai            laiton patine         188  x 3.28..3.38 y -0.56..-0.38 z -0.96..-0.84  
+296 charbon                ombre                 188  x 3.30..3.36 y -0.41..-0.34 z -0.94..-0.86  
+297 tresse                 fil de cuivre         996  x 3.23..3.34 y -0.68..-0.54 z -1.05..-0.88  
+298 porte-balai.001        laiton patine         188  x 3.42..3.52 y -0.56..-0.38 z -0.96..-0.84  
+299 charbon.001            ombre                 188  x 3.44..3.50 y -0.41..-0.34 z -0.94..-0.86  
+300 tresse.001             fil de cuivre         996  x 3.37..3.48 y -0.68..-0.54 z -1.05..-0.88  
+301 porte-balai.002        laiton patine         188  x 3.28..3.38 y -0.48..-0.28 z -0.72..-0.53  
+302 charbon.002            ombre                 188  x 3.30..3.36 y -0.36..-0.25 z -0.73..-0.63  
+303 tresse.002             fil de cuivre         996  x 3.23..3.34 y -0.60..-0.45 z -0.70..-0.52  
+304 porte-balai.003        laiton patine         188  x 3.42..3.52 y -0.48..-0.28 z -0.72..-0.53  
+305 charbon.003            ombre                 188  x 3.44..3.50 y -0.36..-0.25 z -0.73..-0.63  
+306 tresse.003             fil de cuivre         996  x 3.37..3.48 y -0.60..-0.45 z -0.70..-0.52  
+307 porte-balai.004        laiton patine         188  x 3.28..3.38 y -0.48..-0.28 z -1.27..-1.08  
+308 charbon.004            ombre                 188  x 3.30..3.36 y -0.36..-0.25 z -1.17..-1.07  
+309 tresse.004             fil de cuivre         996  x 3.23..3.34 y -0.53..-0.36 z -1.37..-1.21  
+310 porte-balai.005        laiton patine         188  x 3.42..3.52 y -0.48..-0.28 z -1.27..-1.08  
+311 charbon.005            ombre                 188  x 3.44..3.50 y -0.36..-0.25 z -1.17..-1.07  
+312 tresse.005             fil de cuivre         996  x 3.37..3.48 y -0.53..-0.36 z -1.37..-1.21  
+313 arc.012                coeur arc             236  x 3.36..3.46 y -0.40..-0.36 z -0.91..-0.83  
+314 arc.013                halo                  236  x 3.35..3.47 y -0.42..-0.35 z -0.92..-0.82  
+315 arc.014                coeur arc             156  x 3.42..3.61 y -0.40..-0.21 z -0.93..-0.85  
+316 arc.015                halo                  156  x 3.41..3.61 y -0.40..-0.21 z -0.93..-0.85  
+317 arc.016                coeur arc             236  x 3.45..3.55 y -0.36..-0.32 z -1.11..-1.03  
+318 arc.017                halo                  236  x 3.44..3.57 y -0.36..-0.32 z -1.12..-1.01  
+319 arc.018                coeur arc             156  x 3.49..3.64 y -0.37..-0.33 z -1.22..-1.04  
+320 arc.019                halo                  156  x 3.49..3.64 y -0.37..-0.32 z -1.22..-1.03  
+321 arc.020                coeur arc             236  x 3.30..3.40 y -0.39..-0.36 z -1.00..-0.91  
+322 arc.021                halo                  236  x 3.29..3.41 y -0.40..-0.35 z -1.01..-0.90  
+323 arc.022                coeur arc             156  x 3.35..3.73 y -0.56..-0.37 z -1.00..-0.95  
+324 arc.023                halo                  156  x 3.35..3.73 y -0.56..-0.36 z -1.00..-0.94  
+325 flasque                fonte.001             768  x 4.07..4.19 y -0.63..0.63 z -1.53..-0.27  
+326 tour.003               ombre                 188  x 4.08..4.12 y -0.32..0.32 z -1.22..-0.58  
+327 culot                  porcelaine craquelee    284  x 4.10..4.25 y -0.22..0.22 z -1.12..-0.68  
+328 ampoule                verre                7052  x 4.22..4.88 y -0.42..0.42 z -1.32..-0.48  
+329 vapeur                 vapeur violette      3932  x 4.25..4.80 y -0.33..0.33 z -1.23..-0.57  
+330 coeur                  vapeur de mercure    2620  x 4.24..4.78 y -0.10..0.10 z -1.00..-0.80  
+331 bras de verre          verre                1956  x 4.32..4.62 y 0.32..0.59 z -0.96..-0.84  
+332 vapeur.001             vapeur de mercure    1956  x 4.34..4.58 y 0.26..0.55 z -0.92..-0.88  
+333 anode                  contact cuivre        220  x 4.17..4.36 y 0.44..0.60 z -0.98..-0.82  
+334 bras de verre.001      verre                1956  x 4.32..4.62 y 0.12..0.32 z -0.64..-0.38  
+335 vapeur.002             vapeur de mercure    1956  x 4.34..4.58 y 0.12..0.28 z -0.68..-0.42  
+336 anode.001              contact cuivre        220  x 4.17..4.36 y 0.18..0.34 z -0.53..-0.37  
+337 bras de verre.002      verre                1956  x 4.32..4.62 y -0.32..-0.12 z -0.64..-0.38  
+338 vapeur.003             vapeur de mercure    1956  x 4.34..4.58 y -0.28..-0.12 z -0.68..-0.42  
+339 anode.002              contact cuivre        220  x 4.17..4.36 y -0.34..-0.18 z -0.53..-0.37  
+340 bras de verre.003      verre                1956  x 4.32..4.62 y -0.59..-0.32 z -0.96..-0.84  
+341 vapeur.004             vapeur de mercure    1956  x 4.34..4.58 y -0.55..-0.26 z -0.92..-0.88  
+342 anode.003              contact cuivre        220  x 4.17..4.36 y -0.60..-0.44 z -0.98..-0.82  
+343 bras de verre.004      verre                1956  x 4.32..4.62 y -0.32..-0.12 z -1.42..-1.16  
+344 vapeur.005             vapeur de mercure    1956  x 4.34..4.58 y -0.28..-0.12 z -1.38..-1.12  
+345 anode.004              contact cuivre        220  x 4.17..4.36 y -0.34..-0.18 z -1.43..-1.27  
+346 bras de verre.005      verre                1956  x 4.32..4.62 y 0.12..0.32 z -1.42..-1.16  
+347 vapeur.006             vapeur de mercure    1956  x 4.34..4.58 y 0.12..0.28 z -1.38..-1.12  
+348 anode.005              contact cuivre        220  x 4.17..4.36 y 0.18..0.34 z -1.43..-1.27  
+349 arceau                 fonte.001            2596  x 4.11..4.98 y 0.19..0.60 z -0.81..-0.54  
+350 sphere.006             nickel               2592  x 4.39..4.49 y 0.54..0.63 z -0.61..-0.52  
+351 arceau.001             fonte.001            2596  x 4.11..4.98 y -0.04..0.04 z -0.67..-0.21  
+352 sphere.007             nickel               2592  x 4.39..4.49 y -0.05..0.05 z -0.27..-0.18  
+353 arceau.002             fonte.001            2596  x 4.11..4.98 y -0.60..-0.19 z -0.81..-0.54  
+354 sphere.008             nickel               2592  x 4.39..4.49 y -0.63..-0.54 z -0.61..-0.52  
+355 arceau.003             fonte.001            2596  x 4.11..4.98 y -0.60..-0.19 z -1.26..-0.99  
+356 sphere.009             nickel               2592  x 4.39..4.49 y -0.63..-0.54 z -1.28..-1.19  
+357 arceau.004             fonte.001            2596  x 4.11..4.98 y -0.04..0.04 z -1.59..-1.13  
+358 sphere.010             nickel               2592  x 4.39..4.49 y -0.05..0.05 z -1.62..-1.53  
+359 arceau.005             fonte.001            2596  x 4.11..4.98 y 0.19..0.60 z -1.26..-0.99  
+360 sphere.011             nickel               2592  x 4.39..4.49 y 0.54..0.63 z -1.28..-1.19  
+361 anneau                 fonte.001            2016  x 4.41..4.47 y -0.68..0.68 z -1.58..-0.22  
+362 nez                    fonte.001             476  x 4.88..5.05 y -0.27..0.27 z -1.17..-0.63  
+363 tour.004               laiton patine          32  x 5.03..5.10 y -0.09..0.09 z -0.98..-0.82  
+364 arc.024                coeur arc             356  x 4.26..4.62 y -0.26..0.03 z -1.00..-0.89  
+365 arc.025                halo                  356  x 4.24..4.64 y -0.27..0.05 z -1.01..-0.88  
+366 arc.026                coeur arc             356  x 4.26..4.60 y -0.21..-0.01 z -0.88..-0.72  
+367 arc.027                halo                  356  x 4.25..4.61 y -0.22..0.01 z -0.89..-0.70  
+368 longeron               fonte.001             188  x 5.18..7.10 y -0.12..0.12 z -0.58..-0.49  
+369 sabot                  fonte.001             188  x 5.21..5.47 y -0.17..0.17 z -0.51..-0.23  
+370 rondelle.019           fonte.001             164  x 5.26..5.42 y -0.20..-0.16 z -0.45..-0.29  
+371 ecrou.019              acier brosse          220  x 5.27..5.41 y -0.29..-0.20 z -0.44..-0.30  
+372 ondule.019             acier brosse         1716  x 5.30..5.38 y -0.35..-0.20 z -0.41..-0.33  
+373 rondelle.020           acier brosse          164  x 5.62..5.74 y -0.14..-0.11 z -0.59..-0.48  
+374 ecrou.020              nickel                 32  x 5.64..5.72 y -0.19..-0.13 z -0.57..-0.50  
+375 ondule.020             acier brosse         1372  x 5.66..5.70 y -0.20..-0.13 z -0.56..-0.51  
+376 rondelle.021           acier brosse          164  x 6.26..6.38 y -0.14..-0.11 z -0.59..-0.48  
+377 ecrou.021              nickel                 32  x 6.28..6.36 y -0.19..-0.13 z -0.57..-0.50  
+378 ondule.021             acier brosse         1372  x 6.30..6.34 y -0.20..-0.13 z -0.56..-0.51  
+379 rondelle.022           acier brosse          164  x 6.90..7.02 y -0.14..-0.11 z -0.59..-0.48  
+380 ecrou.022              nickel                 32  x 6.92..7.00 y -0.19..-0.13 z -0.57..-0.50  
+381 ondule.022             acier brosse         1372  x 6.94..6.98 y -0.20..-0.13 z -0.56..-0.51  
+382 tuyau                  caoutchouc           3236  x 4.89..5.30 y -0.43..-0.05 z -1.43..-0.51  
+383 raccord                laiton patine          32  x 4.85..5.06 y -0.23..0.01 z -1.27..-1.04  
+384 raccord.001            laiton patine          32  x 5.14..5.34 y -0.27..-0.04 z -0.68..-0.46  
+385 barre de cuivre        contact cuivre        188  x 5.36..7.08 y -0.23..0.23 z -0.62..-0.58  
+386 palier                 fonte.001             476  x 5.36..5.53 y -0.12..0.12 z -1.35..-0.62  
+387 rondelle.023           fonte.001             164  x 5.38..5.50 y -0.15..-0.11 z -1.28..-1.16  
+388 ecrou.023              acier brosse          220  x 5.39..5.49 y -0.24..-0.15 z -1.27..-1.17  
+389 ondule.023             acier brosse         1716  x 5.41..5.47 y -0.30..-0.15 z -1.25..-1.19  
+390 palier.001             fonte.001             476  x 6.91..7.09 y -0.12..0.12 z -1.35..-0.62  
+391 rondelle.024           fonte.001             164  x 6.94..7.06 y -0.15..-0.11 z -1.28..-1.16  
+392 ecrou.024              acier brosse          220  x 6.95..7.05 y -0.24..-0.15 z -1.27..-1.17  
+393 ondule.024             acier brosse         1716  x 6.97..7.03 y -0.30..-0.15 z -1.25..-1.19  
+394 tringle                nickel                108  x 5.38..7.10 y -0.06..0.06 z -1.28..-1.16  
+395 tour.005               laiton patine          32  x 7.09..7.15 y -0.09..0.09 z -1.30..-1.14  
+396 pompe                  bois poli par la main  17244  x 5.56..6.48 y -0.20..0.20 z -1.42..-1.02  
+397 virole                 laiton patine         380  x 5.53..5.59 y -0.20..0.20 z -1.42..-1.02  
+398 virole.001             laiton patine         380  x 6.45..6.51 y -0.20..0.20 z -1.42..-1.02  
+399 ressort.001            acier brosse         7716  x 6.51..6.93 y -0.12..0.12 z -1.34..-1.10  
+400 chariot                acier brosse          188  x 5.54..6.50 y -0.15..0.15 z -1.03..-0.98  
+401 bras                   acier brosse          188  x 5.57..6.47 y -0.18..-0.15 z -1.02..-0.69  
+402 bras.001               fonte.001             188  x 5.57..6.47 y -0.22..-0.19 z -1.02..-0.69  
+403 rondelle.025           fonte.001             164  x 5.97..6.07 y -0.25..-0.21 z -0.91..-0.80  
+404 ecrou.025              acier brosse          220  x 5.97..6.07 y -0.34..-0.25 z -0.90..-0.81  
+405 ondule.025             acier brosse         1716  x 5.99..6.05 y -0.40..-0.25 z -0.88..-0.83  
+406 rondelle.026           acier brosse          164  x 5.57..5.67 y -0.24..-0.21 z -0.78..-0.69  
+407 ecrou.026              nickel                 32  x 5.58..5.66 y -0.29..-0.23 z -0.77..-0.70  
+408 ondule.026             acier brosse         1372  x 5.60..5.64 y -0.30..-0.23 z -0.75..-0.72  
+409 rondelle.027           acier brosse          164  x 6.37..6.47 y -0.24..-0.21 z -0.78..-0.69  
+410 ecrou.027              nickel                 32  x 6.38..6.46 y -0.29..-0.23 z -0.77..-0.70  
+411 ondule.027             acier brosse         1372  x 6.40..6.44 y -0.30..-0.23 z -0.75..-0.72  
+412 rondelle.028           acier brosse          164  x 5.57..5.67 y -0.24..-0.21 z -1.02..-0.93  
+413 ecrou.028              nickel                 32  x 5.58..5.66 y -0.29..-0.23 z -1.01..-0.94  
+414 ondule.028             acier brosse         1372  x 5.60..5.64 y -0.30..-0.23 z -0.99..-0.96  
+415 rondelle.029           acier brosse          164  x 6.37..6.47 y -0.24..-0.21 z -1.02..-0.93  
+416 ecrou.029              nickel                 32  x 6.38..6.46 y -0.29..-0.23 z -1.01..-0.94  
+417 ondule.029             acier brosse         1372  x 6.40..6.44 y -0.30..-0.23 z -0.99..-0.96  
+418 bras.002               acier brosse          188  x 5.57..6.47 y 0.15..0.18 z -1.02..-0.69  
+419 bras.003               fonte.001             188  x 5.57..6.47 y 0.19..0.22 z -1.02..-0.69  
+420 rondelle.030           fonte.001             164  x 5.97..6.07 y 0.21..0.25 z -0.91..-0.80  
+421 ecrou.030              acier brosse          220  x 5.97..6.07 y 0.25..0.34 z -0.90..-0.81  
+422 ondule.030             acier brosse         1716  x 5.99..6.05 y 0.25..0.40 z -0.88..-0.83  
+423 rondelle.031           acier brosse          164  x 5.57..5.67 y 0.21..0.24 z -0.78..-0.69  
+424 ecrou.031              nickel                 32  x 5.58..5.66 y 0.23..0.29 z -0.77..-0.70  
+425 ondule.031             acier brosse         1372  x 5.60..5.64 y 0.23..0.30 z -0.75..-0.72  
+426 rondelle.032           acier brosse          164  x 6.37..6.47 y 0.21..0.24 z -0.78..-0.69  
+427 ecrou.032              nickel                 32  x 6.38..6.46 y 0.23..0.29 z -0.77..-0.70  
+428 ondule.032             acier brosse         1372  x 6.40..6.44 y 0.23..0.30 z -0.75..-0.72  
+429 rondelle.033           acier brosse          164  x 5.57..5.67 y 0.21..0.24 z -1.02..-0.93  
+430 ecrou.033              nickel                 32  x 5.58..5.66 y 0.23..0.29 z -1.01..-0.94  
+431 ondule.033             acier brosse         1372  x 5.60..5.64 y 0.23..0.30 z -0.99..-0.96  
+432 rondelle.034           acier brosse          164  x 6.37..6.47 y 0.21..0.24 z -1.02..-0.93  
+433 ecrou.034              nickel                 32  x 6.38..6.46 y 0.23..0.29 z -1.01..-0.94  
+434 ondule.034             acier brosse         1372  x 6.40..6.44 y 0.23..0.30 z -0.99..-0.96  
+435 ressort.002            acier brosse        14116  x 5.66..6.38 y -0.08..0.08 z -0.94..-0.78  
+436 tige                   nickel                 60  x 5.62..6.42 y -0.02..0.02 z -0.88..-0.84  
+437 archet                 contact cuivre       4516  x 5.31..6.77 y -0.24..-0.15 z -0.94..-0.61  
+438 archet.001             contact cuivre       4516  x 5.31..6.77 y 0.15..0.24 z -0.94..-0.61  
+439 sphere.012             laiton patine        2592  x 5.29..5.39 y -0.25..-0.16 z -0.99..-0.89  
+440 sphere.013             laiton patine        2592  x 5.29..5.39 y 0.16..0.25 z -0.99..-0.89  
+441 sphere.014             laiton patine        2592  x 6.69..6.79 y -0.25..-0.16 z -0.99..-0.89  
+442 sphere.015             laiton patine        2592  x 6.69..6.79 y 0.16..0.25 z -0.99..-0.89  
+443 traverse               fonte.001             188  x 5.59..5.65 y -0.20..0.20 z -0.74..-0.66  
+444 traverse.001           fonte.001             188  x 6.39..6.45 y -0.20..0.20 z -0.74..-0.66  
+445 arc.028                coeur arc             236  x 5.36..5.51 y -0.28..-0.21 z -0.71..-0.62  
+446 arc.029                halo                  236  x 5.34..5.52 y -0.29..-0.20 z -0.73..-0.61  
+447 arc.030                coeur arc             156  x 5.38..5.46 y -0.26..-0.17 z -0.69..-0.53  
+448 arc.031                halo                  156  x 5.37..5.46 y -0.27..-0.17 z -0.70..-0.53  
+449 arc.032                coeur arc             236  x 6.09..6.26 y -0.27..-0.20 z -0.75..-0.63  
+450 arc.033                halo                  236  x 6.08..6.27 y -0.28..-0.18 z -0.76..-0.62  
+451 arc.034                coeur arc             156  x 6.14..6.35 y -0.22..-0.10 z -0.92..-0.70  
+452 arc.035                halo                  156  x 6.13..6.35 y -0.23..-0.10 z -0.92..-0.70  
+453 arc.036                coeur arc             236  x 6.58..6.80 y -0.27..-0.20 z -0.69..-0.63  
+454 arc.037                halo                  236  x 6.57..6.80 y -0.29..-0.19 z -0.71..-0.61  
+455 arc.038                coeur arc             156  x 6.68..6.93 y -0.23..-0.15 z -0.84..-0.67  
+456 arc.039                halo                  156  x 6.68..6.93 y -0.24..-0.15 z -0.84..-0.66  
+457 demi-rail              rail noirci           188  x 5.90..7.50 y -0.20..0.20 z 0.42..0.62  
+458 demi-rail.001          rail noirci           188  x 5.90..7.50 y -0.23..0.23 z -0.24..-0.04  
+459 semelle cuivre         contact cuivre        188  x 5.90..7.50 y -0.12..0.12 z 0.38..0.43  
+460 semelle cuivre.001     contact cuivre        188  x 5.90..7.50 y -0.12..0.12 z -0.05..0.01  
+461 plasma                 volt                  188  x 5.90..7.50 y -0.08..0.08 z 0.11..0.26  
+462 joue                   fonte.001             768  x 5.97..6.03 y -0.66..0.66 z -0.47..0.85  
+463 joue.001               fonte.001             768  x 6.30..6.36 y -0.66..0.66 z -0.47..0.85  
+464 anneau.001             fil de cuivre        2016  x 6.02..6.09 y -0.56..0.56 z -0.37..0.75  
+465 anneau.002             fil de cuivre        2016  x 6.06..6.12 y -0.61..0.61 z -0.42..0.80  
+466 anneau.003             fil de cuivre        2016  x 6.09..6.17 y -0.56..0.56 z -0.37..0.75  
+467 anneau.004             fil de cuivre        2016  x 6.13..6.20 y -0.61..0.61 z -0.42..0.80  
+468 anneau.005             fil de cuivre        2016  x 6.17..6.24 y -0.56..0.56 z -0.37..0.75  
+469 anneau.006             fil de cuivre        2016  x 6.21..6.27 y -0.61..0.61 z -0.42..0.80  
+470 anneau.007             fil de cuivre        2016  x 6.24..6.31 y -0.56..0.56 z -0.37..0.75  
+471 borne                  porcelaine craquelee    188  x 6.08..6.25 y -0.58..-0.42 z 0.53..0.69  
+472 sphere.016             laiton patine        2592  x 6.13..6.20 y -0.60..-0.53 z 0.64..0.71  
+473 joue.002               fonte.001             768  x 6.43..6.51 y -0.66..0.66 z -0.47..0.85  
+474 joue.003               fonte.001             768  x 6.76..6.84 y -0.66..0.66 z -0.47..0.85  
+475 anneau.008             fil de cuivre        2016  x 6.49..6.56 y -0.56..0.56 z -0.37..0.75  
+476 anneau.009             fil de cuivre        2016  x 6.53..6.59 y -0.61..0.61 z -0.42..0.80  
+477 anneau.010             fil de cuivre        2016  x 6.56..6.64 y -0.56..0.56 z -0.37..0.75  
+478 anneau.011             fil de cuivre        2016  x 6.60..6.67 y -0.61..0.61 z -0.42..0.80  
+479 anneau.012             fil de cuivre        2016  x 6.64..6.71 y -0.56..0.56 z -0.37..0.75  
+480 anneau.013             fil de cuivre        2016  x 6.68..6.74 y -0.61..0.61 z -0.42..0.80  
+481 anneau.014             fil de cuivre        2016  x 6.71..6.78 y -0.56..0.56 z -0.37..0.75  
+482 borne.001              porcelaine craquelee    188  x 6.55..6.72 y -0.58..-0.42 z 0.53..0.69  
+483 sphere.017             laiton patine        2592  x 6.60..6.67 y -0.60..-0.53 z 0.64..0.71  
+484 joue.004               fonte.001             768  x 6.91..6.97 y -0.66..0.66 z -0.47..0.85  
+485 joue.005               fonte.001             768  x 7.24..7.30 y -0.66..0.66 z -0.47..0.85  
+486 anneau.015             fil de cuivre        2016  x 6.96..7.03 y -0.56..0.56 z -0.37..0.75  
+487 anneau.016             fil de cuivre        2016  x 7.00..7.06 y -0.61..0.61 z -0.42..0.80  
+488 anneau.017             fil de cuivre        2016  x 7.03..7.11 y -0.56..0.56 z -0.37..0.75  
+489 anneau.018             fil de cuivre        2016  x 7.07..7.14 y -0.61..0.61 z -0.42..0.80  
+490 anneau.019             fil de cuivre        2016  x 7.11..7.18 y -0.56..0.56 z -0.37..0.75  
+491 anneau.020             fil de cuivre        2016  x 7.15..7.21 y -0.61..0.61 z -0.42..0.80  
+492 anneau.021             fil de cuivre        2016  x 7.18..7.25 y -0.56..0.56 z -0.37..0.75  
+493 borne.002              porcelaine craquelee    188  x 7.02..7.19 y -0.58..-0.42 z 0.53..0.69  
+494 sphere.018             laiton patine        2592  x 7.07..7.14 y -0.60..-0.53 z 0.64..0.71  
+495 tirant                 laiton patine          60  x 5.93..7.40 y 0.51..0.55 z 0.46..0.50  
+496 tirant.001             laiton patine          60  x 5.93..7.40 y -0.01..0.04 z 0.77..0.82  
+497 tirant.002             laiton patine          60  x 5.93..7.40 y -0.54..-0.49 z 0.48..0.53  
+498 tirant.003             laiton patine          60  x 5.93..7.40 y -0.55..-0.51 z -0.12..-0.08  
+499 tirant.004             laiton patine          60  x 5.93..7.40 y -0.04..0.01 z -0.44..-0.39  
+500 tirant.005             laiton patine          60  x 5.93..7.40 y 0.49..0.54 z -0.15..-0.10  
+501 moyeu                  fonte.001             892  x 7.36..7.76 y -0.70..0.70 z -0.51..0.89  
+502 tete de vis            acier brosse           56  x 7.56..7.69 y 0.51..0.63 z 0.29..0.40  
+503 tete de vis.001        acier brosse           56  x 7.56..7.69 y 0.36..0.48 z 0.55..0.66  
+504 tete de vis.002        acier brosse           56  x 7.56..7.69 y 0.09..0.21 z 0.71..0.81  
+505 tete de vis.003        acier brosse           56  x 7.56..7.69 y -0.21..-0.09 z 0.71..0.81  
+506 tete de vis.004        acier brosse           56  x 7.56..7.69 y -0.48..-0.36 z 0.55..0.66  
+507 tete de vis.005        acier brosse           56  x 7.56..7.69 y -0.63..-0.51 z 0.29..0.40  
+508 tete de vis.006        acier brosse           56  x 7.56..7.69 y -0.63..-0.51 z -0.02..0.09  
+509 tete de vis.007        acier brosse           56  x 7.56..7.69 y -0.48..-0.36 z -0.28..-0.17  
+510 tete de vis.008        acier brosse           56  x 7.56..7.69 y -0.21..-0.09 z -0.43..-0.33  
+511 tete de vis.009        acier brosse           56  x 7.56..7.69 y 0.09..0.21 z -0.43..-0.33  
+512 tete de vis.010        acier brosse           56  x 7.56..7.69 y 0.36..0.48 z -0.28..-0.17  
+513 tete de vis.011        acier brosse           56  x 7.56..7.69 y 0.51..0.63 z -0.02..0.09  
+514 ondule.035             porcelaine craquelee   2396  x 7.74..8.34 y -0.22..0.22 z -0.03..0.41  
+515 tour.006               laiton patine         380  x 8.30..8.46 y -0.14..0.14 z 0.05..0.32  
+516 dard                   contact cuivre        140  x 8.44..8.98 y -0.06..0.06 z 0.12..0.25  
+517 bras.004               bras brules          2596  x 7.55..9.13 y 0.29..0.82 z 0.32..0.70  
+518 perle                  porcelaine craquelee    220  x 7.62..7.90 y 0.38..0.63 z 0.33..0.63  
+519 perle.001              porcelaine craquelee    220  x 7.73..7.99 y 0.46..0.72 z 0.38..0.68  
+520 perle.002              porcelaine craquelee    220  x 7.87..8.07 y 0.51..0.80 z 0.41..0.72  
+521 collier du bras        laiton patine         220  x 8.22..8.34 y 0.63..0.86 z 0.50..0.74  
+522 boule                  contact cuivre       2592  x 9.02..9.22 y 0.27..0.46 z 0.30..0.50  
+523 bras.005               bras brules          2596  x 7.55..9.13 y -0.09..0.09 z 0.55..1.13  
+524 perle.003              porcelaine craquelee    220  x 7.62..7.90 y -0.16..0.16 z 0.67..0.88  
+525 perle.004              porcelaine craquelee    220  x 7.73..7.99 y -0.16..0.16 z 0.75..0.99  
+526 perle.005              porcelaine craquelee    220  x 7.87..8.07 y -0.16..0.16 z 0.80..1.09  
+527 collier du bras.001    laiton patine         220  x 8.22..8.34 y -0.12..0.12 z 0.93..1.16  
+528 boule.001              contact cuivre       2592  x 9.02..9.22 y -0.10..0.10 z 0.51..0.71  
+529 bras.006               bras brules          2596  x 7.55..9.13 y -0.82..-0.29 z 0.32..0.70  
+530 perle.006              porcelaine craquelee    220  x 7.62..7.90 y -0.63..-0.38 z 0.33..0.63  
+531 perle.007              porcelaine craquelee    220  x 7.73..7.99 y -0.72..-0.46 z 0.38..0.68  
+532 perle.008              porcelaine craquelee    220  x 7.87..8.07 y -0.80..-0.51 z 0.41..0.72  
+533 collier du bras.002    laiton patine         220  x 8.22..8.34 y -0.86..-0.63 z 0.50..0.74  
+534 boule.002              contact cuivre       2592  x 9.02..9.22 y -0.46..-0.27 z 0.30..0.50  
+535 bras.007               bras brules          2596  x 7.55..9.13 y -0.82..-0.29 z -0.32..0.06  
+536 perle.009              porcelaine craquelee    220  x 7.62..7.90 y -0.63..-0.38 z -0.25..0.05  
+537 perle.010              porcelaine craquelee    220  x 7.73..7.99 y -0.72..-0.46 z -0.30..0.00  
+538 perle.011              porcelaine craquelee    220  x 7.87..8.07 y -0.80..-0.51 z -0.34..-0.03  
+539 collier du bras.003    laiton patine         220  x 8.22..8.34 y -0.86..-0.63 z -0.35..-0.12  
+540 boule.003              contact cuivre       2592  x 9.02..9.22 y -0.46..-0.27 z -0.12..0.08  
+541 bras.008               bras brules          2596  x 7.55..9.13 y -0.09..0.09 z -0.75..-0.17  
+542 perle.012              porcelaine craquelee    220  x 7.62..7.90 y -0.16..0.16 z -0.50..-0.29  
+543 perle.013              porcelaine craquelee    220  x 7.73..7.99 y -0.16..0.16 z -0.61..-0.37  
+544 perle.014              porcelaine craquelee    220  x 7.87..8.07 y -0.16..0.16 z -0.71..-0.42  
+545 collier du bras.004    laiton patine         220  x 8.22..8.34 y -0.12..0.12 z -0.79..-0.56  
+546 boule.004              contact cuivre       2592  x 9.02..9.22 y -0.10..0.10 z -0.33..-0.13  
+547 bras.009               bras brules          2596  x 7.55..9.13 y 0.29..0.82 z -0.32..0.06  
+548 perle.015              porcelaine craquelee    220  x 7.62..7.90 y 0.38..0.63 z -0.25..0.05  
+549 perle.016              porcelaine craquelee    220  x 7.73..7.99 y 0.46..0.72 z -0.30..0.00  
+550 perle.017              porcelaine craquelee    220  x 7.87..8.07 y 0.51..0.80 z -0.34..-0.03  
+551 collier du bras.005    laiton patine         220  x 8.22..8.34 y 0.63..0.86 z -0.35..-0.12  
+552 boule.005              contact cuivre       2592  x 9.02..9.22 y 0.27..0.46 z -0.12..0.08  
+553 anneau.022             contact cuivre       2016  x 8.25..8.31 y -0.89..0.89 z -0.70..1.08  
+554 arc.040                coeur arc             276  x 8.94..9.10 y -0.00..0.30 z 0.18..0.37  
+555 arc.041                halo                  276  x 8.92..9.12 y -0.01..0.33 z 0.16..0.38  
+556 arc.042                coeur arc             156  x 9.06..9.43 y -0.00..0.17 z 0.04..0.27  
+557 arc.043                halo                  156  x 9.05..9.43 y -0.01..0.18 z 0.04..0.29  
+558 arc.044                coeur arc             276  x 8.95..9.10 y -0.04..0.04 z 0.19..0.53  
+559 arc.045                halo                  276  x 8.93..9.12 y -0.05..0.05 z 0.18..0.54  
+560 arc.046                coeur arc             156  x 9.07..9.22 y 0.01..0.08 z 0.24..0.36  
+561 arc.047                halo                  156  x 9.05..9.22 y -0.01..0.09 z 0.23..0.37  
+562 arc.048                coeur arc             276  x 8.95..9.10 y -0.30..0.01 z 0.01..0.20  
+563 arc.049                halo                  276  x 8.93..9.13 y -0.32..0.03 z -0.00..0.22  
+564 arc.050                coeur arc             156  x 9.05..9.25 y -0.21..-0.10 z 0.00..0.17  
+565 arc.051                halo                  156  x 9.04..9.25 y -0.22..-0.09 z 0.00..0.18  
+566 arc.052                coeur arc             276  x 8.95..9.10 y -0.03..0.03 z -0.16..0.20  
+567 arc.053                halo                  276  x 8.93..9.13 y -0.05..0.05 z -0.18..0.21  
+568 arc.054                coeur arc             156  x 9.05..9.23 y -0.05..0.05 z -0.16..0.03  
+569 arc.055                halo                  156  x 9.04..9.23 y -0.06..0.05 z -0.16..0.04  
+570 alimentation           gaine tressee        3236  x 2.73..3.64 y -0.39..-0.08 z 0.08..0.74  
+571 cosse                  contact cuivre        188  x 3.57..3.83 y -0.13..-0.08 z 0.05..0.20  
+572 rondelle.035           fonte.001             164  x 3.69..3.83 y -0.16..-0.12 z 0.06..0.20  
+573 ecrou.035              acier brosse          220  x 3.70..3.82 y -0.25..-0.16 z 0.07..0.19  
+574 ondule.036             acier brosse         1716  x 3.72..3.80 y -0.31..-0.16 z 0.09..0.17  
+575 tour.007               laiton patine          32  x 2.69..2.84 y -0.23..-0.08 z 0.62..0.74  
+576 boite                  acier brosse          188  x 3.37..3.83 y -0.06..0.06 z 0.62..0.67  
+577 planchette             nickel                188  x 3.39..3.77 y -0.05..0.05 z 0.68..0.73  
+578 boite.001              ombre                  12  x 3.45..3.45 y -0.05..-0.05 z 0.70..0.72  
+579 boite.002              ombre                  12  x 3.48..3.49 y -0.05..-0.05 z 0.70..0.72  
+580 boite.003              ombre                  12  x 3.52..3.52 y -0.05..-0.05 z 0.70..0.73  
+581 boite.004              ombre                  12  x 3.56..3.56 y -0.05..-0.05 z 0.71..0.73  
+582 boite.005              ombre                  12  x 3.59..3.60 y -0.05..-0.05 z 0.71..0.73  
+583 boite.006              ombre                  12  x 3.63..3.63 y -0.05..-0.05 z 0.71..0.74  
+584 boite.007              ombre                  12  x 3.66..3.67 y -0.05..-0.05 z 0.72..0.74  
+585 boite.008              ombre                  12  x 3.70..3.70 y -0.05..-0.05 z 0.72..0.74  
+586 curseur                acier brosse          188  x 3.66..3.74 y -0.08..0.08 z 0.71..0.76  
+587 boite.009              fonte.001             188  x 3.39..3.41 y -0.05..-0.02 z 0.72..0.80  
+588 boite.010              fonte.001             188  x 3.39..3.41 y 0.02..0.05 z 0.72..0.80  
+589 guidon                 laiton patine         380  x 5.55..5.65 y -0.05..0.05 z 0.62..0.74  
+590 pole.001               peinture sarcelle     188  x 3.81..4.01 y 0.53..0.63 z -1.03..-0.77  
+591 rondelle.036           fonte.001             164  x 3.84..3.98 y 0.62..0.66 z -0.97..-0.83  
+592 ecrou.036              acier brosse          220  x 3.85..3.97 y 0.66..0.75 z -0.96..-0.84  
+593 ondule.037             acier brosse         1716  x 3.87..3.95 y 0.66..0.81 z -0.94..-0.86  
+594 porte-balai.006        laiton patine         188  x 3.28..3.38 y 0.38..0.56 z -0.96..-0.84  
+595 charbon.006            ombre                 188  x 3.30..3.36 y 0.34..0.41 z -0.94..-0.86  
+596 tresse.006             fil de cuivre         996  x 3.23..3.34 y 0.54..0.68 z -1.05..-0.88  
+597 porte-balai.007        laiton patine         188  x 3.42..3.52 y 0.38..0.56 z -0.96..-0.84  
+598 charbon.007            ombre                 188  x 3.44..3.50 y 0.34..0.41 z -0.94..-0.86  
+599 tresse.007             fil de cuivre         996  x 3.37..3.48 y 0.54..0.68 z -1.05..-0.88  
+600 porte-balai.008        laiton patine         188  x 3.28..3.38 y 0.28..0.48 z -0.72..-0.53  
+601 charbon.008            ombre                 188  x 3.30..3.36 y 0.25..0.36 z -0.73..-0.63  
+602 tresse.008             fil de cuivre         996  x 3.23..3.34 y 0.45..0.60 z -0.70..-0.52  
+603 porte-balai.009        laiton patine         188  x 3.42..3.52 y 0.28..0.48 z -0.72..-0.53  
+604 charbon.009            ombre                 188  x 3.44..3.50 y 0.25..0.36 z -0.73..-0.63  
+605 tresse.009             fil de cuivre         996  x 3.37..3.48 y 0.45..0.60 z -0.70..-0.52  
+606 porte-balai.010        laiton patine         188  x 3.28..3.38 y 0.28..0.48 z -1.27..-1.08  
+607 charbon.010            ombre                 188  x 3.30..3.36 y 0.25..0.36 z -1.17..-1.07  
+608 tresse.010             fil de cuivre         996  x 3.23..3.34 y 0.36..0.53 z -1.37..-1.21  
+609 porte-balai.011        laiton patine         188  x 3.42..3.52 y 0.28..0.48 z -1.27..-1.08  
+610 charbon.011            ombre                 188  x 3.44..3.50 y 0.25..0.36 z -1.17..-1.07  
+611 tresse.011             fil de cuivre         996  x 3.37..3.48 y 0.36..0.53 z -1.37..-1.21  
+612 arc.056                coeur arc             236  x 3.36..3.46 y 0.36..0.40 z -0.91..-0.83  
+613 arc.057                halo                  236  x 3.35..3.47 y 0.35..0.42 z -0.93..-0.82  
+614 arc.058                coeur arc             156  x 3.40..3.54 y 0.22..0.39 z -0.99..-0.86  
+615 arc.059                halo                  156  x 3.40..3.54 y 0.22..0.40 z -0.99..-0.86  
+616 arc.060                coeur arc             236  x 3.45..3.55 y 0.32..0.36 z -1.12..-1.03  
+617 arc.061                halo                  236  x 3.44..3.57 y 0.31..0.37 z -1.13..-1.01  
+618 arc.062                coeur arc             156  x 3.47..3.60 y 0.25..0.36 z -1.07..-0.95  
+619 arc.063                halo                  156  x 3.46..3.60 y 0.25..0.37 z -1.07..-0.94  
+620 arc.064                coeur arc             236  x 3.30..3.40 y 0.35..0.39 z -1.00..-0.91  
+621 arc.065                halo                  236  x 3.29..3.41 y 0.34..0.40 z -1.02..-0.90  
+622 arc.066                coeur arc             156  x 3.36..3.58 y 0.36..0.41 z -1.30..-0.97  
+623 arc.067                halo                  156  x 3.36..3.58 y 0.36..0.41 z -1.30..-0.97  
+624 borne.003              porcelaine craquelee    188  x 6.08..6.25 y 0.42..0.58 z 0.53..0.69  
+625 sphere.019             laiton patine        2592  x 6.13..6.20 y 0.53..0.60 z 0.64..0.71  
+626 borne.004              porcelaine craquelee    188  x 6.55..6.72 y 0.42..0.58 z 0.53..0.69  
+627 sphere.020             laiton patine        2592  x 6.60..6.67 y 0.53..0.60 z 0.64..0.71  
+628 borne.005              porcelaine craquelee    188  x 7.02..7.19 y 0.42..0.58 z 0.53..0.69  
+629 sphere.021             laiton patine        2592  x 7.07..7.14 y 0.53..0.60 z 0.64..0.71  
+630 alimentation.001       gaine tressee        3236  x 2.73..3.64 y 0.08..0.39 z 0.08..0.74  
+631 cosse.001              contact cuivre        188  x 3.57..3.83 y 0.08..0.13 z 0.05..0.20  
+632 rondelle.037           fonte.001             164  x 3.69..3.83 y 0.12..0.16 z 0.06..0.20  
+633 ecrou.037              acier brosse          220  x 3.70..3.82 y 0.16..0.25 z 0.07..0.19  
+634 ondule.038             acier brosse         1716  x 3.72..3.80 y 0.16..0.31 z 0.09..0.17  
+635 tour.008               laiton patine          32  x 2.69..2.84 y 0.08..0.23 z 0.62..0.74  
+636 sphere.022             laiton patine        2592  x 3.90..3.93 y 0.06..0.09 z 0.11..0.15  
+637 sphere.023             laiton patine        2592  x 4.47..4.50 y 0.06..0.09 z 0.11..0.15  
+638 barreau.006            fonte.001              36  x 4.10..4.12 y 0.05..0.06 z -0.02..0.28  
+639 barreau.007            fonte.001              36  x 4.28..4.30 y 0.05..0.06 z -0.02..0.28  
+640 sphere.024             laiton patine        2592  x 4.50..4.53 y 0.06..0.09 z 0.11..0.15  
+641 sphere.025             laiton patine        2592  x 5.07..5.10 y 0.06..0.09 z 0.11..0.15  
+642 barreau.008            fonte.001              36  x 4.70..4.72 y 0.05..0.06 z -0.02..0.28  
+643 barreau.009            fonte.001              36  x 4.88..4.90 y 0.05..0.06 z -0.02..0.28  
+644 sphere.026             laiton patine        2592  x 5.10..5.13 y 0.06..0.09 z 0.11..0.15  
+645 sphere.027             laiton patine        2592  x 5.67..5.70 y 0.06..0.09 z 0.11..0.15  
+646 barreau.010            fonte.001              36  x 5.30..5.32 y 0.05..0.06 z -0.02..0.28  
+647 barreau.011            fonte.001              36  x 5.48..5.50 y 0.05..0.06 z -0.02..0.28  
+648 tuyau.001              caoutchouc           3236  x 4.89..5.30 y 0.05..0.43 z -1.43..-0.51  
+649 raccord.002            laiton patine          32  x 4.85..5.06 y -0.01..0.23 z -1.27..-1.04  
+650 raccord.003            laiton patine          32  x 5.14..5.34 y 0.04..0.27 z -0.68..-0.46  
+651 rondelle.038           fonte.001             164  x 5.26..5.42 y 0.16..0.20 z -0.45..-0.29  
+652 ecrou.038              acier brosse          220  x 5.27..5.41 y 0.20..0.29 z -0.44..-0.30  
+653 ondule.039             acier brosse         1716  x 5.30..5.38 y 0.20..0.35 z -0.41..-0.33  
+654 rondelle.039           acier brosse          164  x 5.62..5.74 y 0.11..0.14 z -0.59..-0.48  
+655 ecrou.039              nickel                 32  x 5.64..5.72 y 0.13..0.19 z -0.57..-0.50  
+656 ondule.040             acier brosse         1372  x 5.66..5.70 y 0.13..0.20 z -0.56..-0.51  
+657 rondelle.040           acier brosse          164  x 6.26..6.38 y 0.11..0.14 z -0.59..-0.48  
+658 ecrou.040              nickel                 32  x 6.28..6.36 y 0.13..0.19 z -0.57..-0.50  
+659 ondule.041             acier brosse         1372  x 6.30..6.34 y 0.13..0.20 z -0.56..-0.51  
+660 rondelle.041           acier brosse          164  x 6.90..7.02 y 0.11..0.14 z -0.59..-0.48  
+661 ecrou.041              nickel                 32  x 6.92..7.00 y 0.13..0.19 z -0.57..-0.50  
+662 ondule.042             acier brosse         1372  x 6.94..6.98 y 0.13..0.20 z -0.56..-0.51  
+663 rondelle.042           fonte.001             164  x 5.38..5.50 y 0.11..0.15 z -1.28..-1.16  
+664 ecrou.042              acier brosse          220  x 5.39..5.49 y 0.15..0.24 z -1.27..-1.17  
+665 ondule.043             acier brosse         1716  x 5.41..5.47 y 0.15..0.30 z -1.25..-1.19  
+666 rondelle.043           fonte.001             164  x 6.94..7.06 y 0.11..0.15 z -1.28..-1.16  
+667 ecrou.043              acier brosse          220  x 6.95..7.05 y 0.15..0.24 z -1.27..-1.17  
+668 ondule.044             acier brosse         1716  x 6.97..7.03 y 0.15..0.30 z -1.25..-1.19  
+669 arc.068                coeur arc             236  x 5.35..5.51 y 0.20..0.28 z -0.70..-0.63  
+670 arc.069                halo                  236  x 5.34..5.52 y 0.18..0.30 z -0.72..-0.61  
+671 arc.070                coeur arc             156  x 5.44..5.63 y 0.18..0.24 z -0.69..-0.67  
+672 arc.071                halo                  156  x 5.43..5.63 y 0.18..0.25 z -0.69..-0.66  
+673 arc.072                coeur arc             236  x 6.09..6.27 y 0.19..0.27 z -0.74..-0.63  
+674 arc.073                halo                  236  x 6.08..6.28 y 0.18..0.29 z -0.76..-0.62  
+675 arc.074                coeur arc             156  x 6.17..6.51 y 0.08..0.26 z -0.67..-0.53  
+676 arc.075                halo                  156  x 6.17..6.52 y 0.08..0.27 z -0.68..-0.52  
+677 arc.076                coeur arc             236  x 6.58..6.80 y 0.20..0.27 z -0.69..-0.63  
+678 arc.077                halo                  236  x 6.57..6.82 y 0.19..0.28 z -0.70..-0.61  
+679 arc.078                coeur arc             156  x 6.67..6.83 y 0.15..0.27 z -0.76..-0.64  
+680 arc.079                halo                  156  x 6.66..6.83 y 0.15..0.28 z -0.76..-0.63  
+681 rivet.005              acier brosse          108  x 1.99..2.05 y 0.24..0.27 z -0.36..-0.30  
+682 rivet.006              acier brosse          108  x 2.23..2.29 y 0.24..0.27 z -0.36..-0.30  
+683 rivet.007              acier brosse          108  x 2.47..2.53 y 0.24..0.27 z -0.36..-0.30  
+684 rivet.008              acier brosse          108  x 2.71..2.77 y 0.24..0.27 z -0.36..-0.30  
+685 rivet.009              acier brosse          108  x 2.95..3.01 y 0.24..0.27 z -0.36..-0.30  
+686 vis.002                nickel                188  x 0.43..0.54 y 0.27..0.32 z 0.36..0.48  
+687 fente.002              ombre                  12  x 0.46..0.51 y 0.31..0.32 z 0.39..0.45  
+688 vis.003                nickel                188  x 0.43..0.54 y 0.27..0.32 z -1.08..-0.96  
+689 fente.003              ombre                  12  x 0.45..0.52 y 0.31..0.32 z -1.04..-1.00  
+690 rondelle.044           fonte.001             164  x 1.73..1.87 y 0.22..0.26 z -0.47..-0.33  
+691 ecrou.044              acier brosse          220  x 1.74..1.86 y 0.26..0.35 z -0.46..-0.34  
+692 ondule.045             acier brosse         1716  x 1.77..1.83 y 0.26..0.41 z -0.43..-0.37  
+693 rondelle.045           fonte.001             164  x 0.53..0.67 y 0.22..0.26 z -1.17..-1.03  
+694 ecrou.045              acier brosse          220  x 0.54..0.66 y 0.26..0.35 z -1.16..-1.04  
+695 ondule.046             acier brosse         1716  x 0.57..0.63 y 0.26..0.41 z -1.13..-1.07  
+696 rondelle.046           acier brosse          164  x 1.17..1.28 y 0.22..0.25 z -0.65..-0.55  
+697 ecrou.046              nickel                 32  x 1.19..1.26 y 0.25..0.30 z -0.63..-0.57  
+698 ondule.047             acier brosse         1372  x 1.20..1.24 y 0.25..0.32 z -0.62..-0.58  
+699 rondelle.047           acier brosse          164  x 1.33..1.43 y 0.22..0.25 z -0.92..-0.81  
+700 ecrou.047              nickel                 32  x 1.34..1.42 y 0.25..0.30 z -0.90..-0.83  
+701 ondule.048             acier brosse         1372  x 1.36..1.40 y 0.25..0.32 z -0.89..-0.84  
+702 rondelle.048           acier brosse          164  x 1.02..1.13 y 0.22..0.25 z -0.74..-0.63  
+703 ecrou.048              nickel                 32  x 1.04..1.12 y 0.25..0.30 z -0.72..-0.65  
+704 ondule.049             acier brosse         1372  x 1.06..1.10 y 0.25..0.32 z -0.71..-0.67  
+705 rondelle.049           acier brosse          164  x 1.18..1.28 y 0.22..0.25 z -1.00..-0.90  
+706 ecrou.049              nickel                 32  x 1.19..1.27 y 0.25..0.30 z -0.98..-0.92  
+707 ondule.050             acier brosse         1372  x 1.21..1.25 y 0.25..0.32 z -0.97..-0.93  

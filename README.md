@@ -11,3 +11,7 @@
 3. Ouvrir le fichier .rbxl dans Studio, puis appuyer sur F5.
 
 Les 1 408 scripts extraits se trouvent dans le dossier **src** du ZIP. Le fichier **scripts.json** les associe aux instances du lieu. Les modifications de ces copies restent indépendantes du fichier .rbxl.
+
+## Armes spéciales (en cours)
+
+Sept armes spéciales sont en préparation dans le dossier [armes-speciales](armes-speciales/) : dessins Blender, modèles pour Roblox et effets de tir. Elles ne sont pas encore dans le jeu. Pour reprendre ce travail, avec ou sans IA, commencer par [armes-speciales/README.md](armes-speciales/README.md).

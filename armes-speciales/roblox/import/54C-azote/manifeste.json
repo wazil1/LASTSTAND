@@ -1,0 +1,976 @@
+{
+ "version": 1,
+ "arme": "54C-azote",
+ "repere": "studs, relatif au centre de l arme : X droite, Y haut, bouche vers -Z",
+ "dimensions": [
+  1.3388,
+  2.61093,
+  8.24405
+ ],
+ "triangles": 35102,
+ "fbx": {
+  "fichier": "54C-azote.fbx",
+  "octets": 2559276
+ },
+ "pieces": {
+  "Crosse": {
+   "atlas": "crosse",
+   "type": "texture",
+   "triangles": 2156,
+   "sommets": 1134,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mobile": false,
+   "centre": [
+    -0.01484,
+    0.34048,
+    2.92459
+   ],
+   "taille": [
+    1.04571,
+    1.66928,
+    2.39487
+   ],
+   "doubleFace": false,
+   "trianglesPlats": 4
+  },
+  "Bouteilles": {
+   "atlas": "bouteilles",
+   "type": "texture",
+   "triangles": 2396,
+   "sommets": 1232,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mobile": false,
+   "centre": [
+    -0.01284,
+    0.76905,
+    2.73778
+   ],
+   "taille": [
+    0.934,
+    0.78552,
+    2.09
+   ],
+   "doubleFace": false
+  },
+  "Carter": {
+   "atlas": "carter",
+   "type": "texture",
+   "triangles": 7952,
+   "sommets": 4170,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mobile": false,
+   "centre": [
+    -0.01484,
+    0.54992,
+    1.38983
+   ],
+   "taille": [
+    0.77,
+    1.17476,
+    1.7341
+   ],
+   "doubleFace": false
+  },
+  "Vilebrequin": {
+   "atlas": "meca",
+   "type": "texture",
+   "triangles": 1208,
+   "sommets": 620,
+   "pivot": [
+    -0.01484,
+    0.53712,
+    1.21278
+   ],
+   "mobile": true,
+   "centre": [
+    -0.01484,
+    0.53712,
+    1.21278
+   ],
+   "taille": [
+    0.5,
+    0.43075,
+    0.43075
+   ],
+   "doubleFace": false
+  },
+  "Piston_Arriere": {
+   "atlas": "meca",
+   "type": "texture",
+   "triangles": 128,
+   "sommets": 72,
+   "pivot": [
+    -0.01484,
+    0.53712,
+    1.21278
+   ],
+   "mobile": true,
+   "centre": [
+    -0.01484,
+    0.60887,
+    1.2981
+   ],
+   "taille": [
+    0.468,
+    0.1851,
+    0.20183
+   ],
+   "doubleFace": false
+  },
+  "Piston_Avant": {
+   "atlas": "meca",
+   "type": "texture",
+   "triangles": 128,
+   "sommets": 72,
+   "pivot": [
+    -0.01484,
+    0.53712,
+    1.21278
+   ],
+   "mobile": true,
+   "centre": [
+    -0.01484,
+    0.60887,
+    1.12747
+   ],
+   "taille": [
+    0.348,
+    0.1851,
+    0.20183
+   ],
+   "doubleFace": false
+  },
+  "Aiguille": {
+   "atlas": "meca",
+   "type": "texture",
+   "triangles": 12,
+   "sommets": 8,
+   "pivot": [
+    0.35116,
+    0.33212,
+    0.74278
+   ],
+   "mobile": true,
+   "centre": [
+    0.35116,
+    0.34963,
+    0.75668
+   ],
+   "taille": [
+    0.006,
+    0.07376,
+    0.06259
+   ],
+   "doubleFace": false
+  },
+  "Aiguille_Gauche": {
+   "atlas": "meca",
+   "type": "texture",
+   "triangles": 12,
+   "sommets": 8,
+   "pivot": [
+    -0.38084,
+    0.33212,
+    0.74278
+   ],
+   "mobile": true,
+   "centre": [
+    -0.38084,
+    0.34963,
+    0.72888
+   ],
+   "taille": [
+    0.006,
+    0.07376,
+    0.06259
+   ],
+   "doubleFace": false
+  },
+  "Poignees": {
+   "atlas": "poignees",
+   "type": "texture",
+   "triangles": 5008,
+   "sommets": 2684,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mobile": false,
+   "centre": [
+    0.00907,
+    -0.61667,
+    0.60411
+   ],
+   "taille": [
+    0.4478,
+    1.37758,
+    2.80891
+   ],
+   "doubleFace": false
+  },
+  "Detente": {
+   "atlas": "poignees",
+   "type": "texture",
+   "triangles": 172,
+   "sommets": 104,
+   "pivot": [
+    -0.01484,
+    0.04212,
+    1.00278
+   ],
+   "mobile": true,
+   "centre": [
+    -0.01484,
+    -0.08253,
+    0.97814
+   ],
+   "taille": [
+    0.0792,
+    0.27976,
+    0.1224
+   ],
+   "doubleFace": false
+  },
+  "Canon": {
+   "atlas": "canon",
+   "type": "texture",
+   "triangles": 8316,
+   "sommets": 4246,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mobile": false,
+   "centre": [
+    -0.01484,
+    0.66388,
+    -0.51695
+   ],
+   "taille": [
+    0.78,
+    1.28318,
+    2.94559
+   ],
+   "doubleFace": false
+  },
+  "Tete": {
+   "atlas": "tete",
+   "type": "texture",
+   "triangles": 2240,
+   "sommets": 1170,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mobile": false,
+   "centre": [
+    0.05744,
+    0.66113,
+    -2.98462
+   ],
+   "taille": [
+    1.12822,
+    1.10322,
+    2.27481
+   ],
+   "doubleFace": false
+  },
+  "Glace": {
+   "atlas": "glace",
+   "type": "alpha",
+   "triangles": 3818,
+   "sommets": 2077,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mobile": false,
+   "centre": [
+    0.0,
+    0.33907,
+    -1.68557
+   ],
+   "taille": [
+    1.3388,
+    1.24556,
+    3.9233
+   ],
+   "doubleFace": false
+  },
+  "Azote_Reservoir": {
+   "atlas": "lueur",
+   "type": "texture",
+   "triangles": 500,
+   "sommets": 252,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mobile": false,
+   "centre": [
+    -0.01484,
+    0.88212,
+    2.78278
+   ],
+   "taille": [
+    0.423,
+    0.41657,
+    1.7
+   ],
+   "doubleFace": false
+  },
+  "Azote_Canon": {
+   "atlas": "lueur",
+   "type": "texture",
+   "triangles": 488,
+   "sommets": 260,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mobile": false,
+   "centre": [
+    -0.0023,
+    0.5472,
+    -1.51282
+   ],
+   "taille": [
+    1.18696,
+    0.75229,
+    3.8712
+   ],
+   "doubleFace": false
+  },
+  "Verre_Reservoir": {
+   "atlas": "verre",
+   "type": "verre",
+   "triangles": 500,
+   "sommets": 252,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mobile": false,
+   "centre": [
+    -0.01484,
+    0.88212,
+    2.78278
+   ],
+   "taille": [
+    0.47,
+    0.46286,
+    1.78
+   ],
+   "doubleFace": false,
+   "verre": {
+    "couleur": [
+     89,
+     129,
+     149
+    ],
+    "transparence": 0.9,
+    "rugosite": 0.06
+   }
+  },
+  "Verre_Canon": {
+   "atlas": "verre",
+   "type": "verre",
+   "triangles": 68,
+   "sommets": 36,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mobile": false,
+   "centre": [
+    -0.01484,
+    0.56212,
+    -0.65222
+   ],
+   "taille": [
+    0.37,
+    0.36438,
+    2.15
+   ],
+   "doubleFace": false,
+   "verre": {
+    "couleur": [
+     89,
+     129,
+     149
+    ],
+    "transparence": 0.9,
+    "rugosite": 0.06
+   }
+  }
+ },
+ "memePivot": [
+  [
+   "Vilebrequin",
+   "Piston_Arriere",
+   "Piston_Avant"
+  ]
+ ],
+ "attaches": {
+  "Bouche": [
+   -0.01484,
+   0.56212,
+   -2.62722
+  ],
+  "Buse_1": [
+   0.21516,
+   0.63212,
+   -2.62722
+  ],
+  "Buse_2": [
+   -0.06484,
+   0.33212,
+   -2.62722
+  ],
+  "Buse_3": [
+   -0.19484,
+   0.72212,
+   -2.62722
+  ],
+  "Pointe": [
+   -0.01484,
+   0.56212,
+   -3.64722
+  ],
+  "MainDroite": [
+   -0.01484,
+   -0.43788,
+   1.72278
+  ],
+  "MainGauche": [
+   -0.01484,
+   -0.45788,
+   -0.00722
+  ]
+ },
+ "atlas": {
+  "bouteilles": {
+   "images": {
+    "couleur": {
+     "empreinte": "b8fa4ba72e9f",
+     "fichier": "54C_bouteilles_couleur_b8fa4ba72e9f.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 1432540,
+     "octets_origine": 1432540
+    },
+    "metal": {
+     "empreinte": "c7687666ea39",
+     "fichier": "54C_bouteilles_metal_c7687666ea39.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 298012,
+     "octets_origine": 527324
+    },
+    "normale": {
+     "empreinte": "cdd1109816cf",
+     "fichier": "54C_bouteilles_normale_cdd1109816cf.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 1608524,
+     "octets_origine": 1608524
+    },
+    "rugosite": {
+     "empreinte": "36aa99d6079c",
+     "fichier": "54C_bouteilles_rugosite_36aa99d6079c.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 413269,
+     "octets_origine": 700922
+    }
+   },
+   "constantes": {}
+  },
+  "canon": {
+   "images": {
+    "couleur": {
+     "empreinte": "17bb5701544c",
+     "fichier": "54C_canon_couleur_17bb5701544c.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 1253146,
+     "octets_origine": 1253146
+    },
+    "lumiere": {
+     "empreinte": "316a785342c4",
+     "fichier": "54C_canon_lumiere_316a785342c4.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 14632,
+     "octets_origine": 40458
+    },
+    "metal": {
+     "empreinte": "66a475877b44",
+     "fichier": "54C_canon_metal_66a475877b44.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 310597,
+     "octets_origine": 550357
+    },
+    "normale": {
+     "empreinte": "5d84fbae8c3b",
+     "fichier": "54C_canon_normale_5d84fbae8c3b.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 1486643,
+     "octets_origine": 1486643
+    },
+    "rugosite": {
+     "empreinte": "96c0a7f66fbc",
+     "fichier": "54C_canon_rugosite_96c0a7f66fbc.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 385853,
+     "octets_origine": 667511
+    }
+   },
+   "constantes": {},
+   "emission": {
+    "dejaCorrigee": true,
+    "force": 0.1661,
+    "teinte": [
+     1.0,
+     0.78141,
+     0.73052
+    ],
+    "couleurSousMasque": [
+     0.14786,
+     0.37786,
+     0.57661
+    ],
+    "partSombre": 0.0,
+    "forceCompensee": 0.1661,
+    "teinteCompensee": [
+     1.0,
+     0.78141,
+     0.73052
+    ]
+   }
+  },
+  "carter": {
+   "images": {
+    "couleur": {
+     "empreinte": "c0e877e047b3",
+     "fichier": "54C_carter_couleur_c0e877e047b3.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 1430276,
+     "octets_origine": 1430276
+    },
+    "metal": {
+     "empreinte": "fe83d9f67138",
+     "fichier": "54C_carter_metal_fe83d9f67138.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 362460,
+     "octets_origine": 635106
+    },
+    "normale": {
+     "empreinte": "d2be743ebaf4",
+     "fichier": "54C_carter_normale_d2be743ebaf4.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 1725742,
+     "octets_origine": 1725742
+    },
+    "rugosite": {
+     "empreinte": "c660ba081c49",
+     "fichier": "54C_carter_rugosite_c660ba081c49.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 427055,
+     "octets_origine": 725884
+    }
+   },
+   "constantes": {}
+  },
+  "crosse": {
+   "images": {
+    "couleur": {
+     "empreinte": "742e10523182",
+     "fichier": "54C_crosse_couleur_742e10523182.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 1311374,
+     "octets_origine": 1311374
+    },
+    "metal": {
+     "empreinte": "0735c432364b",
+     "fichier": "54C_crosse_metal_0735c432364b.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 115740,
+     "octets_origine": 225151
+    },
+    "normale": {
+     "empreinte": "6518d22f235c",
+     "fichier": "54C_crosse_normale_6518d22f235c.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 1731634,
+     "octets_origine": 1731634
+    },
+    "rugosite": {
+     "empreinte": "8cd30fd36a15",
+     "fichier": "54C_crosse_rugosite_8cd30fd36a15.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 461883,
+     "octets_origine": 772126
+    }
+   },
+   "constantes": {}
+  },
+  "glace": {
+   "images": {
+    "couleur": {
+     "empreinte": "42adce4fc8a7",
+     "fichier": "54C_glace_couleur_42adce4fc8a7.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 1185868,
+     "octets_origine": 1185868
+    },
+    "lumiere": {
+     "empreinte": "eb32eb14fe0d",
+     "fichier": "54C_glace_lumiere_eb32eb14fe0d.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 171740,
+     "octets_origine": 348135
+    },
+    "metal": {
+     "empreinte": "514230e8edba",
+     "fichier": "58A_courant_metal_514230e8edba.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 1097,
+     "octets_origine": 13995
+    },
+    "normale": {
+     "empreinte": "2e657b6bbfc7",
+     "fichier": "54C_glace_normale_2e657b6bbfc7.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 1518612,
+     "octets_origine": 1518612
+    },
+    "rugosite": {
+     "empreinte": "5c12bca2fc46",
+     "fichier": "54C_glace_rugosite_5c12bca2fc46.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 410082,
+     "octets_origine": 705802
+    }
+   },
+   "constantes": {
+    "metal": 0
+   },
+   "emission": {
+    "dejaCorrigee": true,
+    "force": 0.7455,
+    "teinte": [
+     0.25209,
+     0.71568,
+     1.0
+    ],
+    "couleurSousMasque": [
+     0.36794,
+     0.67805,
+     0.94731
+    ],
+    "partSombre": 0.0,
+    "forceCompensee": 0.7455,
+    "teinteCompensee": [
+     0.25209,
+     0.71568,
+     1.0
+    ]
+   }
+  },
+  "lueur": {
+   "images": {
+    "couleur": {
+     "empreinte": "172d72de84d9",
+     "fichier": "54C_lueur_couleur_172d72de84d9.png",
+     "taille": [
+      512,
+      512
+     ],
+     "octets": 343733,
+     "octets_origine": 343733
+    },
+    "lumiere": {
+     "empreinte": "2325f8d7de4f",
+     "fichier": "54C_lueur_lumiere_2325f8d7de4f.png",
+     "taille": [
+      512,
+      512
+     ],
+     "octets": 140227,
+     "octets_origine": 234527
+    },
+    "metal": {
+     "empreinte": "5713cc8cab1b",
+     "fichier": "58A_disque_metal_5713cc8cab1b.png",
+     "taille": [
+      512,
+      512
+     ],
+     "octets": 334,
+     "octets_origine": 3693
+    },
+    "normale": {
+     "empreinte": "59c91f1132e0",
+     "fichier": "54C_lueur_normale_59c91f1132e0.png",
+     "taille": [
+      512,
+      512
+     ],
+     "octets": 143232,
+     "octets_origine": 143232
+    },
+    "rugosite": {
+     "empreinte": "1688a62a7cfe",
+     "fichier": "54C_lueur_rugosite_1688a62a7cfe.png",
+     "taille": [
+      512,
+      512
+     ],
+     "octets": 1490,
+     "octets_origine": 6955
+    }
+   },
+   "constantes": {
+    "metal": 0
+   },
+   "emission": {
+    "dejaCorrigee": true,
+    "force": 3.487,
+    "teinte": [
+     0.23497,
+     0.87632,
+     1.0
+    ],
+    "couleurSousMasque": [
+     0.02839,
+     0.18224,
+     0.31535
+    ],
+    "partSombre": 0.0,
+    "forceCompensee": 3.487,
+    "teinteCompensee": [
+     0.23497,
+     0.87632,
+     1.0
+    ]
+   }
+  },
+  "meca": {
+   "images": {
+    "couleur": {
+     "empreinte": "6b0096181305",
+     "fichier": "54C_meca_couleur_6b0096181305.png",
+     "taille": [
+      512,
+      512
+     ],
+     "octets": 373148,
+     "octets_origine": 373148
+    },
+    "metal": {
+     "empreinte": "3e65e9506798",
+     "fichier": "54C_meca_metal_3e65e9506798.png",
+     "taille": [
+      512,
+      512
+     ],
+     "octets": 142695,
+     "octets_origine": 239078
+    },
+    "normale": {
+     "empreinte": "a4e8bf3c4d14",
+     "fichier": "54C_meca_normale_a4e8bf3c4d14.png",
+     "taille": [
+      512,
+      512
+     ],
+     "octets": 436071,
+     "octets_origine": 436071
+    },
+    "rugosite": {
+     "empreinte": "b48495339255",
+     "fichier": "54C_meca_rugosite_b48495339255.png",
+     "taille": [
+      512,
+      512
+     ],
+     "octets": 126768,
+     "octets_origine": 210386
+    }
+   },
+   "constantes": {}
+  },
+  "poignees": {
+   "images": {
+    "couleur": {
+     "empreinte": "b63aa4ba3849",
+     "fichier": "54C_poignees_couleur_b63aa4ba3849.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 1369085,
+     "octets_origine": 1369085
+    },
+    "metal": {
+     "empreinte": "3ad63c4cf5fe",
+     "fichier": "54C_poignees_metal_3ad63c4cf5fe.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 204632,
+     "octets_origine": 379258
+    },
+    "normale": {
+     "empreinte": "e721d32dde6a",
+     "fichier": "54C_poignees_normale_e721d32dde6a.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 1611298,
+     "octets_origine": 1611298
+    },
+    "rugosite": {
+     "empreinte": "e07597ca5057",
+     "fichier": "54C_poignees_rugosite_e07597ca5057.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 455388,
+     "octets_origine": 779541
+    }
+   },
+   "constantes": {}
+  },
+  "tete": {
+   "images": {
+    "couleur": {
+     "empreinte": "3a3df8147c70",
+     "fichier": "54C_tete_couleur_3a3df8147c70.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 1211839,
+     "octets_origine": 1211839
+    },
+    "metal": {
+     "empreinte": "7da896e918b2",
+     "fichier": "54C_tete_metal_7da896e918b2.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 413002,
+     "octets_origine": 720481
+    },
+    "normale": {
+     "empreinte": "9515cda48f66",
+     "fichier": "54C_tete_normale_9515cda48f66.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 1362672,
+     "octets_origine": 1362672
+    },
+    "rugosite": {
+     "empreinte": "7e04943dcb3e",
+     "fichier": "54C_tete_rugosite_7e04943dcb3e.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 382518,
+     "octets_origine": 671325
+    }
+   },
+   "constantes": {}
+  }
+ },
+ "avertissements": []
+}

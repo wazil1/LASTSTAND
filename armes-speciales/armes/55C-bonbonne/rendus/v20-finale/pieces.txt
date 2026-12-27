@@ -1,0 +1,67 @@
+total objets 435 triangles 835704
+embouchure             MESH   n=1   tri=2304    x 0.00..0.64  y -0.25..0.25  z -0.25..0.25
+tube                   MESH   n=1   tri=252     x 0.50..4.90  y -0.12..0.12  z -0.12..0.12
+corps vipere           MESH   n=1   tri=29036   x 0.77..4.92  y -0.31..0.32  z -0.32..0.32
+berceau                CURVE  n=1   tri=6436    x 3.87..4.57  y -0.57..-0.30  z -0.05..0.01
+bord tresse            CURVE  n=3   tri=49920   x 3.89..4.61  y -1.03..-0.30  z -0.18..-0.08
+brin                   CURVE  n=20  tri=99024   x 3.91..4.60  y -1.01..-0.28  z -0.47..-0.12
+cercle                 MESH   n=1   tri=720     x 3.91..4.59  y -1.00..-0.32  z -0.13..-0.05
+arceau                 CURVE  n=5   tri=12980   x 3.92..4.59  y -1.00..-0.36  z -0.12..0.34
+montant                CURVE  n=26  tri=38376   x 3.92..4.58  y -0.99..-0.33  z -0.46..-0.13
+anneau                 MESH   n=2   tri=4032    x 3.93..5.53  y -0.98..0.29  z -0.29..0.29
+verre bonbonne         MESH   n=1   tri=17084   x 3.94..4.56  y -0.97..-0.35  z -0.43..0.45
+langue                 CURVE  n=2   tri=3912    x 3.95..4.18  y -0.58..-0.41  z 0.05..0.17
+liquide bonbonne       MESH   n=1   tri=8352    x 3.95..4.54  y -0.96..-0.37  z -0.41..0.14
+bulles                 MESH   n=1   tri=3520    x 3.96..4.46  y -0.78..-0.39  z -0.15..0.13
+baie                   MESH   n=13  tri=33696   x 3.97..4.34  y -0.68..-0.44  z -0.24..-0.08
+collier de bulles      MESH   n=1   tri=20800   x 3.98..4.50  y -0.92..-0.41  z 0.12..0.15
+serpent                MESH   n=1   tri=28232   x 4.00..4.48  y -0.90..-0.41  z -0.23..0.20
+coeur                  MESH   n=6   tri=15552   x 4.03..4.46  y -0.84..-0.49  z -0.16..0.14
+radicelle              CURVE  n=48  tri=63168   x 4.03..4.49  y -0.93..-0.51  z -0.26..0.17
+crochet                CURVE  n=4   tri=5264    x 4.03..6.41  y -0.57..0.12  z 0.03..0.27
+machoire               MESH   n=2   tri=952     x 4.03..6.28  y -0.70..0.24  z -0.50..0.09
+tete                   MESH   n=2   tri=1312    x 4.04..6.46  y -0.70..0.26  z -0.14..0.38
+dent bas               CURVE  n=4   tri=2704    x 4.05..6.25  y -0.53..0.09  z -0.42..0.03
+bride                  MESH   n=1   tri=284     x 4.05..4.39  y -0.85..-0.51  z 0.41..0.49
+narine                 MESH   n=4   tri=10368   x 4.06..6.42  y -0.54..0.06  z 0.26..0.36
+boulon                 MESH   n=8   tri=256     x 4.06..4.38  y -0.83..-0.52  z 0.39..0.44
+palais                 MESH   n=4   tri=10368   x 4.06..6.34  y -0.64..0.15  z -0.42..0.23
+racine                 CURVE  n=16  tri=62016   x 4.07..4.49  y -0.91..-0.54  z -0.23..0.20
+gencive                CURVE  n=4   tri=5264    x 4.07..6.20  y -0.63..0.09  z -0.39..0.08
+coulure de cire        CURVE  n=3   tri=3948    x 4.08..4.19  y -0.68..-0.54  z 0.22..0.31
+entonnoir              MESH   n=1   tri=572     x 4.10..4.35  y -0.80..-0.55  z 0.29..0.44
+cire                   MESH   n=1   tri=380     x 4.10..4.36  y -0.80..-0.54  z 0.26..0.31
+arcade                 CURVE  n=4   tri=5264    x 4.10..6.18  y -0.66..0.24  z 0.19..0.36
+oeil                   MESH   n=4   tri=10368   x 4.11..6.13  y -0.65..0.21  z 0.19..0.30
+pupille                MESH   n=4   tri=10368   x 4.11..6.10  y -0.64..0.21  z 0.19..0.30
+console                MESH   n=2   tri=376     x 4.11..4.35  y -0.33..-0.08  z -0.05..0.02
+bague tube             MESH   n=2   tri=1720    x 4.13..4.58  y -0.14..0.14  z -0.14..0.14
+ecrou                  MESH   n=2   tri=88      x 4.15..4.61  y -0.75..0.07  z 0.06..0.58
+gorge                  MESH   n=2   tri=5184    x 4.17..5.86  y -0.66..0.16  z -0.17..0.12
+tuyau                  CURVE  n=1   tri=3236    x 4.18..4.58  y -0.72..0.04  z 0.09..0.71
+tour                   MESH   n=2   tri=760     x 4.90..5.48  y -0.25..0.25  z -0.25..0.25
+touffe                 MESH   n=16  tri=30496   x 4.91..5.05  y -0.30..0.30  z -0.30..0.30
+tambour                MESH   n=1   tri=572     x 4.96..5.42  y -0.21..0.21  z -0.21..0.21
+culot                  MESH   n=16  tri=3520    x 5.03..5.07  y -0.30..0.30  z -0.30..0.30
+ampoule                MESH   n=16  tri=23232   x 5.05..5.25  y -0.32..0.32  z -0.32..0.32
+acide ampoule          MESH   n=16  tri=18240   x 5.05..5.25  y -0.31..0.31  z -0.31..0.31
+boucle                 MESH   n=2   tri=376     x 5.07..5.22  y -0.31..-0.28  z -0.15..-0.10
+cuir boucle            MESH   n=2   tri=376     x 5.08..5.21  y -0.31..-0.28  z -0.14..-0.10
+sangle                 MESH   n=2   tri=1536    x 5.08..5.21  y -0.33..0.33  z -0.33..0.33
+rivet sangle           MESH   n=32  tri=82944   x 5.09..5.20  y -0.33..0.33  z -0.33..0.33
+ecrou fleche           MESH   n=16  tri=704     x 5.23..5.28  y -0.32..0.32  z -0.32..0.32
+embout fleche          MESH   n=16  tri=3008    x 5.27..5.33  y -0.31..0.31  z -0.31..0.31
+aiguille               MESH   n=16  tri=1856    x 5.32..5.50  y -0.31..0.31  z -0.31..0.31
+crete                  CURVE  n=6   tri=7896    x 5.35..6.06  y -0.03..0.03  z 0.07..0.36
+couronne               MESH   n=1   tri=1148    x 5.37..5.44  y -0.29..0.29  z -0.29..0.29
+disque                 MESH   n=1   tri=188     x 5.42..5.43  y -0.14..0.14  z -0.14..0.14
+cone                   MESH   n=1   tri=2444    x 5.42..5.53  y -0.28..0.28  z -0.28..0.28
+venin                  MESH   n=16  tri=13376   x 5.43..5.51  y -0.32..0.32  z -0.32..0.32
+rivet cone             MESH   n=12  tri=31104   x 5.46..5.47  y -0.28..0.28  z -0.28..0.28
+canon                  MESH   n=1   tri=480     x 5.46..5.66  y -0.18..0.18  z -0.18..0.18
+bague                  MESH   n=1   tri=476     x 5.52..5.64  y -0.29..0.29  z -0.29..0.29
+collerette             CURVE  n=6   tri=7896    x 5.54..5.85  y -0.39..0.39  z -0.15..0.24
+cou bronze             MESH   n=1   tri=3068    x 5.62..5.85  y -0.26..0.26  z -0.25..0.25
+dent                   CURVE  n=20  tri=13520   x 5.92..6.43  y -0.23..0.23  z -0.45..0.28
+goutte                 MESH   n=5   tri=8800    x 6.03..6.42  y -0.16..0.12  z -0.76..0.07
+lueur                  LIGHT  n=1   tri=0       x 6.08..6.08  y 0.00..0.00  z -0.01..-0.01

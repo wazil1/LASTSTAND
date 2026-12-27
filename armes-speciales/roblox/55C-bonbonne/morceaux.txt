@@ -1,0 +1,434 @@
+  0 verre bonbonne         verre souffle       17084  x 3.94..4.56 y -0.97..-0.35 z -0.43..0.45  
+  1 liquide bonbonne       acide                8352  x 3.95..4.54 y -0.96..-0.37 z -0.41..0.14  
+  2 bulles                 bulle                3520  x 3.96..4.46 y -0.78..-0.39 z -0.15..0.13  
+  3 collier de bulles      bulle               20800  x 3.98..4.50 y -0.92..-0.41 z 0.12..0.15  
+  4 coeur                  coeur                2592  x 4.03..4.46 y -0.84..-0.49 z -0.16..0.14  
+  5 coeur.001              coeur                2592  x 4.06..4.43 y -0.82..-0.51 z -0.14..0.12  
+  6 coeur.002              coeur                2592  x 4.08..4.40 y -0.80..-0.53 z -0.12..0.10  
+  7 coeur.003              coeur                2592  x 4.11..4.38 y -0.78..-0.56 z -0.10..0.08  
+  8 coeur.004              coeur                2592  x 4.14..4.35 y -0.76..-0.58 z -0.08..0.06  
+  9 coeur.005              coeur                2592  x 4.16..4.33 y -0.73..-0.60 z -0.07..0.05  
+ 10 serpent                vipere              28232  x 4.00..4.48 y -0.90..-0.41 z -0.23..0.20  
+ 11 tete                   vipere                656  x 4.04..4.32 y -0.70..-0.49 z 0.02..0.27  
+ 12 machoire               vipere                476  x 4.03..4.31 y -0.70..-0.47 z -0.02..0.09  
+ 13 oeil                   iris                 2592  x 4.18..4.21 y -0.54..-0.51 z 0.19..0.23  
+ 14 pupille                ombre                2592  x 4.19..4.20 y -0.54..-0.51 z 0.19..0.23  
+ 15 arcade                 vipere               1316  x 4.17..4.23 y -0.55..-0.51 z 0.20..0.24  
+ 16 narine                 ombre                2592  x 4.08..4.09 y -0.51..-0.50 z 0.26..0.27  
+ 17 oeil.001               iris                 2592  x 4.11..4.14 y -0.65..-0.61 z 0.19..0.22  
+ 18 pupille.001            ombre                2592  x 4.11..4.14 y -0.64..-0.62 z 0.19..0.22  
+ 19 arcade.001             vipere               1316  x 4.10..4.16 y -0.66..-0.61 z 0.19..0.24  
+ 20 narine.001             ombre                2592  x 4.06..4.07 y -0.54..-0.53 z 0.26..0.27  
+ 21 palais                 chair                2592  x 4.07..4.23 y -0.63..-0.50 z 0.09..0.22  
+ 22 palais.001             chair                2592  x 4.06..4.24 y -0.64..-0.49 z -0.00..0.07  
+ 23 gorge                  gorge                2592  x 4.17..4.26 y -0.66..-0.56 z 0.02..0.12  
+ 24 gencive                chair                1316  x 4.08..4.22 y -0.58..-0.50 z 0.01..0.08  
+ 25 gencive.001            chair                1316  x 4.07..4.19 y -0.63..-0.51 z 0.01..0.08  
+ 26 crochet                ivoire               1316  x 4.07..4.12 y -0.51..-0.47 z 0.15..0.23  
+ 27 dent bas               ivoire                676  x 4.08..4.09 y -0.49..-0.48 z 0.00..0.03  
+ 28 langue                 ombre                1956  x 3.98..4.18 y -0.58..-0.41 z 0.05..0.17  
+ 29 crochet.001            ivoire               1316  x 4.03..4.08 y -0.57..-0.52 z 0.15..0.23  
+ 30 dent bas.001           ivoire                676  x 4.05..4.06 y -0.53..-0.52 z 0.00..0.03  
+ 31 langue.001             ombre                1956  x 3.95..4.18 y -0.58..-0.46 z 0.05..0.16  
+ 32 racine                 racine               3876  x 4.08..4.15 y -0.91..-0.87 z -0.20..0.14  
+ 33 radicelle              racine               1316  x 4.07..4.13 y -0.89..-0.83 z -0.24..-0.14  
+ 34 radicelle.001          racine               1316  x 4.06..4.09 y -0.89..-0.84 z -0.24..-0.14  
+ 35 radicelle.002          racine               1316  x 4.10..4.11 y -0.90..-0.81 z -0.02..0.08  
+ 36 racine.001             racine               3876  x 4.36..4.45 y -0.79..-0.74 z -0.18..0.20  
+ 37 radicelle.003          racine               1316  x 4.41..4.45 y -0.83..-0.77 z -0.08..0.01  
+ 38 radicelle.004          racine               1316  x 4.34..4.48 y -0.81..-0.73 z -0.02..0.07  
+ 39 radicelle.005          racine               1316  x 4.29..4.41 y -0.75..-0.72 z 0.04..0.14  
+ 40 racine.002             racine               3876  x 4.37..4.47 y -0.60..-0.54 z -0.12..0.12  
+ 41 radicelle.006          racine               1316  x 4.29..4.37 y -0.59..-0.57 z -0.14..-0.04  
+ 42 radicelle.007          racine               1316  x 4.39..4.46 y -0.62..-0.51 z -0.06..0.04  
+ 43 radicelle.008          racine               1316  x 4.38..4.42 y -0.59..-0.57 z -0.18..-0.08  
+ 44 racine.003             racine               3876  x 4.31..4.41 y -0.65..-0.58 z 0.03..0.20  
+ 45 radicelle.009          racine               1316  x 4.34..4.36 y -0.63..-0.61 z 0.07..0.17  
+ 46 radicelle.010          racine               1316  x 4.26..4.33 y -0.64..-0.60 z -0.01..0.09  
+ 47 radicelle.011          racine               1316  x 4.37..4.45 y -0.65..-0.60 z -0.04..0.06  
+ 48 racine.004             racine               3876  x 4.32..4.41 y -0.69..-0.63 z -0.14..0.18  
+ 49 radicelle.012          racine               1316  x 4.29..4.39 y -0.65..-0.58 z -0.08..0.02  
+ 50 radicelle.013          racine               1316  x 4.30..4.33 y -0.65..-0.63 z -0.08..0.02  
+ 51 radicelle.014          racine               1316  x 4.29..4.41 y -0.69..-0.60 z -0.13..-0.03  
+ 52 racine.005             racine               3876  x 4.10..4.19 y -0.85..-0.79 z -0.17..0.18  
+ 53 radicelle.015          racine               1316  x 4.13..4.18 y -0.86..-0.76 z -0.20..-0.11  
+ 54 radicelle.016          racine               1316  x 4.11..4.16 y -0.84..-0.73 z -0.09..0.01  
+ 55 radicelle.017          racine               1316  x 4.14..4.19 y -0.84..-0.82 z 0.03..0.12  
+ 56 racine.006             racine               3876  x 4.37..4.47 y -0.69..-0.63 z -0.16..0.12  
+ 57 radicelle.018          racine               1316  x 4.38..4.43 y -0.68..-0.65 z -0.02..0.07  
+ 58 radicelle.019          racine               1316  x 4.39..4.47 y -0.66..-0.65 z -0.12..-0.02  
+ 59 radicelle.020          racine               1316  x 4.34..4.41 y -0.70..-0.62 z -0.21..-0.11  
+ 60 racine.007             racine               3876  x 4.07..4.16 y -0.79..-0.73 z -0.08..0.17  
+ 61 radicelle.021          racine               1316  x 4.12..4.16 y -0.82..-0.77 z -0.05..0.04  
+ 62 radicelle.022          racine               1316  x 4.03..4.14 y -0.74..-0.68 z -0.01..0.08  
+ 63 radicelle.023          racine               1316  x 4.10..4.16 y -0.83..-0.77 z -0.05..0.04  
+ 64 racine.008             racine               3876  x 4.19..4.27 y -0.90..-0.85 z -0.15..0.15  
+ 65 radicelle.024          racine               1316  x 4.22..4.27 y -0.90..-0.80 z -0.04..0.05  
+ 66 radicelle.025          racine               1316  x 4.13..4.20 y -0.90..-0.84 z -0.14..-0.05  
+ 67 radicelle.026          racine               1316  x 4.18..4.21 y -0.91..-0.86 z -0.14..-0.05  
+ 68 racine.009             racine               3876  x 4.31..4.42 y -0.66..-0.60 z -0.22..0.11  
+ 69 radicelle.027          racine               1316  x 4.33..4.41 y -0.67..-0.57 z -0.04..0.06  
+ 70 radicelle.028          racine               1316  x 4.36..4.39 y -0.66..-0.60 z -0.10..-0.00  
+ 71 radicelle.029          racine               1316  x 4.32..4.38 y -0.69..-0.62 z -0.26..-0.17  
+ 72 racine.010             racine               3876  x 4.23..4.33 y -0.70..-0.64 z 0.01..0.19  
+ 73 radicelle.030          racine               1316  x 4.23..4.37 y -0.69..-0.67 z 0.06..0.15  
+ 74 radicelle.031          racine               1316  x 4.23..4.32 y -0.66..-0.63 z -0.03..0.07  
+ 75 radicelle.032          racine               1316  x 4.23..4.29 y -0.72..-0.68 z 0.06..0.15  
+ 76 racine.011             racine               3876  x 4.28..4.37 y -0.86..-0.80 z -0.23..0.16  
+ 77 radicelle.033          racine               1316  x 4.27..4.35 y -0.83..-0.79 z -0.19..-0.10  
+ 78 radicelle.034          racine               1316  x 4.29..4.36 y -0.81..-0.73 z -0.13..-0.03  
+ 79 radicelle.035          racine               1316  x 4.28..4.32 y -0.84..-0.73 z -0.06..0.03  
+ 80 racine.012             racine               3876  x 4.21..4.32 y -0.82..-0.75 z -0.10..0.14  
+ 81 radicelle.036          racine               1316  x 4.24..4.32 y -0.80..-0.78 z -0.11..-0.02  
+ 82 radicelle.037          racine               1316  x 4.29..4.33 y -0.81..-0.75 z -0.11..-0.02  
+ 83 radicelle.038          racine               1316  x 4.16..4.25 y -0.81..-0.76 z -0.03..0.06  
+ 84 racine.013             racine               3876  x 4.42..4.49 y -0.80..-0.75 z -0.04..0.16  
+ 85 radicelle.039          racine               1316  x 4.40..4.46 y -0.76..-0.72 z -0.00..0.09  
+ 86 radicelle.040          racine               1316  x 4.42..4.49 y -0.81..-0.77 z -0.04..0.06  
+ 87 radicelle.041          racine               1316  x 4.46..4.49 y -0.80..-0.79 z -0.07..0.03  
+ 88 racine.014             racine               3876  x 4.11..4.19 y -0.91..-0.86 z -0.11..0.14  
+ 89 radicelle.042          racine               1316  x 4.14..4.19 y -0.87..-0.77 z 0.00..0.10  
+ 90 radicelle.043          racine               1316  x 4.14..4.16 y -0.87..-0.80 z 0.00..0.10  
+ 91 radicelle.044          racine               1316  x 4.18..4.23 y -0.93..-0.88 z -0.08..0.02  
+ 92 racine.015             racine               3876  x 4.24..4.35 y -0.84..-0.78 z -0.04..0.17  
+ 93 radicelle.045          racine               1316  x 4.29..4.36 y -0.82..-0.75 z -0.03..0.07  
+ 94 radicelle.046          racine               1316  x 4.21..4.30 y -0.86..-0.77 z -0.03..0.07  
+ 95 radicelle.047          racine               1316  x 4.18..4.25 y -0.82..-0.77 z -0.06..0.04  
+ 96 baie                   baie                 2592  x 4.23..4.26 y -0.53..-0.50 z -0.18..-0.14  
+ 97 baie.001               baie                 2592  x 4.19..4.21 y -0.55..-0.52 z -0.17..-0.14  
+ 98 baie.002               baie                 2592  x 4.14..4.16 y -0.68..-0.66 z -0.14..-0.11  
+ 99 baie.003               baie                 2592  x 4.19..4.21 y -0.59..-0.57 z -0.12..-0.10  
+100 baie.004               baie                 2592  x 4.32..4.34 y -0.58..-0.55 z -0.18..-0.16  
+101 baie.005               baie                 2592  x 3.97..4.00 y -0.62..-0.59 z -0.18..-0.15  
+102 baie.006               baie                 2592  x 4.20..4.23 y -0.50..-0.47 z -0.24..-0.21  
+103 baie.007               baie                 2592  x 4.11..4.13 y -0.66..-0.63 z -0.22..-0.19  
+104 baie.008               baie                 2592  x 4.06..4.08 y -0.61..-0.58 z -0.21..-0.18  
+105 baie.009               baie                 2592  x 4.15..4.18 y -0.54..-0.52 z -0.12..-0.08  
+106 baie.010               baie                 2592  x 4.17..4.20 y -0.67..-0.65 z -0.14..-0.11  
+107 baie.011               baie                 2592  x 4.31..4.34 y -0.46..-0.44 z -0.17..-0.13  
+108 baie.012               baie                 2592  x 4.19..4.21 y -0.51..-0.48 z -0.22..-0.19  
+109 brin                   brin osier           6240  x 3.91..4.60 y -1.01..-0.32 z -0.18..-0.12  
+110 brin.001               brin osier           5316  x 3.91..4.60 y -1.01..-0.28 z -0.21..-0.14  
+111 brin.002               brin osier           5556  x 3.91..4.60 y -1.01..-0.30 z -0.23..-0.17  
+112 brin.003               brin osier           5556  x 3.92..4.60 y -1.00..-0.31 z -0.26..-0.19  
+113 brin.004               brin osier           5796  x 3.93..4.60 y -1.00..-0.31 z -0.28..-0.22  
+114 brin.005               brin osier           6240  x 3.93..4.59 y -0.99..-0.32 z -0.31..-0.24  
+115 brin.006               brin osier           6240  x 3.94..4.58 y -0.98..-0.34 z -0.33..-0.27  
+116 brin.007               brin osier           6240  x 3.95..4.57 y -0.96..-0.34 z -0.35..-0.29  
+117 brin.008               brin osier           6240  x 3.97..4.56 y -0.95..-0.36 z -0.37..-0.31  
+118 brin.009               brin osier           6240  x 3.98..4.54 y -0.93..-0.37 z -0.39..-0.33  
+119 brin.010               brin osier           6240  x 4.00..4.53 y -0.92..-0.39 z -0.41..-0.35  
+120 brin.011               brin osier           6240  x 4.02..4.51 y -0.90..-0.41 z -0.43..-0.37  
+121 brin.012               brin osier           6240  x 4.04..4.49 y -0.88..-0.43 z -0.44..-0.39  
+122 brin.013               brin osier           3360  x 4.06..4.46 y -0.86..-0.46 z -0.45..-0.40  
+123 brin.014               brin osier           3360  x 4.09..4.44 y -0.82..-0.47 z -0.46..-0.41  
+124 brin.015               brin osier           3360  x 4.11..4.42 y -0.81..-0.51 z -0.46..-0.42  
+125 brin.016               brin osier           3360  x 4.14..4.40 y -0.78..-0.52 z -0.46..-0.43  
+126 brin.017               brin osier           3360  x 4.16..4.37 y -0.76..-0.55 z -0.47..-0.43  
+127 brin.018               brin osier           1920  x 4.19..4.35 y -0.73..-0.57 z -0.47..-0.43  
+128 brin.019               brin osier           1920  x 4.22..4.32 y -0.70..-0.60 z -0.47..-0.43  
+129 montant                brin osier           1476  x 4.08..4.25 y -0.61..-0.37 z -0.46..-0.15  
+130 montant.001            brin osier           1476  x 4.15..4.26 y -0.60..-0.34 z -0.46..-0.14  
+131 montant.002            brin osier           1476  x 4.23..4.28 y -0.60..-0.33 z -0.46..-0.14  
+132 montant.003            brin osier           1476  x 4.27..4.33 y -0.60..-0.33 z -0.46..-0.14  
+133 montant.004            brin osier           1476  x 4.28..4.40 y -0.61..-0.36 z -0.46..-0.13  
+134 montant.005            brin osier           1476  x 4.29..4.47 y -0.62..-0.40 z -0.46..-0.13  
+135 montant.006            brin osier           1476  x 4.30..4.52 y -0.63..-0.46 z -0.46..-0.13  
+136 montant.007            brin osier           1476  x 4.31..4.56 y -0.64..-0.52 z -0.46..-0.13  
+137 montant.008            brin osier           1476  x 4.32..4.58 y -0.65..-0.60 z -0.46..-0.13  
+138 montant.009            brin osier           1476  x 4.32..4.58 y -0.70..-0.65 z -0.46..-0.13  
+139 montant.010            brin osier           1476  x 4.32..4.57 y -0.77..-0.66 z -0.46..-0.14  
+140 montant.011            brin osier           1476  x 4.31..4.54 y -0.84..-0.67 z -0.46..-0.14  
+141 montant.012            brin osier           1476  x 4.30..4.49 y -0.90..-0.68 z -0.46..-0.14  
+142 montant.013            brin osier           1476  x 4.29..4.43 y -0.95..-0.69 z -0.46..-0.15  
+143 montant.014            brin osier           1476  x 4.27..4.35 y -0.98..-0.70 z -0.46..-0.15  
+144 montant.015            brin osier           1476  x 4.25..4.28 y -0.99..-0.71 z -0.46..-0.16  
+145 montant.016            brin osier           1476  x 4.18..4.27 y -0.99..-0.70 z -0.46..-0.16  
+146 montant.017            brin osier           1476  x 4.10..4.25 y -0.96..-0.70 z -0.46..-0.16  
+147 montant.018            brin osier           1476  x 4.04..4.24 y -0.92..-0.69 z -0.46..-0.17  
+148 montant.019            brin osier           1476  x 3.98..4.23 y -0.87..-0.68 z -0.46..-0.17  
+149 montant.020            brin osier           1476  x 3.95..4.22 y -0.80..-0.66 z -0.46..-0.17  
+150 montant.021            brin osier           1476  x 3.92..4.22 y -0.72..-0.65 z -0.46..-0.17  
+151 montant.022            brin osier           1476  x 3.92..4.21 y -0.66..-0.62 z -0.46..-0.16  
+152 montant.023            brin osier           1476  x 3.94..4.22 y -0.65..-0.55 z -0.46..-0.16  
+153 montant.024            brin osier           1476  x 3.97..4.23 y -0.63..-0.48 z -0.46..-0.16  
+154 montant.025            brin osier           1476  x 4.02..4.24 y -0.62..-0.42 z -0.46..-0.15  
+155 bord tresse            brin osier          16640  x 3.89..4.61 y -1.02..-0.30 z -0.18..-0.08  
+156 bord tresse.001        brin osier          16640  x 3.89..4.61 y -1.03..-0.31 z -0.18..-0.08  
+157 bord tresse.002        brin osier          16640  x 3.90..4.61 y -1.02..-0.30 z -0.18..-0.08  
+158 arceau                 fonte.001            2596  x 4.27..4.42 y -0.59..-0.36 z -0.09..0.34  
+159 arceau.001             fonte.001            2596  x 3.92..4.13 y -0.65..-0.54 z -0.12..0.33  
+160 arceau.002             fonte.001            2596  x 4.33..4.59 y -0.75..-0.68 z -0.09..0.34  
+161 arceau.003             fonte.001            2596  x 4.24..4.35 y -1.00..-0.77 z -0.11..0.33  
+162 arceau.004             fonte.001            2596  x 3.99..4.16 y -0.90..-0.74 z -0.12..0.33  
+163 anneau                 fonte.001            2016  x 3.93..4.55 y -0.98..-0.36 z 0.11..0.17  
+164 cercle                 fonte.001             720  x 3.91..4.59 y -1.00..-0.32 z -0.13..-0.05  
+165 bride                  fonte.001             284  x 4.05..4.39 y -0.85..-0.51 z 0.41..0.49  
+166 boulon                 nickel                 32  x 4.16..4.20 y -0.56..-0.52 z 0.40..0.43  
+167 boulon.001             nickel                 32  x 4.27..4.31 y -0.57..-0.53 z 0.41..0.44  
+168 boulon.002             nickel                 32  x 4.34..4.38 y -0.65..-0.62 z 0.41..0.44  
+169 boulon.003             nickel                 32  x 4.33..4.37 y -0.76..-0.73 z 0.41..0.43  
+170 boulon.004             nickel                 32  x 4.25..4.29 y -0.83..-0.80 z 0.40..0.43  
+171 boulon.005             nickel                 32  x 4.14..4.18 y -0.83..-0.79 z 0.39..0.42  
+172 boulon.006             nickel                 32  x 4.06..4.10 y -0.74..-0.71 z 0.39..0.42  
+173 boulon.007             nickel                 32  x 4.07..4.11 y -0.63..-0.60 z 0.40..0.43  
+174 entonnoir              laiton verdi          572  x 4.10..4.35 y -0.80..-0.55 z 0.29..0.44  
+175 cire                   cire                  380  x 4.10..4.36 y -0.80..-0.54 z 0.26..0.31  
+176 coulure de cire        cire                 1316  x 4.09..4.13 y -0.63..-0.59 z 0.24..0.30  
+177 coulure de cire.001    cire                 1316  x 4.15..4.19 y -0.57..-0.54 z 0.22..0.31  
+178 coulure de cire.002    cire                 1316  x 4.08..4.12 y -0.68..-0.65 z 0.23..0.30  
+179 tuyau                  cuivre oxyde         3236  x 4.18..4.58 y -0.72..0.04 z 0.09..0.71  
+180 ecrou                  laiton verdi           44  x 4.15..4.30 y -0.75..-0.60 z 0.45..0.58  
+181 ecrou.001              laiton verdi           44  x 4.47..4.61 y -0.08..0.07 z 0.06..0.19  
+182 console                fonte.001             188  x 4.11..4.19 y -0.33..-0.08 z -0.05..0.02  
+183 console.001            fonte.001             188  x 4.27..4.35 y -0.33..-0.08 z -0.05..0.02  
+184 berceau                fonte.001            6436  x 3.87..4.57 y -0.57..-0.30 z -0.05..0.01  
+185 bague tube             fonte.001             860  x 4.13..4.39 y -0.14..0.14 z -0.14..0.14  
+186 bague tube.001         laiton verdi          860  x 4.50..4.58 y -0.14..0.14 z -0.14..0.14  
+187 tube                   acier tube            252  x 0.50..4.90 y -0.12..0.12 z -0.12..0.12  
+188 embouchure             laiton verdi         2304  x 0.00..0.64 y -0.25..0.25 z -0.25..0.25  
+189 corps vipere           bronze ecailles     29036  x 0.77..4.92 y -0.31..0.32 z -0.32..0.32  
+190 tour                   fonte.001             572  x 4.90..4.95 y -0.25..0.25 z -0.25..0.25  
+191 tour.001               fonte.001             188  x 4.94..5.48 y -0.06..0.06 z -0.06..0.06  
+192 tambour                fonte.001             572  x 4.96..5.42 y -0.21..0.21 z -0.21..0.21  
+193 ampoule                verre ampoule        1452  x 5.05..5.25 y 0.23..0.32 z 0.02..0.09  
+194 acide ampoule          acide ampoule        1140  x 5.05..5.25 y 0.24..0.31 z 0.03..0.08  
+195 touffe                 laine rouge          1906  x 4.92..5.05 y 0.21..0.30 z 0.01..0.09  
+196 culot                  laiton verdi          220  x 5.03..5.07 y 0.23..0.30 z 0.02..0.09  
+197 ecrou fleche           laiton verdi           44  x 5.23..5.28 y 0.25..0.32 z 0.02..0.09  
+198 embout fleche          laiton verdi          188  x 5.27..5.33 y 0.27..0.31 z 0.04..0.08  
+199 aiguille               acier aiguille        116  x 5.32..5.50 y 0.28..0.31 z 0.05..0.07  
+200 venin                  acide liquide         836  x 5.43..5.51 y 0.29..0.32 z 0.05..0.07  
+201 ampoule.001            verre ampoule        1452  x 5.05..5.25 y 0.19..0.27 z 0.12..0.19  
+202 acide ampoule.001      acide ampoule        1140  x 5.05..5.25 y 0.20..0.27 z 0.12..0.19  
+203 touffe.001             laine rouge          1906  x 4.92..5.04 y 0.18..0.26 z 0.10..0.19  
+204 culot.001              laiton verdi          220  x 5.03..5.07 y 0.19..0.26 z 0.12..0.19  
+205 ecrou fleche.001       laiton verdi           44  x 5.23..5.28 y 0.21..0.27 z 0.13..0.20  
+206 embout fleche.001      laiton verdi          188  x 5.27..5.33 y 0.22..0.27 z 0.14..0.18  
+207 aiguille.001           acier aiguille        116  x 5.32..5.50 y 0.24..0.27 z 0.16..0.18  
+208 venin.001              acide liquide         836  x 5.43..5.51 y 0.25..0.27 z 0.16..0.19  
+209 ampoule.002            verre ampoule        1452  x 5.05..5.25 y 0.12..0.19 z 0.19..0.27  
+210 acide ampoule.002      acide ampoule        1140  x 5.05..5.25 y 0.12..0.19 z 0.20..0.27  
+211 touffe.002             laine rouge          1906  x 4.91..5.05 y 0.10..0.19 z 0.18..0.26  
+212 culot.002              laiton verdi          220  x 5.03..5.07 y 0.12..0.19 z 0.19..0.26  
+213 ecrou fleche.002       laiton verdi           44  x 5.23..5.28 y 0.13..0.20 z 0.21..0.27  
+214 embout fleche.002      laiton verdi          188  x 5.27..5.33 y 0.14..0.18 z 0.22..0.27  
+215 aiguille.002           acier aiguille        116  x 5.32..5.50 y 0.16..0.18 z 0.24..0.27  
+216 venin.002              acide liquide         836  x 5.43..5.51 y 0.16..0.19 z 0.25..0.27  
+217 ampoule.003            verre ampoule        1452  x 5.05..5.25 y 0.02..0.09 z 0.23..0.32  
+218 acide ampoule.003      acide ampoule        1140  x 5.05..5.25 y 0.03..0.08 z 0.24..0.31  
+219 touffe.003             laine rouge          1906  x 4.92..5.04 y 0.01..0.09 z 0.22..0.30  
+220 culot.003              laiton verdi          220  x 5.03..5.07 y 0.02..0.09 z 0.23..0.30  
+221 ecrou fleche.003       laiton verdi           44  x 5.23..5.28 y 0.02..0.09 z 0.25..0.32  
+222 embout fleche.003      laiton verdi          188  x 5.27..5.33 y 0.04..0.08 z 0.27..0.31  
+223 aiguille.003           acier aiguille        116  x 5.32..5.50 y 0.05..0.07 z 0.28..0.31  
+224 venin.003              acide liquide         836  x 5.43..5.51 y 0.05..0.07 z 0.29..0.32  
+225 ampoule.004            verre ampoule        1452  x 5.05..5.25 y -0.09..-0.02 z 0.23..0.32  
+226 acide ampoule.004      acide ampoule        1140  x 5.05..5.25 y -0.08..-0.03 z 0.24..0.31  
+227 touffe.004             laine rouge          1906  x 4.92..5.04 y -0.09..-0.01 z 0.22..0.30  
+228 culot.004              laiton verdi          220  x 5.03..5.07 y -0.09..-0.02 z 0.23..0.30  
+229 ecrou fleche.004       laiton verdi           44  x 5.23..5.28 y -0.09..-0.02 z 0.25..0.32  
+230 embout fleche.004      laiton verdi          188  x 5.27..5.33 y -0.08..-0.04 z 0.27..0.31  
+231 aiguille.004           acier aiguille        116  x 5.32..5.50 y -0.07..-0.05 z 0.28..0.31  
+232 venin.004              acide liquide         836  x 5.43..5.51 y -0.07..-0.05 z 0.29..0.32  
+233 ampoule.005            verre ampoule        1452  x 5.05..5.25 y -0.19..-0.12 z 0.19..0.27  
+234 acide ampoule.005      acide ampoule        1140  x 5.05..5.25 y -0.19..-0.12 z 0.20..0.27  
+235 touffe.005             laine rouge          1906  x 4.92..5.04 y -0.19..-0.10 z 0.18..0.26  
+236 culot.005              laiton verdi          220  x 5.03..5.07 y -0.19..-0.12 z 0.19..0.26  
+237 ecrou fleche.005       laiton verdi           44  x 5.23..5.28 y -0.20..-0.13 z 0.21..0.27  
+238 embout fleche.005      laiton verdi          188  x 5.27..5.33 y -0.18..-0.14 z 0.22..0.27  
+239 aiguille.005           acier aiguille        116  x 5.32..5.50 y -0.18..-0.16 z 0.24..0.27  
+240 venin.005              acide liquide         836  x 5.43..5.51 y -0.19..-0.16 z 0.25..0.27  
+241 ampoule.006            verre ampoule        1452  x 5.05..5.25 y -0.27..-0.19 z 0.12..0.19  
+242 acide ampoule.006      acide ampoule        1140  x 5.05..5.25 y -0.27..-0.20 z 0.12..0.19  
+243 touffe.006             laine rouge          1906  x 4.91..5.05 y -0.26..-0.18 z 0.10..0.19  
+244 culot.006              laiton verdi          220  x 5.03..5.07 y -0.26..-0.19 z 0.12..0.19  
+245 ecrou fleche.006       laiton verdi           44  x 5.23..5.28 y -0.27..-0.21 z 0.13..0.20  
+246 embout fleche.006      laiton verdi          188  x 5.27..5.33 y -0.27..-0.22 z 0.14..0.18  
+247 aiguille.006           acier aiguille        116  x 5.32..5.50 y -0.27..-0.24 z 0.16..0.18  
+248 venin.006              acide liquide         836  x 5.43..5.51 y -0.27..-0.25 z 0.16..0.19  
+249 ampoule.007            verre ampoule        1452  x 5.05..5.25 y -0.32..-0.23 z 0.02..0.09  
+250 acide ampoule.007      acide ampoule        1140  x 5.05..5.25 y -0.31..-0.24 z 0.03..0.08  
+251 touffe.007             laine rouge          1906  x 4.91..5.04 y -0.30..-0.22 z 0.01..0.09  
+252 culot.007              laiton verdi          220  x 5.03..5.07 y -0.30..-0.23 z 0.02..0.09  
+253 ecrou fleche.007       laiton verdi           44  x 5.23..5.28 y -0.32..-0.25 z 0.02..0.09  
+254 embout fleche.007      laiton verdi          188  x 5.27..5.33 y -0.31..-0.27 z 0.04..0.08  
+255 aiguille.007           acier aiguille        116  x 5.32..5.50 y -0.31..-0.28 z 0.05..0.07  
+256 venin.007              acide liquide         836  x 5.43..5.51 y -0.32..-0.29 z 0.05..0.07  
+257 ampoule.008            verre ampoule        1452  x 5.05..5.25 y -0.32..-0.23 z -0.09..-0.02  
+258 acide ampoule.008      acide ampoule        1140  x 5.05..5.25 y -0.31..-0.24 z -0.08..-0.03  
+259 touffe.008             laine rouge          1906  x 4.92..5.05 y -0.30..-0.21 z -0.10..-0.01  
+260 culot.008              laiton verdi          220  x 5.03..5.07 y -0.30..-0.23 z -0.09..-0.02  
+261 ecrou fleche.008       laiton verdi           44  x 5.23..5.28 y -0.32..-0.25 z -0.09..-0.02  
+262 embout fleche.008      laiton verdi          188  x 5.27..5.33 y -0.31..-0.27 z -0.08..-0.04  
+263 aiguille.008           acier aiguille        116  x 5.32..5.50 y -0.31..-0.28 z -0.07..-0.05  
+264 venin.008              acide liquide         836  x 5.43..5.51 y -0.32..-0.29 z -0.07..-0.05  
+265 ampoule.009            verre ampoule        1452  x 5.05..5.25 y -0.27..-0.19 z -0.19..-0.12  
+266 acide ampoule.009      acide ampoule        1140  x 5.05..5.25 y -0.27..-0.20 z -0.19..-0.12  
+267 touffe.009             laine rouge          1906  x 4.92..5.05 y -0.26..-0.18 z -0.19..-0.10  
+268 culot.009              laiton verdi          220  x 5.03..5.07 y -0.26..-0.19 z -0.19..-0.12  
+269 ecrou fleche.009       laiton verdi           44  x 5.23..5.28 y -0.27..-0.21 z -0.20..-0.13  
+270 embout fleche.009      laiton verdi          188  x 5.27..5.33 y -0.27..-0.22 z -0.18..-0.14  
+271 aiguille.009           acier aiguille        116  x 5.32..5.50 y -0.27..-0.24 z -0.18..-0.16  
+272 venin.009              acide liquide         836  x 5.43..5.51 y -0.27..-0.25 z -0.19..-0.16  
+273 ampoule.010            verre ampoule        1452  x 5.05..5.25 y -0.19..-0.12 z -0.27..-0.19  
+274 acide ampoule.010      acide ampoule        1140  x 5.05..5.25 y -0.19..-0.12 z -0.27..-0.20  
+275 touffe.010             laine rouge          1906  x 4.92..5.05 y -0.19..-0.10 z -0.26..-0.18  
+276 culot.010              laiton verdi          220  x 5.03..5.07 y -0.19..-0.12 z -0.26..-0.19  
+277 ecrou fleche.010       laiton verdi           44  x 5.23..5.28 y -0.20..-0.13 z -0.27..-0.21  
+278 embout fleche.010      laiton verdi          188  x 5.27..5.33 y -0.18..-0.14 z -0.27..-0.22  
+279 aiguille.010           acier aiguille        116  x 5.32..5.50 y -0.18..-0.16 z -0.27..-0.24  
+280 venin.010              acide liquide         836  x 5.43..5.51 y -0.19..-0.16 z -0.27..-0.25  
+281 ampoule.011            verre ampoule        1452  x 5.05..5.25 y -0.09..-0.02 z -0.32..-0.23  
+282 acide ampoule.011      acide ampoule        1140  x 5.05..5.25 y -0.08..-0.03 z -0.31..-0.24  
+283 touffe.011             laine rouge          1906  x 4.91..5.04 y -0.09..-0.01 z -0.30..-0.21  
+284 culot.011              laiton verdi          220  x 5.03..5.07 y -0.09..-0.02 z -0.30..-0.23  
+285 ecrou fleche.011       laiton verdi           44  x 5.23..5.28 y -0.09..-0.02 z -0.32..-0.25  
+286 embout fleche.011      laiton verdi          188  x 5.27..5.33 y -0.08..-0.04 z -0.31..-0.27  
+287 aiguille.011           acier aiguille        116  x 5.32..5.50 y -0.07..-0.05 z -0.31..-0.28  
+288 venin.011              acide liquide         836  x 5.43..5.51 y -0.07..-0.05 z -0.32..-0.29  
+289 ampoule.012            verre ampoule        1452  x 5.05..5.25 y 0.02..0.09 z -0.32..-0.23  
+290 acide ampoule.012      acide ampoule        1140  x 5.05..5.25 y 0.03..0.08 z -0.31..-0.24  
+291 touffe.012             laine rouge          1906  x 4.91..5.05 y 0.01..0.09 z -0.30..-0.22  
+292 culot.012              laiton verdi          220  x 5.03..5.07 y 0.02..0.09 z -0.30..-0.23  
+293 ecrou fleche.012       laiton verdi           44  x 5.23..5.28 y 0.02..0.09 z -0.32..-0.25  
+294 embout fleche.012      laiton verdi          188  x 5.27..5.33 y 0.04..0.08 z -0.31..-0.27  
+295 aiguille.012           acier aiguille        116  x 5.32..5.50 y 0.05..0.07 z -0.31..-0.28  
+296 venin.012              acide liquide         836  x 5.43..5.51 y 0.05..0.07 z -0.32..-0.29  
+297 ampoule.013            verre ampoule        1452  x 5.05..5.25 y 0.12..0.19 z -0.27..-0.19  
+298 acide ampoule.013      acide ampoule        1140  x 5.05..5.25 y 0.12..0.19 z -0.27..-0.20  
+299 touffe.013             laine rouge          1906  x 4.91..5.05 y 0.10..0.19 z -0.26..-0.18  
+300 culot.013              laiton verdi          220  x 5.03..5.07 y 0.12..0.19 z -0.26..-0.19  
+301 ecrou fleche.013       laiton verdi           44  x 5.23..5.28 y 0.13..0.20 z -0.27..-0.21  
+302 embout fleche.013      laiton verdi          188  x 5.27..5.33 y 0.14..0.18 z -0.27..-0.22  
+303 aiguille.013           acier aiguille        116  x 5.32..5.50 y 0.16..0.18 z -0.27..-0.24  
+304 venin.013              acide liquide         836  x 5.43..5.51 y 0.16..0.19 z -0.27..-0.25  
+305 ampoule.014            verre ampoule        1452  x 5.05..5.25 y 0.19..0.27 z -0.19..-0.12  
+306 acide ampoule.014      acide ampoule        1140  x 5.05..5.25 y 0.20..0.27 z -0.19..-0.12  
+307 touffe.014             laine rouge          1906  x 4.91..5.04 y 0.18..0.26 z -0.19..-0.10  
+308 culot.014              laiton verdi          220  x 5.03..5.07 y 0.19..0.26 z -0.19..-0.12  
+309 ecrou fleche.014       laiton verdi           44  x 5.23..5.28 y 0.21..0.27 z -0.20..-0.13  
+310 embout fleche.014      laiton verdi          188  x 5.27..5.33 y 0.22..0.27 z -0.18..-0.14  
+311 aiguille.014           acier aiguille        116  x 5.32..5.50 y 0.24..0.27 z -0.18..-0.16  
+312 venin.014              acide liquide         836  x 5.43..5.51 y 0.25..0.27 z -0.19..-0.16  
+313 ampoule.015            verre ampoule        1452  x 5.05..5.25 y 0.23..0.32 z -0.09..-0.02  
+314 acide ampoule.015      acide ampoule        1140  x 5.05..5.25 y 0.24..0.31 z -0.08..-0.03  
+315 touffe.015             laine rouge          1906  x 4.91..5.05 y 0.22..0.30 z -0.09..-0.01  
+316 culot.015              laiton verdi          220  x 5.03..5.07 y 0.23..0.30 z -0.09..-0.02  
+317 ecrou fleche.015       laiton verdi           44  x 5.23..5.28 y 0.25..0.32 z -0.09..-0.02  
+318 embout fleche.015      laiton verdi          188  x 5.27..5.33 y 0.27..0.31 z -0.08..-0.04  
+319 aiguille.015           acier aiguille        116  x 5.32..5.50 y 0.28..0.31 z -0.07..-0.05  
+320 venin.015              acide liquide         836  x 5.43..5.51 y 0.29..0.32 z -0.07..-0.05  
+321 sangle                 cuir.001              768  x 5.08..5.11 y -0.32..0.32 z -0.32..0.32  
+322 rivet sangle           laiton verdi         2592  x 5.09..5.10 y 0.31..0.32 z -0.00..0.00  
+323 rivet sangle.001       laiton verdi         2592  x 5.09..5.10 y 0.29..0.30 z 0.12..0.12  
+324 rivet sangle.002       laiton verdi         2592  x 5.09..5.10 y 0.22..0.23 z 0.22..0.23  
+325 rivet sangle.003       laiton verdi         2592  x 5.09..5.10 y 0.12..0.12 z 0.29..0.30  
+326 rivet sangle.004       laiton verdi         2592  x 5.09..5.10 y -0.00..0.00 z 0.31..0.32  
+327 rivet sangle.005       laiton verdi         2592  x 5.09..5.10 y -0.12..-0.12 z 0.29..0.30  
+328 rivet sangle.006       laiton verdi         2592  x 5.09..5.10 y -0.23..-0.22 z 0.22..0.23  
+329 rivet sangle.007       laiton verdi         2592  x 5.09..5.10 y -0.30..-0.29 z 0.12..0.12  
+330 rivet sangle.008       laiton verdi         2592  x 5.09..5.10 y -0.32..-0.31 z -0.00..0.00  
+331 rivet sangle.009       laiton verdi         2592  x 5.09..5.10 y -0.30..-0.29 z -0.12..-0.12  
+332 rivet sangle.010       laiton verdi         2592  x 5.09..5.10 y -0.23..-0.22 z -0.23..-0.22  
+333 rivet sangle.011       laiton verdi         2592  x 5.09..5.10 y -0.12..-0.12 z -0.30..-0.29  
+334 rivet sangle.012       laiton verdi         2592  x 5.09..5.10 y -0.00..0.00 z -0.32..-0.31  
+335 rivet sangle.013       laiton verdi         2592  x 5.09..5.10 y 0.12..0.12 z -0.30..-0.29  
+336 rivet sangle.014       laiton verdi         2592  x 5.09..5.10 y 0.22..0.23 z -0.23..-0.22  
+337 rivet sangle.015       laiton verdi         2592  x 5.09..5.10 y 0.29..0.30 z -0.12..-0.12  
+338 boucle                 laiton verdi          188  x 5.07..5.12 y -0.30..-0.28 z -0.14..-0.10  
+339 cuir boucle            cuir.001              188  x 5.08..5.11 y -0.30..-0.28 z -0.14..-0.10  
+340 sangle.001             cuir.001              768  x 5.18..5.21 y -0.33..0.33 z -0.33..0.33  
+341 rivet sangle.016       laiton verdi         2592  x 5.19..5.20 y 0.32..0.33 z -0.00..0.00  
+342 rivet sangle.017       laiton verdi         2592  x 5.19..5.20 y 0.30..0.30 z 0.12..0.13  
+343 rivet sangle.018       laiton verdi         2592  x 5.19..5.20 y 0.23..0.23 z 0.23..0.23  
+344 rivet sangle.019       laiton verdi         2592  x 5.19..5.20 y 0.12..0.13 z 0.30..0.30  
+345 rivet sangle.020       laiton verdi         2592  x 5.19..5.20 y -0.00..0.00 z 0.32..0.33  
+346 rivet sangle.021       laiton verdi         2592  x 5.19..5.20 y -0.13..-0.12 z 0.30..0.30  
+347 rivet sangle.022       laiton verdi         2592  x 5.19..5.20 y -0.23..-0.23 z 0.23..0.23  
+348 rivet sangle.023       laiton verdi         2592  x 5.19..5.20 y -0.30..-0.30 z 0.12..0.13  
+349 rivet sangle.024       laiton verdi         2592  x 5.19..5.20 y -0.33..-0.32 z -0.00..0.00  
+350 rivet sangle.025       laiton verdi         2592  x 5.19..5.20 y -0.30..-0.30 z -0.13..-0.12  
+351 rivet sangle.026       laiton verdi         2592  x 5.19..5.20 y -0.23..-0.23 z -0.23..-0.23  
+352 rivet sangle.027       laiton verdi         2592  x 5.19..5.20 y -0.13..-0.12 z -0.30..-0.30  
+353 rivet sangle.028       laiton verdi         2592  x 5.19..5.20 y -0.00..0.00 z -0.33..-0.32  
+354 rivet sangle.029       laiton verdi         2592  x 5.19..5.20 y 0.12..0.13 z -0.30..-0.30  
+355 rivet sangle.030       laiton verdi         2592  x 5.19..5.20 y 0.23..0.23 z -0.23..-0.23  
+356 rivet sangle.031       laiton verdi         2592  x 5.19..5.20 y 0.30..0.30 z -0.13..-0.12  
+357 boucle.001             laiton verdi          188  x 5.17..5.22 y -0.31..-0.29 z -0.15..-0.10  
+358 cuir boucle.001        cuir.001              188  x 5.18..5.21 y -0.31..-0.29 z -0.14..-0.11  
+359 canon                  acier ronge acide     480  x 5.46..5.66 y -0.18..0.18 z -0.18..0.18  
+360 disque                 gorge verte           188  x 5.42..5.43 y -0.14..0.14 z -0.14..0.14  
+361 bague                  laiton verdi          476  x 5.52..5.64 y -0.29..0.29 z -0.29..0.29  
+362 anneau.001             fonte.001            2016  x 5.51..5.53 y -0.29..0.29 z -0.29..0.29  
+363 cou bronze             bronze ecailles.001   3068  x 5.62..5.85 y -0.26..0.26 z -0.25..0.25  
+364 tete.001               bronze ecailles.001    656  x 5.55..6.46 y -0.26..0.26 z -0.14..0.38  
+365 machoire.001           bronze ecailles.001    476  x 5.59..6.28 y -0.24..0.24 z -0.50..0.06  
+366 oeil.002               iris.001             2592  x 6.05..6.13 y -0.21..-0.13 z 0.22..0.30  
+367 pupille.002            ombre                2592  x 6.08..6.10 y -0.21..-0.13 z 0.23..0.30  
+368 arcade.002             bronze ecailles.001   1316  x 5.97..6.18 y -0.24..-0.15 z 0.25..0.36  
+369 narine.002             ombre                2592  x 6.39..6.42 y -0.06..-0.04 z 0.34..0.36  
+370 oeil.003               iris.001             2592  x 6.05..6.13 y 0.13..0.21 z 0.22..0.30  
+371 pupille.003            ombre                2592  x 6.08..6.10 y 0.13..0.21 z 0.23..0.30  
+372 arcade.003             bronze ecailles.001   1316  x 5.97..6.18 y 0.15..0.24 z 0.25..0.36  
+373 narine.003             ombre                2592  x 6.39..6.42 y 0.04..0.06 z 0.34..0.36  
+374 palais.002             bronze sombre        2592  x 5.82..6.34 y -0.15..0.15 z -0.01..0.23  
+375 palais.003             acide liquide        2592  x 5.76..6.20 y -0.15..0.15 z -0.42..-0.05  
+376 gorge.001              gorge verte          2592  x 5.72..5.86 y -0.16..0.16 z -0.17..0.08  
+377 gencive.002            bronze sombre        1316  x 5.85..6.20 y -0.09..-0.02 z -0.39..-0.06  
+378 gencive.003            bronze sombre        1316  x 5.85..6.20 y 0.02..0.09 z -0.39..-0.06  
+379 crochet.002            croc acier           1316  x 6.30..6.41 y -0.12..-0.06 z 0.03..0.27  
+380 dent bas.002           croc acier            676  x 6.19..6.25 y -0.09..-0.07 z -0.42..-0.36  
+381 crochet.003            croc acier           1316  x 6.30..6.41 y 0.06..0.12 z 0.03..0.27  
+382 dent bas.003           croc acier            676  x 6.19..6.25 y 0.07..0.09 z -0.42..-0.36  
+383 dent                   croc acier            676  x 6.19..6.23 y -0.17..-0.14 z 0.12..0.19  
+384 dent.001               croc acier            676  x 6.12..6.16 y -0.19..-0.17 z 0.10..0.16  
+385 dent.002               croc acier            676  x 6.05..6.09 y -0.22..-0.19 z 0.07..0.13  
+386 dent.003               croc acier            676  x 5.98..6.02 y -0.23..-0.21 z 0.05..0.10  
+387 dent.004               croc acier            676  x 6.38..6.43 y -0.09..-0.06 z 0.22..0.28  
+388 dent.005               croc acier            676  x 6.22..6.28 y -0.08..-0.05 z -0.45..-0.37  
+389 dent.006               croc acier            676  x 6.13..6.19 y -0.13..-0.10 z -0.38..-0.31  
+390 dent.007               croc acier            676  x 6.06..6.11 y -0.16..-0.13 z -0.32..-0.25  
+391 dent.008               croc acier            676  x 5.99..6.04 y -0.18..-0.15 z -0.27..-0.20  
+392 dent.009               croc acier            676  x 5.92..5.97 y -0.20..-0.17 z -0.21..-0.15  
+393 collerette             bronze martele       1316  x 5.57..5.85 y -0.36..-0.20 z 0.11..0.24  
+394 collerette.001         bronze martele       1316  x 5.54..5.85 y -0.38..-0.20 z -0.01..0.07  
+395 collerette.002         bronze martele       1316  x 5.57..5.85 y -0.39..-0.20 z -0.15..-0.04  
+396 dent.010               croc acier            676  x 6.19..6.23 y 0.14..0.17 z 0.12..0.19  
+397 dent.011               croc acier            676  x 6.12..6.16 y 0.17..0.19 z 0.10..0.16  
+398 dent.012               croc acier            676  x 6.05..6.09 y 0.19..0.22 z 0.07..0.13  
+399 dent.013               croc acier            676  x 5.98..6.02 y 0.21..0.23 z 0.05..0.10  
+400 dent.014               croc acier            676  x 6.38..6.43 y 0.06..0.09 z 0.22..0.28  
+401 dent.015               croc acier            676  x 6.22..6.28 y 0.05..0.08 z -0.45..-0.37  
+402 dent.016               croc acier            676  x 6.13..6.19 y 0.10..0.13 z -0.38..-0.31  
+403 dent.017               croc acier            676  x 6.06..6.11 y 0.13..0.16 z -0.32..-0.25  
+404 dent.018               croc acier            676  x 5.99..6.04 y 0.15..0.18 z -0.27..-0.20  
+405 dent.019               croc acier            676  x 5.92..5.97 y 0.17..0.20 z -0.21..-0.15  
+406 collerette.003         bronze martele       1316  x 5.57..5.85 y 0.20..0.36 z 0.11..0.24  
+407 collerette.004         bronze martele       1316  x 5.54..5.85 y 0.20..0.38 z -0.01..0.07  
+408 collerette.005         bronze martele       1316  x 5.57..5.85 y 0.20..0.39 z -0.15..-0.04  
+409 crete                  bronze martele       1316  x 5.89..6.06 y -0.03..0.03 z 0.28..0.36  
+410 crete.001              bronze martele       1316  x 5.78..5.97 y -0.03..0.03 z 0.24..0.34  
+411 crete.002              bronze martele       1316  x 5.68..5.87 y -0.03..0.03 z 0.19..0.31  
+412 crete.003              bronze martele       1316  x 5.57..5.77 y -0.03..0.03 z 0.15..0.28  
+413 crete.004              bronze martele       1316  x 5.46..5.68 y -0.03..0.03 z 0.11..0.25  
+414 crete.005              bronze martele       1316  x 5.35..5.58 y -0.03..0.03 z 0.07..0.23  
+415 goutte                 acide liquide        1760  x 6.21..6.26 y -0.03..0.03 z -0.76..-0.50  
+416 goutte.001             acide liquide        1760  x 6.14..6.19 y 0.07..0.12 z -0.59..-0.44  
+417 goutte.002             acide liquide        1760  x 6.03..6.08 y -0.16..-0.11 z -0.55..-0.35  
+418 goutte.003             acide liquide        1760  x 6.39..6.42 y -0.10..-0.07 z -0.03..0.07  
+419 goutte.004             acide liquide        1760  x 6.39..6.42 y 0.07..0.10 z 0.00..0.07  
+420 couronne               laiton verdi         1148  x 5.37..5.44 y -0.29..0.29 z -0.29..0.29  
+421 cone                   acier cone           2444  x 5.42..5.53 y -0.28..0.28 z -0.28..0.28  
+422 rivet cone             laiton verdi         2592  x 5.46..5.47 y 0.26..0.28 z -0.01..0.01  
+423 rivet cone.001         laiton verdi         2592  x 5.46..5.47 y 0.23..0.25 z 0.13..0.15  
+424 rivet cone.002         laiton verdi         2592  x 5.46..5.47 y 0.13..0.15 z 0.23..0.25  
+425 rivet cone.003         laiton verdi         2592  x 5.46..5.47 y -0.01..0.01 z 0.26..0.28  
+426 rivet cone.004         laiton verdi         2592  x 5.46..5.47 y -0.15..-0.13 z 0.23..0.25  
+427 rivet cone.005         laiton verdi         2592  x 5.46..5.47 y -0.25..-0.23 z 0.13..0.15  
+428 rivet cone.006         laiton verdi         2592  x 5.46..5.47 y -0.28..-0.26 z -0.01..0.01  
+429 rivet cone.007         laiton verdi         2592  x 5.46..5.47 y -0.25..-0.23 z -0.15..-0.13  
+430 rivet cone.008         laiton verdi         2592  x 5.46..5.47 y -0.15..-0.13 z -0.25..-0.23  
+431 rivet cone.009         laiton verdi         2592  x 5.46..5.47 y -0.01..0.01 z -0.28..-0.26  
+432 rivet cone.010         laiton verdi         2592  x 5.46..5.47 y 0.13..0.15 z -0.25..-0.23  
+433 rivet cone.011         laiton verdi         2592  x 5.46..5.47 y 0.23..0.25 z -0.15..-0.13  

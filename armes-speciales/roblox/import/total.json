@@ -1,0 +1,3446 @@
+{
+ "total": {
+  "modeles": 9,
+  "modeles_octets": 23517964,
+  "images": 299,
+  "images_octets": 190983301,
+  "plus_gros_fichier": 3591708,
+  "deja_envoyees": 0
+ },
+ "armes": {
+  "52A-patin": {
+   "modele": {
+    "fichier": "52A-patin.fbx",
+    "octets": 3591708
+   },
+   "images": 41,
+   "images_octets": 30506561,
+   "images_nouvelles": 41,
+   "images_nouvelles_octets": 30506561,
+   "triangles": 57272,
+   "pieces": 17,
+   "avertissements": []
+  },
+  "52C-catenaire": {
+   "modele": {
+    "fichier": "52C-catenaire.fbx",
+    "octets": 2720652
+   },
+   "images": 32,
+   "images_octets": 29174508,
+   "images_nouvelles": 32,
+   "images_nouvelles_octets": 29174508,
+   "triangles": 40622,
+   "pieces": 36,
+   "avertissements": []
+  },
+  "54B-croc": {
+   "modele": {
+    "fichier": "54B-croc.fbx",
+    "octets": 2752892
+   },
+   "images": 52,
+   "images_octets": 28066720,
+   "images_nouvelles": 51,
+   "images_nouvelles_octets": 28066579,
+   "triangles": 42432,
+   "pieces": 26,
+   "avertissements": []
+  },
+  "54C-azote": {
+   "modele": {
+    "fichier": "54C-azote.fbx",
+    "octets": 2559276
+   },
+   "images": 39,
+   "images_octets": 26774911,
+   "images_nouvelles": 38,
+   "images_nouvelles_octets": 26774577,
+   "triangles": 35102,
+   "pieces": 17,
+   "avertissements": []
+  },
+  "55C-bonbonne": {
+   "modele": {
+    "fichier": "55C-bonbonne.fbx",
+    "octets": 3194412
+   },
+   "images": 44,
+   "images_octets": 22908049,
+   "images_nouvelles": 42,
+   "images_nouvelles_octets": 22906618,
+   "triangles": 44266,
+   "pieces": 28,
+   "avertissements": []
+  },
+  "57B-chalumeau-amelioree": {
+   "modele": {
+    "fichier": "57B-chalumeau-amelioree.fbx",
+    "octets": 1866012
+   },
+   "images": 18,
+   "images_octets": 5075195,
+   "images_nouvelles": 18,
+   "images_nouvelles_octets": 5075195,
+   "triangles": 23544,
+   "pieces": 22,
+   "avertissements": []
+  },
+  "57B-chalumeau": {
+   "modele": {
+    "fichier": "57B-chalumeau.fbx",
+    "octets": 1863436
+   },
+   "images": 18,
+   "images_octets": 4788964,
+   "images_nouvelles": 8,
+   "images_nouvelles_octets": 2724718,
+   "triangles": 23544,
+   "pieces": 22,
+   "avertissements": []
+  },
+  "58A-gyroscope-amelioree": {
+   "modele": {
+    "fichier": "58A-gyroscope-amelioree.fbx",
+    "octets": 2484796
+   },
+   "images": 43,
+   "images_octets": 24298039,
+   "images_nouvelles": 41,
+   "images_nouvelles_octets": 24296608,
+   "triangles": 34904,
+   "pieces": 39,
+   "avertissements": []
+  },
+  "58A-gyroscope": {
+   "modele": {
+    "fichier": "58A-gyroscope.fbx",
+    "octets": 2484780
+   },
+   "images": 38,
+   "images_octets": 24337652,
+   "images_nouvelles": 28,
+   "images_nouvelles_octets": 21457937,
+   "triangles": 34904,
+   "pieces": 39,
+   "avertissements": []
+  }
+ },
+ "images": {
+  "2be1d8637689": {
+   "fichier": "52A_bobines_couleur_2be1d8637689.png",
+   "octets": 1184040,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52A-patin"
+   ]
+  },
+  "c846efd3f3de": {
+   "fichier": "52A_bobines_metal_c846efd3f3de.png",
+   "octets": 524856,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52A-patin"
+   ]
+  },
+  "78b7d2c9b5cc": {
+   "fichier": "52A_bobines_normale_78b7d2c9b5cc.png",
+   "octets": 1602365,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52A-patin"
+   ]
+  },
+  "700e5e16cd9f": {
+   "fichier": "52A_bobines_rugosite_700e5e16cd9f.png",
+   "octets": 519082,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52A-patin"
+   ]
+  },
+  "0985f7588034": {
+   "fichier": "52A_couronne_couleur_0985f7588034.png",
+   "octets": 1174362,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52A-patin"
+   ]
+  },
+  "be92d3a77c94": {
+   "fichier": "52A_couronne_metal_be92d3a77c94.png",
+   "octets": 373345,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52A-patin"
+   ]
+  },
+  "eb6330088100": {
+   "fichier": "52A_couronne_normale_eb6330088100.png",
+   "octets": 1063141,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52A-patin"
+   ]
+  },
+  "e8e206d924dd": {
+   "fichier": "52A_couronne_rugosite_e8e206d924dd.png",
+   "octets": 454179,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52A-patin"
+   ]
+  },
+  "60ac68fece32": {
+   "fichier": "52A_crosse_couleur_60ac68fece32.png",
+   "octets": 1211740,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52A-patin"
+   ]
+  },
+  "eb3f4f082bb1": {
+   "fichier": "52A_crosse_metal_eb3f4f082bb1.png",
+   "octets": 545540,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52A-patin"
+   ]
+  },
+  "500f42521d5f": {
+   "fichier": "52A_crosse_normale_500f42521d5f.png",
+   "octets": 1759065,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52A-patin"
+   ]
+  },
+  "54d8d63a3c64": {
+   "fichier": "52A_crosse_rugosite_54d8d63a3c64.png",
+   "octets": 548531,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52A-patin"
+   ]
+  },
+  "db73ae32129c": {
+   "fichier": "52A_dessus_couleur_db73ae32129c.png",
+   "octets": 1305501,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52A-patin"
+   ]
+  },
+  "bdcf14c9eb50": {
+   "fichier": "52A_dessus_metal_bdcf14c9eb50.png",
+   "octets": 491550,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52A-patin"
+   ]
+  },
+  "1140d804f554": {
+   "fichier": "52A_dessus_normale_1140d804f554.png",
+   "octets": 1678002,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52A-patin"
+   ]
+  },
+  "449744d714fe": {
+   "fichier": "52A_dessus_rugosite_449744d714fe.png",
+   "octets": 531268,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52A-patin"
+   ]
+  },
+  "c2f915e9b015": {
+   "fichier": "52A_induit_couleur_c2f915e9b015.png",
+   "octets": 281750,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "52A-patin"
+   ]
+  },
+  "70bb3f75dd55": {
+   "fichier": "52A_induit_metal_70bb3f75dd55.png",
+   "octets": 113990,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "52A-patin"
+   ]
+  },
+  "2058f6906100": {
+   "fichier": "52A_induit_normale_2058f6906100.png",
+   "octets": 277929,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "52A-patin"
+   ]
+  },
+  "a3b7429e5cdc": {
+   "fichier": "52A_induit_rugosite_a3b7429e5cdc.png",
+   "octets": 104837,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "52A-patin"
+   ]
+  },
+  "3db8d9b25eb4": {
+   "fichier": "52A_lueur_couleur_3db8d9b25eb4.png",
+   "octets": 61097,
+   "taille": [
+    256,
+    256
+   ],
+   "armes": [
+    "52A-patin"
+   ]
+  },
+  "7a0ef3fca428": {
+   "fichier": "52A_lueur_lumiere_7a0ef3fca428.png",
+   "octets": 29580,
+   "taille": [
+    256,
+    256
+   ],
+   "armes": [
+    "52A-patin"
+   ]
+  },
+  "e3213f8bde6c": {
+   "fichier": "54B_glace_metal_e3213f8bde6c.png",
+   "octets": 141,
+   "taille": [
+    256,
+    256
+   ],
+   "armes": [
+    "52A-patin",
+    "54B-croc"
+   ]
+  },
+  "f7b52c938e93": {
+   "fichier": "52A_lueur_normale_f7b52c938e93.png",
+   "octets": 56287,
+   "taille": [
+    256,
+    256
+   ],
+   "armes": [
+    "52A-patin"
+   ]
+  },
+  "f0fe43512c0e": {
+   "fichier": "52A_lueur_rugosite_f0fe43512c0e.png",
+   "octets": 886,
+   "taille": [
+    256,
+    256
+   ],
+   "armes": [
+    "52A-patin"
+   ]
+  },
+  "0bd405d1e78e": {
+   "fichier": "52A_moteur_couleur_0bd405d1e78e.png",
+   "octets": 1250720,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52A-patin"
+   ]
+  },
+  "d87fe17b24ce": {
+   "fichier": "52A_moteur_metal_d87fe17b24ce.png",
+   "octets": 436125,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52A-patin"
+   ]
+  },
+  "39254e3f3a81": {
+   "fichier": "52A_moteur_normale_39254e3f3a81.png",
+   "octets": 1590620,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52A-patin"
+   ]
+  },
+  "5a3775bc2489": {
+   "fichier": "52A_moteur_rugosite_5a3775bc2489.png",
+   "octets": 520620,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52A-patin"
+   ]
+  },
+  "6daef3ee9a4e": {
+   "fichier": "52A_patin_couleur_6daef3ee9a4e.png",
+   "octets": 1330874,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52A-patin"
+   ]
+  },
+  "db7b120bf14e": {
+   "fichier": "52A_patin_metal_db7b120bf14e.png",
+   "octets": 458951,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52A-patin"
+   ]
+  },
+  "0e190e3938b0": {
+   "fichier": "52A_patin_normale_0e190e3938b0.png",
+   "octets": 1540819,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52A-patin"
+   ]
+  },
+  "16637ee79007": {
+   "fichier": "52A_patin_rugosite_16637ee79007.png",
+   "octets": 539944,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52A-patin"
+   ]
+  },
+  "d1695186e6a4": {
+   "fichier": "52A_poignee_couleur_d1695186e6a4.png",
+   "octets": 1180282,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52A-patin"
+   ]
+  },
+  "30f0189714fe": {
+   "fichier": "52A_poignee_metal_30f0189714fe.png",
+   "octets": 154444,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52A-patin"
+   ]
+  },
+  "70b62ea35c32": {
+   "fichier": "52A_poignee_normale_70b62ea35c32.png",
+   "octets": 1768345,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52A-patin"
+   ]
+  },
+  "84a4437c9513": {
+   "fichier": "52A_poignee_rugosite_84a4437c9513.png",
+   "octets": 440184,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52A-patin"
+   ]
+  },
+  "41cbe39a1399": {
+   "fichier": "52A_rail_couleur_41cbe39a1399.png",
+   "octets": 988270,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52A-patin"
+   ]
+  },
+  "89dbcd9bf9e8": {
+   "fichier": "52A_rail_metal_89dbcd9bf9e8.png",
+   "octets": 451063,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52A-patin"
+   ]
+  },
+  "231bfbff10b2": {
+   "fichier": "52A_rail_normale_231bfbff10b2.png",
+   "octets": 1493702,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52A-patin"
+   ]
+  },
+  "c23dca63c8d6": {
+   "fichier": "52A_rail_rugosite_c23dca63c8d6.png",
+   "octets": 468534,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52A-patin"
+   ]
+  },
+  "2df0d894d880": {
+   "fichier": "52C_avant_couleur_2df0d894d880.png",
+   "octets": 1118875,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52C-catenaire"
+   ]
+  },
+  "d45a707e0ba0": {
+   "fichier": "52C_avant_metal_d45a707e0ba0.png",
+   "octets": 452219,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52C-catenaire"
+   ]
+  },
+  "16bff5bb8703": {
+   "fichier": "52C_avant_normale_16bff5bb8703.png",
+   "octets": 1746329,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52C-catenaire"
+   ]
+  },
+  "2ab7ee79c5c6": {
+   "fichier": "52C_avant_rugosite_2ab7ee79c5c6.png",
+   "octets": 509238,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52C-catenaire"
+   ]
+  },
+  "0a647072dc81": {
+   "fichier": "52C_bouche_couleur_0a647072dc81.png",
+   "octets": 1288201,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52C-catenaire"
+   ]
+  },
+  "e1a48dbce4c7": {
+   "fichier": "52C_bouche_metal_e1a48dbce4c7.png",
+   "octets": 443585,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52C-catenaire"
+   ]
+  },
+  "0e91a9afc633": {
+   "fichier": "52C_bouche_normale_0e91a9afc633.png",
+   "octets": 1317318,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52C-catenaire"
+   ]
+  },
+  "92d41502e772": {
+   "fichier": "52C_bouche_rugosite_92d41502e772.png",
+   "octets": 497553,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52C-catenaire"
+   ]
+  },
+  "8dc839094394": {
+   "fichier": "52C_canon_couleur_8dc839094394.png",
+   "octets": 1083980,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52C-catenaire"
+   ]
+  },
+  "1f467a4a8a1d": {
+   "fichier": "52C_canon_metal_1f467a4a8a1d.png",
+   "octets": 490784,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52C-catenaire"
+   ]
+  },
+  "1d2521ac0329": {
+   "fichier": "52C_canon_normale_1d2521ac0329.png",
+   "octets": 1294279,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52C-catenaire"
+   ]
+  },
+  "9ad0fba8057b": {
+   "fichier": "52C_canon_rugosite_9ad0fba8057b.png",
+   "octets": 450124,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52C-catenaire"
+   ]
+  },
+  "48c9c11956ef": {
+   "fichier": "52C_corps_couleur_48c9c11956ef.png",
+   "octets": 1234856,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52C-catenaire"
+   ]
+  },
+  "c706804fc1e6": {
+   "fichier": "52C_corps_metal_c706804fc1e6.png",
+   "octets": 653288,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52C-catenaire"
+   ]
+  },
+  "90f177719c91": {
+   "fichier": "52C_corps_normale_90f177719c91.png",
+   "octets": 2045062,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52C-catenaire"
+   ]
+  },
+  "34935a5f9ec2": {
+   "fichier": "52C_corps_rugosite_34935a5f9ec2.png",
+   "octets": 614699,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52C-catenaire"
+   ]
+  },
+  "e0050150b463": {
+   "fichier": "52C_crosse_couleur_e0050150b463.png",
+   "octets": 859621,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52C-catenaire"
+   ]
+  },
+  "5f3ef0e4d060": {
+   "fichier": "52C_crosse_metal_5f3ef0e4d060.png",
+   "octets": 116394,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52C-catenaire"
+   ]
+  },
+  "60293ce1e270": {
+   "fichier": "52C_crosse_normale_60293ce1e270.png",
+   "octets": 1198548,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52C-catenaire"
+   ]
+  },
+  "676c75f713be": {
+   "fichier": "52C_crosse_rugosite_676c75f713be.png",
+   "octets": 448399,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52C-catenaire"
+   ]
+  },
+  "9410c29c8ce4": {
+   "fichier": "52C_dynamo_couleur_9410c29c8ce4.png",
+   "octets": 1224516,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52C-catenaire"
+   ]
+  },
+  "797277a24ef2": {
+   "fichier": "52C_dynamo_metal_797277a24ef2.png",
+   "octets": 542534,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52C-catenaire"
+   ]
+  },
+  "c0f2468eaf8e": {
+   "fichier": "52C_dynamo_normale_c0f2468eaf8e.png",
+   "octets": 1766826,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52C-catenaire"
+   ]
+  },
+  "8d936a8e5b7e": {
+   "fichier": "52C_dynamo_rugosite_8d936a8e5b7e.png",
+   "octets": 529097,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52C-catenaire"
+   ]
+  },
+  "f604f6e2fd84": {
+   "fichier": "52C_fusible_couleur_f604f6e2fd84.png",
+   "octets": 1269339,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52C-catenaire"
+   ]
+  },
+  "1d93c6e43cb7": {
+   "fichier": "52C_fusible_metal_1d93c6e43cb7.png",
+   "octets": 528113,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52C-catenaire"
+   ]
+  },
+  "23cabe14cda0": {
+   "fichier": "52C_fusible_normale_23cabe14cda0.png",
+   "octets": 1188890,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52C-catenaire"
+   ]
+  },
+  "88ebe4381a7a": {
+   "fichier": "52C_fusible_rugosite_88ebe4381a7a.png",
+   "octets": 489623,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52C-catenaire"
+   ]
+  },
+  "428bd5db05b2": {
+   "fichier": "52C_tole_couleur_428bd5db05b2.png",
+   "octets": 1085692,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52C-catenaire"
+   ]
+  },
+  "31e0e30e2ea3": {
+   "fichier": "52C_tole_metal_31e0e30e2ea3.png",
+   "octets": 506839,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52C-catenaire"
+   ]
+  },
+  "8b81a18df02a": {
+   "fichier": "52C_tole_normale_8b81a18df02a.png",
+   "octets": 1668600,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52C-catenaire"
+   ]
+  },
+  "d9c86d189f93": {
+   "fichier": "52C_tole_rugosite_d9c86d189f93.png",
+   "octets": 511087,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "52C-catenaire"
+   ]
+  },
+  "adb813fbee9f": {
+   "fichier": "54B_bati_couleur_adb813fbee9f.png",
+   "octets": 1186113,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "c8c7b6cb0f47": {
+   "fichier": "54B_bati_metal_c8c7b6cb0f47.png",
+   "octets": 494066,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "a2937d9b4cb5": {
+   "fichier": "54B_bati_normale_a2937d9b4cb5.png",
+   "octets": 1391258,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "6ee3f22658a7": {
+   "fichier": "54B_bati_rugosite_6ee3f22658a7.png",
+   "octets": 466652,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "7c81bcf140c1": {
+   "fichier": "54B_bouche_couleur_7c81bcf140c1.png",
+   "octets": 1189770,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "39263a89fea1": {
+   "fichier": "54B_bouche_metal_39263a89fea1.png",
+   "octets": 523025,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "88e7dfa8486d": {
+   "fichier": "54B_bouche_normale_88e7dfa8486d.png",
+   "octets": 1462604,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "e8d3dfe3762a": {
+   "fichier": "54B_bouche_rugosite_e8d3dfe3762a.png",
+   "octets": 506472,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "55b95cf13f81": {
+   "fichier": "54B_canons_couleur_55b95cf13f81.png",
+   "octets": 1429361,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "aebdc7f0935f": {
+   "fichier": "54B_canons_metal_aebdc7f0935f.png",
+   "octets": 563870,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "b7ac9f7c3e3a": {
+   "fichier": "54B_canons_normale_b7ac9f7c3e3a.png",
+   "octets": 1623109,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "64b321636f21": {
+   "fichier": "54B_canons_rugosite_64b321636f21.png",
+   "octets": 578152,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "8cb7f775ff7f": {
+   "fichier": "54B_crosse_couleur_8cb7f775ff7f.png",
+   "octets": 935089,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "e648679b3901": {
+   "fichier": "54B_crosse_metal_e648679b3901.png",
+   "octets": 287351,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "16a997dc3634": {
+   "fichier": "54B_crosse_normale_16a997dc3634.png",
+   "octets": 1003745,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "34bbece79471": {
+   "fichier": "54B_crosse_rugosite_34bbece79471.png",
+   "octets": 334419,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "a5e920a7bbfd": {
+   "fichier": "54B_esse_couleur_a5e920a7bbfd.png",
+   "octets": 1091745,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "3acbc2e89205": {
+   "fichier": "54B_esse_metal_3acbc2e89205.png",
+   "octets": 401362,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "3843959e9f61": {
+   "fichier": "54B_esse_normale_3843959e9f61.png",
+   "octets": 1288207,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "8bea3f09bda6": {
+   "fichier": "54B_esse_rugosite_8bea3f09bda6.png",
+   "octets": 411533,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "5264e4a3880e": {
+   "fichier": "54B_glace_couleur_5264e4a3880e.png",
+   "octets": 111411,
+   "taille": [
+    256,
+    256
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "a7591c69b604": {
+   "fichier": "54B_glace_lumiere_a7591c69b604.png",
+   "octets": 15772,
+   "taille": [
+    256,
+    256
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "6dc7431e84e1": {
+   "fichier": "54B_glace_normale_6dc7431e84e1.png",
+   "octets": 129651,
+   "taille": [
+    256,
+    256
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "5f50b38d0efc": {
+   "fichier": "54B_glace_rugosite_5f50b38d0efc.png",
+   "octets": 41269,
+   "taille": [
+    256,
+    256
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "0a18f0c26305": {
+   "fichier": "54B_mains_couleur_0a18f0c26305.png",
+   "octets": 212509,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "5713cc8cab1b": {
+   "fichier": "58A_disque_metal_5713cc8cab1b.png",
+   "octets": 334,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "54B-croc",
+    "54C-azote",
+    "55C-bonbonne",
+    "58A-gyroscope-amelioree",
+    "58A-gyroscope"
+   ]
+  },
+  "70ab9f543365": {
+   "fichier": "54B_mains_normale_70ab9f543365.png",
+   "octets": 362069,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "e3ab648ae8cb": {
+   "fichier": "54B_mains_rugosite_e3ab648ae8cb.png",
+   "octets": 2471,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "378e59f7f3c2": {
+   "fichier": "54B_meca_couleur_378e59f7f3c2.png",
+   "octets": 1103040,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "6454b757ae76": {
+   "fichier": "54B_meca_metal_6454b757ae76.png",
+   "octets": 486374,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "1376c172eba3": {
+   "fichier": "54B_meca_normale_1376c172eba3.png",
+   "octets": 956396,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "5547f7a70300": {
+   "fichier": "54B_meca_rugosite_5547f7a70300.png",
+   "octets": 435873,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "8ff02c1da493": {
+   "fichier": "54B_nuage_couleur_8ff02c1da493.png",
+   "octets": 169759,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "cb69b51bdfcf": {
+   "fichier": "54B_nuage_lumiere_cb69b51bdfcf.png",
+   "octets": 1802,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "f020f3bae97d": {
+   "fichier": "54B_nuage_normale_f020f3bae97d.png",
+   "octets": 254407,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "cc0eb9224673": {
+   "fichier": "54B_nuage_rugosite_cc0eb9224673.png",
+   "octets": 1805,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "fb0891cd982c": {
+   "fichier": "54B_poignee_couleur_fb0891cd982c.png",
+   "octets": 980442,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "114a812059ef": {
+   "fichier": "54B_poignee_metal_114a812059ef.png",
+   "octets": 254146,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "95f03ffeda8c": {
+   "fichier": "54B_poignee_normale_95f03ffeda8c.png",
+   "octets": 1322040,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "713fb6665ac1": {
+   "fichier": "54B_poignee_rugosite_713fb6665ac1.png",
+   "octets": 438052,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "ba7264c6f88c": {
+   "fichier": "54B_tambour_couleur_ba7264c6f88c.png",
+   "octets": 672789,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "741c1e9d0c05": {
+   "fichier": "54B_tambour_metal_741c1e9d0c05.png",
+   "octets": 291912,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "c8274b008380": {
+   "fichier": "54B_tambour_normale_c8274b008380.png",
+   "octets": 964066,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "f8e4d689bf34": {
+   "fichier": "54B_tambour_rugosite_f8e4d689bf34.png",
+   "octets": 279149,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "137d22c8b614": {
+   "fichier": "54B_tuyaux_couleur_137d22c8b614.png",
+   "octets": 260240,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "3c447a506412": {
+   "fichier": "54B_tuyaux_metal_3c447a506412.png",
+   "octets": 100396,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "a14bbfd1e937": {
+   "fichier": "54B_tuyaux_normale_a14bbfd1e937.png",
+   "octets": 237991,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "13889af6fb5e": {
+   "fichier": "54B_tuyaux_rugosite_13889af6fb5e.png",
+   "octets": 97007,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "a02d896429bc": {
+   "fichier": "54B_vitre_couleur_a02d896429bc.png",
+   "octets": 242058,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "0f1cabe39640": {
+   "fichier": "54B_vitre_normale_0f1cabe39640.png",
+   "octets": 394757,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "0274df0fd368": {
+   "fichier": "54B_vitre_rugosite_0274df0fd368.png",
+   "octets": 78689,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "54B-croc"
+   ]
+  },
+  "b8fa4ba72e9f": {
+   "fichier": "54C_bouteilles_couleur_b8fa4ba72e9f.png",
+   "octets": 1432540,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54C-azote"
+   ]
+  },
+  "c7687666ea39": {
+   "fichier": "54C_bouteilles_metal_c7687666ea39.png",
+   "octets": 298012,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54C-azote"
+   ]
+  },
+  "cdd1109816cf": {
+   "fichier": "54C_bouteilles_normale_cdd1109816cf.png",
+   "octets": 1608524,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54C-azote"
+   ]
+  },
+  "36aa99d6079c": {
+   "fichier": "54C_bouteilles_rugosite_36aa99d6079c.png",
+   "octets": 413269,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54C-azote"
+   ]
+  },
+  "17bb5701544c": {
+   "fichier": "54C_canon_couleur_17bb5701544c.png",
+   "octets": 1253146,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54C-azote"
+   ]
+  },
+  "316a785342c4": {
+   "fichier": "54C_canon_lumiere_316a785342c4.png",
+   "octets": 14632,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54C-azote"
+   ]
+  },
+  "66a475877b44": {
+   "fichier": "54C_canon_metal_66a475877b44.png",
+   "octets": 310597,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54C-azote"
+   ]
+  },
+  "5d84fbae8c3b": {
+   "fichier": "54C_canon_normale_5d84fbae8c3b.png",
+   "octets": 1486643,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54C-azote"
+   ]
+  },
+  "96c0a7f66fbc": {
+   "fichier": "54C_canon_rugosite_96c0a7f66fbc.png",
+   "octets": 385853,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54C-azote"
+   ]
+  },
+  "c0e877e047b3": {
+   "fichier": "54C_carter_couleur_c0e877e047b3.png",
+   "octets": 1430276,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54C-azote"
+   ]
+  },
+  "fe83d9f67138": {
+   "fichier": "54C_carter_metal_fe83d9f67138.png",
+   "octets": 362460,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54C-azote"
+   ]
+  },
+  "d2be743ebaf4": {
+   "fichier": "54C_carter_normale_d2be743ebaf4.png",
+   "octets": 1725742,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54C-azote"
+   ]
+  },
+  "c660ba081c49": {
+   "fichier": "54C_carter_rugosite_c660ba081c49.png",
+   "octets": 427055,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54C-azote"
+   ]
+  },
+  "742e10523182": {
+   "fichier": "54C_crosse_couleur_742e10523182.png",
+   "octets": 1311374,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54C-azote"
+   ]
+  },
+  "0735c432364b": {
+   "fichier": "54C_crosse_metal_0735c432364b.png",
+   "octets": 115740,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54C-azote"
+   ]
+  },
+  "6518d22f235c": {
+   "fichier": "54C_crosse_normale_6518d22f235c.png",
+   "octets": 1731634,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54C-azote"
+   ]
+  },
+  "8cd30fd36a15": {
+   "fichier": "54C_crosse_rugosite_8cd30fd36a15.png",
+   "octets": 461883,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54C-azote"
+   ]
+  },
+  "42adce4fc8a7": {
+   "fichier": "54C_glace_couleur_42adce4fc8a7.png",
+   "octets": 1185868,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54C-azote"
+   ]
+  },
+  "eb32eb14fe0d": {
+   "fichier": "54C_glace_lumiere_eb32eb14fe0d.png",
+   "octets": 171740,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54C-azote"
+   ]
+  },
+  "514230e8edba": {
+   "fichier": "58A_courant_metal_514230e8edba.png",
+   "octets": 1097,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54C-azote",
+    "55C-bonbonne",
+    "58A-gyroscope-amelioree",
+    "58A-gyroscope"
+   ]
+  },
+  "2e657b6bbfc7": {
+   "fichier": "54C_glace_normale_2e657b6bbfc7.png",
+   "octets": 1518612,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54C-azote"
+   ]
+  },
+  "5c12bca2fc46": {
+   "fichier": "54C_glace_rugosite_5c12bca2fc46.png",
+   "octets": 410082,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54C-azote"
+   ]
+  },
+  "172d72de84d9": {
+   "fichier": "54C_lueur_couleur_172d72de84d9.png",
+   "octets": 343733,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "54C-azote"
+   ]
+  },
+  "2325f8d7de4f": {
+   "fichier": "54C_lueur_lumiere_2325f8d7de4f.png",
+   "octets": 140227,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "54C-azote"
+   ]
+  },
+  "59c91f1132e0": {
+   "fichier": "54C_lueur_normale_59c91f1132e0.png",
+   "octets": 143232,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "54C-azote"
+   ]
+  },
+  "1688a62a7cfe": {
+   "fichier": "54C_lueur_rugosite_1688a62a7cfe.png",
+   "octets": 1490,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "54C-azote"
+   ]
+  },
+  "6b0096181305": {
+   "fichier": "54C_meca_couleur_6b0096181305.png",
+   "octets": 373148,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "54C-azote"
+   ]
+  },
+  "3e65e9506798": {
+   "fichier": "54C_meca_metal_3e65e9506798.png",
+   "octets": 142695,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "54C-azote"
+   ]
+  },
+  "a4e8bf3c4d14": {
+   "fichier": "54C_meca_normale_a4e8bf3c4d14.png",
+   "octets": 436071,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "54C-azote"
+   ]
+  },
+  "b48495339255": {
+   "fichier": "54C_meca_rugosite_b48495339255.png",
+   "octets": 126768,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "54C-azote"
+   ]
+  },
+  "b63aa4ba3849": {
+   "fichier": "54C_poignees_couleur_b63aa4ba3849.png",
+   "octets": 1369085,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54C-azote"
+   ]
+  },
+  "3ad63c4cf5fe": {
+   "fichier": "54C_poignees_metal_3ad63c4cf5fe.png",
+   "octets": 204632,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54C-azote"
+   ]
+  },
+  "e721d32dde6a": {
+   "fichier": "54C_poignees_normale_e721d32dde6a.png",
+   "octets": 1611298,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54C-azote"
+   ]
+  },
+  "e07597ca5057": {
+   "fichier": "54C_poignees_rugosite_e07597ca5057.png",
+   "octets": 455388,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54C-azote"
+   ]
+  },
+  "3a3df8147c70": {
+   "fichier": "54C_tete_couleur_3a3df8147c70.png",
+   "octets": 1211839,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54C-azote"
+   ]
+  },
+  "7da896e918b2": {
+   "fichier": "54C_tete_metal_7da896e918b2.png",
+   "octets": 413002,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54C-azote"
+   ]
+  },
+  "9515cda48f66": {
+   "fichier": "54C_tete_normale_9515cda48f66.png",
+   "octets": 1362672,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54C-azote"
+   ]
+  },
+  "7e04943dcb3e": {
+   "fichier": "54C_tete_rugosite_7e04943dcb3e.png",
+   "octets": 382518,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "54C-azote"
+   ]
+  },
+  "a9d7014ec5ed": {
+   "fichier": "55C_chargeur_couleur_a9d7014ec5ed.png",
+   "octets": 1096474,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "9f45cb468e10": {
+   "fichier": "55C_chargeur_lumiere_9f45cb468e10.png",
+   "octets": 7477,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "20142d27fefd": {
+   "fichier": "55C_chargeur_metal_20142d27fefd.png",
+   "octets": 400082,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "f203eb733129": {
+   "fichier": "55C_chargeur_normale_f203eb733129.png",
+   "octets": 1643489,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "f774e26e5e23": {
+   "fichier": "55C_chargeur_rugosite_f774e26e5e23.png",
+   "octets": 468423,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "51ef90528c22": {
+   "fichier": "55C_contenu_couleur_51ef90528c22.png",
+   "octets": 279327,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "cb193995830b": {
+   "fichier": "55C_contenu_lumiere_cb193995830b.png",
+   "octets": 57190,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "cd3f5ddd893a": {
+   "fichier": "55C_contenu_normale_cd3f5ddd893a.png",
+   "octets": 437316,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "daa81757280a": {
+   "fichier": "55C_contenu_rugosite_daa81757280a.png",
+   "octets": 23474,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "92d7fdacd937": {
+   "fichier": "55C_fond_couleur_92d7fdacd937.png",
+   "octets": 172282,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "dbe03f8e7068": {
+   "fichier": "55C_fond_lumiere_dbe03f8e7068.png",
+   "octets": 83079,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "429cbb12cac8": {
+   "fichier": "55C_fond_normale_429cbb12cac8.png",
+   "octets": 109861,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "2c31d429901e": {
+   "fichier": "55C_fond_rugosite_2c31d429901e.png",
+   "octets": 2079,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "deb4d03dfbe0": {
+   "fichier": "55C_gueule_couleur_deb4d03dfbe0.png",
+   "octets": 1325218,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "de54fd50fe7f": {
+   "fichier": "55C_gueule_lumiere_de54fd50fe7f.png",
+   "octets": 21474,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "acad85b34daa": {
+   "fichier": "55C_gueule_metal_acad85b34daa.png",
+   "octets": 500577,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "a2dd4c76b7c9": {
+   "fichier": "55C_gueule_normale_a2dd4c76b7c9.png",
+   "octets": 1407417,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "eae69aa4c898": {
+   "fichier": "55C_gueule_rugosite_eae69aa4c898.png",
+   "octets": 484977,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "e7636469503e": {
+   "fichier": "55C_machoire_couleur_e7636469503e.png",
+   "octets": 297734,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "c414b41f1a4e": {
+   "fichier": "55C_machoire_lumiere_c414b41f1a4e.png",
+   "octets": 43363,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "3425683ef382": {
+   "fichier": "55C_machoire_metal_3425683ef382.png",
+   "octets": 88393,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "6899c30943f7": {
+   "fichier": "55C_machoire_normale_6899c30943f7.png",
+   "octets": 305976,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "daac7e66279d": {
+   "fichier": "55C_machoire_rugosite_daac7e66279d.png",
+   "octets": 83589,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "e14ede22da2b": {
+   "fichier": "55C_metal_couleur_e14ede22da2b.png",
+   "octets": 1100779,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "03080ad4cfdf": {
+   "fichier": "55C_metal_metal_03080ad4cfdf.png",
+   "octets": 421191,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "98f172e851de": {
+   "fichier": "55C_metal_normale_98f172e851de.png",
+   "octets": 1251099,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "1c581318b666": {
+   "fichier": "55C_metal_rugosite_1c581318b666.png",
+   "octets": 427105,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "960f3f47beb7": {
+   "fichier": "55C_osier_couleur_960f3f47beb7.png",
+   "octets": 950301,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "e986e823e96b": {
+   "fichier": "55C_osier_normale_e986e823e96b.png",
+   "octets": 1594400,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "a016852569a5": {
+   "fichier": "55C_osier_rugosite_a016852569a5.png",
+   "octets": 450291,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "e61c60d8b764": {
+   "fichier": "55C_tube_couleur_e61c60d8b764.png",
+   "octets": 1285711,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "a3a31eb511c9": {
+   "fichier": "55C_tube_lumiere_a3a31eb511c9.png",
+   "octets": 240174,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "d44289716114": {
+   "fichier": "55C_tube_metal_d44289716114.png",
+   "octets": 432938,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "c757efc7c054": {
+   "fichier": "55C_tube_normale_c757efc7c054.png",
+   "octets": 1261952,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "5345de356449": {
+   "fichier": "55C_tube_rugosite_5345de356449.png",
+   "octets": 427000,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "c78f1c333a6a": {
+   "fichier": "55C_vipere_couleur_c78f1c333a6a.png",
+   "octets": 1192134,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "cecc1f41e2a4": {
+   "fichier": "55C_vipere_metal_cecc1f41e2a4.png",
+   "octets": 466399,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "6de54b27cc46": {
+   "fichier": "55C_vipere_normale_6de54b27cc46.png",
+   "octets": 1549551,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "521edc48bc2c": {
+   "fichier": "55C_vipere_rugosite_521edc48bc2c.png",
+   "octets": 414866,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "ec63490d1313": {
+   "fichier": "55C_vitre_couleur_ec63490d1313.png",
+   "octets": 10949,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "f1d219f7f506": {
+   "fichier": "55C_vitre_normale_f1d219f7f506.png",
+   "octets": 87724,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "d70372e1f084": {
+   "fichier": "55C_vitre_rugosite_d70372e1f084.png",
+   "octets": 2783,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "55C-bonbonne"
+   ]
+  },
+  "f1c5c4fcc039": {
+   "fichier": "57Bplus_coque_couleur_f1c5c4fcc039.png",
+   "octets": 984420,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "57B-chalumeau-amelioree"
+   ]
+  },
+  "2cc34cc34c7e": {
+   "fichier": "57B_coque_metal_2cc34cc34c7e.png",
+   "octets": 5923,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "57B-chalumeau-amelioree",
+    "57B-chalumeau"
+   ]
+  },
+  "e9deb9ed5853": {
+   "fichier": "57Bplus_coque_normale_e9deb9ed5853.png",
+   "octets": 645104,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "57B-chalumeau-amelioree"
+   ]
+  },
+  "531e70fa86c1": {
+   "fichier": "57Bplus_coque_rugosite_531e70fa86c1.png",
+   "octets": 5938,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "57B-chalumeau-amelioree"
+   ]
+  },
+  "613043413e8c": {
+   "fichier": "57B_details_couleur_613043413e8c.png",
+   "octets": 962099,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "57B-chalumeau-amelioree",
+    "57B-chalumeau"
+   ]
+  },
+  "d0aeec18dc8a": {
+   "fichier": "57B_details_metal_d0aeec18dc8a.png",
+   "octets": 10418,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "57B-chalumeau-amelioree",
+    "57B-chalumeau"
+   ]
+  },
+  "bf2b9c71ea35": {
+   "fichier": "57B_details_normale_bf2b9c71ea35.png",
+   "octets": 386550,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "57B-chalumeau-amelioree",
+    "57B-chalumeau"
+   ]
+  },
+  "0641af7bcc7e": {
+   "fichier": "57B_details_rugosite_0641af7bcc7e.png",
+   "octets": 131214,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "57B-chalumeau-amelioree",
+    "57B-chalumeau"
+   ]
+  },
+  "fac34018419c": {
+   "fichier": "57B_feu_couleur_fac34018419c.png",
+   "octets": 259208,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "57B-chalumeau-amelioree",
+    "57B-chalumeau"
+   ]
+  },
+  "9fa2d4c2d004": {
+   "fichier": "57B_feu_lumiere_9fa2d4c2d004.png",
+   "octets": 105891,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "57B-chalumeau-amelioree",
+    "57B-chalumeau"
+   ]
+  },
+  "c49a2047c597": {
+   "fichier": "57B_feu_metal_c49a2047c597.png",
+   "octets": 6991,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "57B-chalumeau-amelioree",
+    "57B-chalumeau"
+   ]
+  },
+  "726b9acad5a6": {
+   "fichier": "57B_feu_normale_726b9acad5a6.png",
+   "octets": 176529,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "57B-chalumeau-amelioree",
+    "57B-chalumeau"
+   ]
+  },
+  "be821c739628": {
+   "fichier": "57B_feu_rugosite_be821c739628.png",
+   "octets": 19423,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "57B-chalumeau-amelioree",
+    "57B-chalumeau"
+   ]
+  },
+  "55ed26658146": {
+   "fichier": "57Bplus_volets_couleur_55ed26658146.png",
+   "octets": 810485,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "57B-chalumeau-amelioree"
+   ]
+  },
+  "e19cd1a3118d": {
+   "fichier": "57Bplus_volets_lumiere_e19cd1a3118d.png",
+   "octets": 34999,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "57B-chalumeau-amelioree"
+   ]
+  },
+  "72d920137052": {
+   "fichier": "57Bplus_volets_metal_72d920137052.png",
+   "octets": 5325,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "57B-chalumeau-amelioree"
+   ]
+  },
+  "534379443131": {
+   "fichier": "57Bplus_volets_normale_534379443131.png",
+   "octets": 463987,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "57B-chalumeau-amelioree"
+   ]
+  },
+  "b837de8712ef": {
+   "fichier": "57Bplus_volets_rugosite_b837de8712ef.png",
+   "octets": 60691,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "57B-chalumeau-amelioree"
+   ]
+  },
+  "6733c792e893": {
+   "fichier": "57B_coque_couleur_6733c792e893.png",
+   "octets": 664592,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "57B-chalumeau"
+   ]
+  },
+  "4cedf3290776": {
+   "fichier": "57B_coque_normale_4cedf3290776.png",
+   "octets": 645102,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "57B-chalumeau"
+   ]
+  },
+  "71a07082fd31": {
+   "fichier": "57B_coque_rugosite_71a07082fd31.png",
+   "octets": 193345,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "57B-chalumeau"
+   ]
+  },
+  "81469d8a4be4": {
+   "fichier": "57B_volets_couleur_81469d8a4be4.png",
+   "octets": 727116,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "57B-chalumeau"
+   ]
+  },
+  "9e9271e3c7c7": {
+   "fichier": "57B_volets_lumiere_9e9271e3c7c7.png",
+   "octets": 48002,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "57B-chalumeau"
+   ]
+  },
+  "1f6e8529bc3c": {
+   "fichier": "57B_volets_metal_1f6e8529bc3c.png",
+   "octets": 5564,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "57B-chalumeau"
+   ]
+  },
+  "08548487296d": {
+   "fichier": "57B_volets_normale_08548487296d.png",
+   "octets": 362632,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "57B-chalumeau"
+   ]
+  },
+  "35fa50f71698": {
+   "fichier": "57B_volets_rugosite_35fa50f71698.png",
+   "octets": 78365,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "57B-chalumeau"
+   ]
+  },
+  "04d5562a1090": {
+   "fichier": "58Aplus_bas_couleur_04d5562a1090.png",
+   "octets": 1283042,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree"
+   ]
+  },
+  "3f3c67370479": {
+   "fichier": "58Aplus_bas_lumiere_3f3c67370479.png",
+   "octets": 14505,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree"
+   ]
+  },
+  "7a0a86cb444f": {
+   "fichier": "58Aplus_bas_metal_7a0a86cb444f.png",
+   "octets": 519403,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree"
+   ]
+  },
+  "f1f377477bbd": {
+   "fichier": "58Aplus_bas_normale_f1f377477bbd.png",
+   "octets": 1487231,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree"
+   ]
+  },
+  "1d7526e96883": {
+   "fichier": "58Aplus_bas_rugosite_1d7526e96883.png",
+   "octets": 526987,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree"
+   ]
+  },
+  "83f3ffa20014": {
+   "fichier": "58A_courant_couleur_83f3ffa20014.png",
+   "octets": 1079916,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree",
+    "58A-gyroscope"
+   ]
+  },
+  "622e02abc7af": {
+   "fichier": "58A_courant_lumiere_622e02abc7af.png",
+   "octets": 368791,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree",
+    "58A-gyroscope"
+   ]
+  },
+  "7b538a4e176c": {
+   "fichier": "58A_courant_normale_7b538a4e176c.png",
+   "octets": 1072552,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree",
+    "58A-gyroscope"
+   ]
+  },
+  "c36f427e9a31": {
+   "fichier": "58A_courant_rugosite_c36f427e9a31.png",
+   "octets": 4742,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree",
+    "58A-gyroscope"
+   ]
+  },
+  "a4b8916ede81": {
+   "fichier": "58A_disque_couleur_a4b8916ede81.png",
+   "octets": 176924,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree",
+    "58A-gyroscope"
+   ]
+  },
+  "628fd46b306b": {
+   "fichier": "58A_disque_lumiere_628fd46b306b.png",
+   "octets": 68654,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree",
+    "58A-gyroscope"
+   ]
+  },
+  "c53a8ee61e47": {
+   "fichier": "58A_disque_normale_c53a8ee61e47.png",
+   "octets": 103920,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree",
+    "58A-gyroscope"
+   ]
+  },
+  "9f86c17306cb": {
+   "fichier": "58A_disque_rugosite_9f86c17306cb.png",
+   "octets": 2785,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree",
+    "58A-gyroscope"
+   ]
+  },
+  "a038eb1f647c": {
+   "fichier": "58Aplus_griffes_couleur_a038eb1f647c.png",
+   "octets": 1154470,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree"
+   ]
+  },
+  "8d8b3f7b9bc0": {
+   "fichier": "58Aplus_griffes_lumiere_8d8b3f7b9bc0.png",
+   "octets": 78157,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree"
+   ]
+  },
+  "5165a7117f55": {
+   "fichier": "58Aplus_griffes_metal_5165a7117f55.png",
+   "octets": 366185,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree"
+   ]
+  },
+  "85043f7c2f8a": {
+   "fichier": "58Aplus_griffes_normale_85043f7c2f8a.png",
+   "octets": 1459344,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree"
+   ]
+  },
+  "95496bd04f04": {
+   "fichier": "58Aplus_griffes_rugosite_95496bd04f04.png",
+   "octets": 454927,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree"
+   ]
+  },
+  "7239808590a8": {
+   "fichier": "58Aplus_griffes_bas_couleur_7239808590a8.png",
+   "octets": 1114223,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree"
+   ]
+  },
+  "a23893b55c89": {
+   "fichier": "58Aplus_griffes_bas_lumiere_a23893b55c89.png",
+   "octets": 91384,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree"
+   ]
+  },
+  "3beaeb7ef9f9": {
+   "fichier": "58Aplus_griffes_bas_metal_3beaeb7ef9f9.png",
+   "octets": 365536,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree"
+   ]
+  },
+  "3524e8f08974": {
+   "fichier": "58Aplus_griffes_bas_normale_3524e8f08974.png",
+   "octets": 1426985,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree"
+   ]
+  },
+  "0d247bf5a058": {
+   "fichier": "58Aplus_griffes_bas_rugosite_0d247bf5a058.png",
+   "octets": 432177,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree"
+   ]
+  },
+  "843f51180159": {
+   "fichier": "58Aplus_gyro_couleur_843f51180159.png",
+   "octets": 315361,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree"
+   ]
+  },
+  "a14fc3c8c451": {
+   "fichier": "58Aplus_gyro_metal_a14fc3c8c451.png",
+   "octets": 118197,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree"
+   ]
+  },
+  "80644b64c5fe": {
+   "fichier": "58Aplus_gyro_normale_80644b64c5fe.png",
+   "octets": 224145,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree"
+   ]
+  },
+  "90fb8ae53fb5": {
+   "fichier": "58Aplus_gyro_rugosite_90fb8ae53fb5.png",
+   "octets": 121905,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree"
+   ]
+  },
+  "cae29ea9d9c5": {
+   "fichier": "58Aplus_jante_couleur_cae29ea9d9c5.png",
+   "octets": 1122038,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree"
+   ]
+  },
+  "ef997317f655": {
+   "fichier": "58Aplus_jante_lumiere_ef997317f655.png",
+   "octets": 88780,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree"
+   ]
+  },
+  "110a053ac8c3": {
+   "fichier": "58Aplus_jante_metal_110a053ac8c3.png",
+   "octets": 386276,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree"
+   ]
+  },
+  "d1c0b5c51969": {
+   "fichier": "58Aplus_jante_normale_d1c0b5c51969.png",
+   "octets": 1196763,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree"
+   ]
+  },
+  "a0bf7fa07df6": {
+   "fichier": "58Aplus_jante_rugosite_a0bf7fa07df6.png",
+   "octets": 420595,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree"
+   ]
+  },
+  "bcbe6b1b14b3": {
+   "fichier": "58Aplus_poignee_couleur_bcbe6b1b14b3.png",
+   "octets": 1136986,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree"
+   ]
+  },
+  "9325407dc425": {
+   "fichier": "58Aplus_poignee_metal_9325407dc425.png",
+   "octets": 376753,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree"
+   ]
+  },
+  "5efbdffc7ce7": {
+   "fichier": "58Aplus_poignee_normale_5efbdffc7ce7.png",
+   "octets": 1358112,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree"
+   ]
+  },
+  "d159fd0af25e": {
+   "fichier": "58Aplus_poignee_rugosite_d159fd0af25e.png",
+   "octets": 506834,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree"
+   ]
+  },
+  "92b303c95596": {
+   "fichier": "58Aplus_tube_couleur_92b303c95596.png",
+   "octets": 1231562,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree"
+   ]
+  },
+  "f3918b6a7fc1": {
+   "fichier": "58Aplus_tube_lumiere_f3918b6a7fc1.png",
+   "octets": 20833,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree"
+   ]
+  },
+  "3a152b7e15a4": {
+   "fichier": "58Aplus_tube_metal_3a152b7e15a4.png",
+   "octets": 470596,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree"
+   ]
+  },
+  "09b39c6a5694": {
+   "fichier": "58Aplus_tube_normale_09b39c6a5694.png",
+   "octets": 1090691,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree"
+   ]
+  },
+  "84941183ad06": {
+   "fichier": "58Aplus_tube_rugosite_84941183ad06.png",
+   "octets": 457341,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope-amelioree"
+   ]
+  },
+  "54e2b35d30a7": {
+   "fichier": "58A_bas_couleur_54e2b35d30a7.png",
+   "octets": 1344011,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope"
+   ]
+  },
+  "545335b63b03": {
+   "fichier": "58A_bas_metal_545335b63b03.png",
+   "octets": 518885,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope"
+   ]
+  },
+  "caa5c679d929": {
+   "fichier": "58A_bas_normale_caa5c679d929.png",
+   "octets": 1393796,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope"
+   ]
+  },
+  "f34d3e3b78e3": {
+   "fichier": "58A_bas_rugosite_f34d3e3b78e3.png",
+   "octets": 538428,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope"
+   ]
+  },
+  "0dfd261e5255": {
+   "fichier": "58A_griffes_couleur_0dfd261e5255.png",
+   "octets": 1177050,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope"
+   ]
+  },
+  "3ebb41284279": {
+   "fichier": "58A_griffes_metal_3ebb41284279.png",
+   "octets": 387036,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope"
+   ]
+  },
+  "07709d390f33": {
+   "fichier": "58A_griffes_normale_07709d390f33.png",
+   "octets": 1373376,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope"
+   ]
+  },
+  "ea41e44bbb91": {
+   "fichier": "58A_griffes_rugosite_ea41e44bbb91.png",
+   "octets": 466371,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope"
+   ]
+  },
+  "0741e7aa72e3": {
+   "fichier": "58A_griffes_bas_couleur_0741e7aa72e3.png",
+   "octets": 1131004,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope"
+   ]
+  },
+  "18d9af9a040d": {
+   "fichier": "58A_griffes_bas_metal_18d9af9a040d.png",
+   "octets": 383489,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope"
+   ]
+  },
+  "66b6d0343e08": {
+   "fichier": "58A_griffes_bas_normale_66b6d0343e08.png",
+   "octets": 1340002,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope"
+   ]
+  },
+  "0922d74f2566": {
+   "fichier": "58A_griffes_bas_rugosite_0922d74f2566.png",
+   "octets": 445298,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope"
+   ]
+  },
+  "b2006719e557": {
+   "fichier": "58A_gyro_couleur_b2006719e557.png",
+   "octets": 330925,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "58A-gyroscope"
+   ]
+  },
+  "d67c98041207": {
+   "fichier": "58A_gyro_metal_d67c98041207.png",
+   "octets": 127710,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "58A-gyroscope"
+   ]
+  },
+  "a3adcf360efe": {
+   "fichier": "58A_gyro_normale_a3adcf360efe.png",
+   "octets": 253516,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "58A-gyroscope"
+   ]
+  },
+  "e50c79713767": {
+   "fichier": "58A_gyro_rugosite_e50c79713767.png",
+   "octets": 128136,
+   "taille": [
+    512,
+    512
+   ],
+   "armes": [
+    "58A-gyroscope"
+   ]
+  },
+  "076845a7759c": {
+   "fichier": "58A_jante_couleur_076845a7759c.png",
+   "octets": 1220223,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope"
+   ]
+  },
+  "ca1ead1933bc": {
+   "fichier": "58A_jante_metal_ca1ead1933bc.png",
+   "octets": 377840,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope"
+   ]
+  },
+  "1e66d1210cea": {
+   "fichier": "58A_jante_normale_1e66d1210cea.png",
+   "octets": 1156031,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope"
+   ]
+  },
+  "c12c91dee2ab": {
+   "fichier": "58A_jante_rugosite_c12c91dee2ab.png",
+   "octets": 429174,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope"
+   ]
+  },
+  "4f89e4c50689": {
+   "fichier": "58A_poignee_couleur_4f89e4c50689.png",
+   "octets": 1271539,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope"
+   ]
+  },
+  "55db442175e4": {
+   "fichier": "58A_poignee_metal_55db442175e4.png",
+   "octets": 377934,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope"
+   ]
+  },
+  "a793c089b332": {
+   "fichier": "58A_poignee_normale_a793c089b332.png",
+   "octets": 1208491,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope"
+   ]
+  },
+  "2b028a912069": {
+   "fichier": "58A_poignee_rugosite_2b028a912069.png",
+   "octets": 508667,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope"
+   ]
+  },
+  "c8d86cc1a099": {
+   "fichier": "58A_tube_couleur_c8d86cc1a099.png",
+   "octets": 1340619,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope"
+   ]
+  },
+  "03512877a720": {
+   "fichier": "58A_tube_metal_03512877a720.png",
+   "octets": 496653,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope"
+   ]
+  },
+  "a531f60fa045": {
+   "fichier": "58A_tube_normale_a531f60fa045.png",
+   "octets": 1242792,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope"
+   ]
+  },
+  "08d2f992e642": {
+   "fichier": "58A_tube_rugosite_08d2f992e642.png",
+   "octets": 488941,
+   "taille": [
+    1024,
+    1024
+   ],
+   "armes": [
+    "58A-gyroscope"
+   ]
+  }
+ }
+}

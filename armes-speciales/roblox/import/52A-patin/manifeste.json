@@ -1,0 +1,946 @@
+{
+ "version": 1,
+ "arme": "52A-patin",
+ "repere": "studs, relatif au centre de l arme : X droite, Y haut, bouche vers -Z",
+ "dimensions": [
+  1.79208,
+  2.84212,
+  8.9308
+ ],
+ "triangles": 57272,
+ "fbx": {
+  "fichier": "52A-patin.fbx",
+  "octets": 3591708
+ },
+ "pieces": {
+  "Rail": {
+   "atlas": "rail",
+   "type": "texture",
+   "triangles": 340,
+   "sommets": 168,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mobile": false,
+   "centre": [
+    0.0,
+    0.39194,
+    1.45111
+   ],
+   "taille": [
+    0.7,
+    0.866,
+    5.44
+   ],
+   "doubleFace": false
+  },
+  "Dessus": {
+   "atlas": "dessus",
+   "type": "texture",
+   "triangles": 6040,
+   "sommets": 3244,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mobile": false,
+   "centre": [
+    0.0,
+    0.39894,
+    0.91611
+   ],
+   "taille": [
+    1.26,
+    1.36,
+    3.83
+   ],
+   "doubleFace": false
+  },
+  "Couteau": {
+   "atlas": "dessus",
+   "type": "texture",
+   "triangles": 256,
+   "sommets": 132,
+   "pivot": [
+    0.0,
+    0.98894,
+    2.13111
+   ],
+   "mobile": true,
+   "centre": [
+    0.0,
+    1.15459,
+    2.59902
+   ],
+   "taille": [
+    0.1889,
+    0.53294,
+    1.15567
+   ],
+   "doubleFace": false,
+   "trianglesPlats": 22
+  },
+  "Crosse": {
+   "atlas": "crosse",
+   "type": "texture",
+   "triangles": 3172,
+   "sommets": 1738,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mobile": false,
+   "centre": [
+    0.0,
+    -0.09106,
+    3.67076
+   ],
+   "taille": [
+    0.82,
+    1.9,
+    1.58929
+   ],
+   "doubleFace": false
+  },
+  "Poignee": {
+   "atlas": "poignee",
+   "type": "texture",
+   "triangles": 4992,
+   "sommets": 2540,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mobile": false,
+   "centre": [
+    0.0,
+    -0.68417,
+    2.32631
+   ],
+   "taille": [
+    0.548,
+    1.28622,
+    1.42999
+   ],
+   "doubleFace": false
+  },
+  "Detente": {
+   "atlas": "poignee",
+   "type": "texture",
+   "triangles": 172,
+   "sommets": 104,
+   "pivot": [
+    0.0,
+    -0.25106,
+    2.00111
+   ],
+   "mobile": true,
+   "centre": [
+    0.0,
+    -0.37571,
+    1.97647
+   ],
+   "taille": [
+    0.0792,
+    0.27976,
+    0.1224
+   ],
+   "doubleFace": false
+  },
+  "Moteur": {
+   "atlas": "moteur",
+   "type": "texture",
+   "triangles": 9884,
+   "sommets": 5432,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mobile": false,
+   "centre": [
+    0.0,
+    -0.70106,
+    0.57304
+   ],
+   "taille": [
+    1.62,
+    1.44,
+    2.31614
+   ],
+   "doubleFace": false
+  },
+  "Induit": {
+   "atlas": "induit",
+   "type": "texture",
+   "triangles": 2648,
+   "sommets": 2032,
+   "pivot": [
+    0.0,
+    -0.70106,
+    1.15111
+   ],
+   "mobile": true,
+   "centre": [
+    0.0,
+    -0.70106,
+    1.15111
+   ],
+   "taille": [
+    0.94213,
+    0.93806,
+    1.0
+   ],
+   "doubleFace": false
+  },
+  "Longeron": {
+   "atlas": "patin",
+   "type": "texture",
+   "triangles": 1568,
+   "sommets": 870,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mobile": false,
+   "centre": [
+    0.0,
+    -0.59106,
+    -1.41389
+   ],
+   "taille": [
+    0.7,
+    1.12,
+    1.97
+   ],
+   "doubleFace": false
+  },
+  "Pompe": {
+   "atlas": "patin",
+   "type": "texture",
+   "triangles": 5200,
+   "sommets": 2732,
+   "pivot": [
+    0.0,
+    -1.02106,
+    -1.26889
+   ],
+   "mobile": true,
+   "centre": [
+    0.0,
+    -0.81329,
+    -1.28889
+   ],
+   "taille": [
+    0.8,
+    0.80947,
+    1.48969
+   ],
+   "doubleFace": false
+  },
+  "Ressort_Pompe": {
+   "atlas": "patin",
+   "type": "texture",
+   "triangles": 584,
+   "sommets": 306,
+   "pivot": [
+    0.0,
+    -1.02106,
+    -2.17889
+   ],
+   "mobile": true,
+   "centre": [
+    3e-05,
+    -1.02101,
+    -1.9692
+   ],
+   "taille": [
+    0.23795,
+    0.2379,
+    0.42112
+   ],
+   "doubleFace": false
+  },
+  "Bobines": {
+   "atlas": "bobines",
+   "type": "texture",
+   "triangles": 11076,
+   "sommets": 5608,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mobile": false,
+   "centre": [
+    0.0,
+    0.38894,
+    -2.07889
+   ],
+   "taille": [
+    1.4,
+    1.4,
+    1.86
+   ],
+   "doubleFace": false
+  },
+  "Couronne": {
+   "atlas": "couronne",
+   "type": "texture",
+   "triangles": 8028,
+   "sommets": 4188,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mobile": false,
+   "centre": [
+    0.0,
+    0.38894,
+    -3.63419
+   ],
+   "taille": [
+    1.79208,
+    1.95,
+    1.66242
+   ],
+   "doubleFace": false
+  },
+  "Mercure": {
+   "atlas": "lueur",
+   "type": "texture",
+   "triangles": 764,
+   "sommets": 468,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mobile": false,
+   "centre": [
+    0.0,
+    -0.70106,
+    0.24111
+   ],
+   "taille": [
+    1.08948,
+    0.948,
+    0.54
+   ],
+   "doubleFace": false
+  },
+  "Plasma": {
+   "atlas": "lueur",
+   "type": "texture",
+   "triangles": 36,
+   "sommets": 20,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mobile": false,
+   "centre": [
+    0.0,
+    0.38894,
+    -1.94889
+   ],
+   "taille": [
+    0.15,
+    0.14266,
+    1.6
+   ],
+   "doubleFace": false
+  },
+  "Vapeur": {
+   "atlas": "vapeur",
+   "type": "uni",
+   "triangles": 716,
+   "sommets": 360,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mobile": false,
+   "centre": [
+    0.0,
+    -0.70106,
+    0.22701
+   ],
+   "taille": [
+    0.798,
+    0.798,
+    0.649
+   ],
+   "doubleFace": false,
+   "uni": {
+    "couleur": [
+     75,
+     134,
+     255
+    ],
+    "couleurLineaire": [
+     0.07,
+     0.24,
+     1.0
+    ],
+    "force": 1.5,
+    "transparence": 0.55
+   }
+  },
+  "Verre": {
+   "atlas": "verre",
+   "type": "verre",
+   "triangles": 1796,
+   "sommets": 1008,
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mobile": false,
+   "centre": [
+    0.0,
+    -0.70106,
+    0.20111
+   ],
+   "taille": [
+    1.17748,
+    1.03578,
+    0.66
+   ],
+   "doubleFace": false,
+   "verre": {
+    "couleur": [
+     89,
+     129,
+     149
+    ],
+    "transparence": 0.9,
+    "rugosite": 0.06
+   }
+  }
+ },
+ "memePivot": [],
+ "attaches": {
+  "Bouche": [
+   0.0,
+   0.38894,
+   -4.34889
+  ],
+  "MainDroite": [
+   0.0,
+   -0.80106,
+   2.65111
+  ],
+  "MainGauche": [
+   0.0,
+   -1.02106,
+   -1.24889
+  ],
+  "Hausse": [
+   0.0,
+   0.94894,
+   1.15111
+  ],
+  "Guidon": [
+   0.0,
+   0.94894,
+   -0.84889
+  ]
+ },
+ "atlas": {
+  "bobines": {
+   "images": {
+    "couleur": {
+     "empreinte": "2be1d8637689",
+     "fichier": "52A_bobines_couleur_2be1d8637689.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 1184040,
+     "octets_origine": 1184040
+    },
+    "metal": {
+     "empreinte": "c846efd3f3de",
+     "fichier": "52A_bobines_metal_c846efd3f3de.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 524856,
+     "octets_origine": 878032
+    },
+    "normale": {
+     "empreinte": "78b7d2c9b5cc",
+     "fichier": "52A_bobines_normale_78b7d2c9b5cc.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 1602365,
+     "octets_origine": 1602365
+    },
+    "rugosite": {
+     "empreinte": "700e5e16cd9f",
+     "fichier": "52A_bobines_rugosite_700e5e16cd9f.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 519082,
+     "octets_origine": 866090
+    }
+   },
+   "constantes": {}
+  },
+  "couronne": {
+   "images": {
+    "couleur": {
+     "empreinte": "0985f7588034",
+     "fichier": "52A_couronne_couleur_0985f7588034.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 1174362,
+     "octets_origine": 1174362
+    },
+    "metal": {
+     "empreinte": "be92d3a77c94",
+     "fichier": "52A_couronne_metal_be92d3a77c94.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 373345,
+     "octets_origine": 659426
+    },
+    "normale": {
+     "empreinte": "eb6330088100",
+     "fichier": "52A_couronne_normale_eb6330088100.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 1063141,
+     "octets_origine": 1063141
+    },
+    "rugosite": {
+     "empreinte": "e8e206d924dd",
+     "fichier": "52A_couronne_rugosite_e8e206d924dd.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 454179,
+     "octets_origine": 777310
+    }
+   },
+   "constantes": {}
+  },
+  "crosse": {
+   "images": {
+    "couleur": {
+     "empreinte": "60ac68fece32",
+     "fichier": "52A_crosse_couleur_60ac68fece32.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 1211740,
+     "octets_origine": 1211740
+    },
+    "metal": {
+     "empreinte": "eb3f4f082bb1",
+     "fichier": "52A_crosse_metal_eb3f4f082bb1.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 545540,
+     "octets_origine": 918697
+    },
+    "normale": {
+     "empreinte": "500f42521d5f",
+     "fichier": "52A_crosse_normale_500f42521d5f.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 1759065,
+     "octets_origine": 1759065
+    },
+    "rugosite": {
+     "empreinte": "54d8d63a3c64",
+     "fichier": "52A_crosse_rugosite_54d8d63a3c64.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 548531,
+     "octets_origine": 915959
+    }
+   },
+   "constantes": {}
+  },
+  "dessus": {
+   "images": {
+    "couleur": {
+     "empreinte": "db73ae32129c",
+     "fichier": "52A_dessus_couleur_db73ae32129c.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 1305501,
+     "octets_origine": 1305501
+    },
+    "metal": {
+     "empreinte": "bdcf14c9eb50",
+     "fichier": "52A_dessus_metal_bdcf14c9eb50.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 491550,
+     "octets_origine": 831143
+    },
+    "normale": {
+     "empreinte": "1140d804f554",
+     "fichier": "52A_dessus_normale_1140d804f554.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 1678002,
+     "octets_origine": 1678002
+    },
+    "rugosite": {
+     "empreinte": "449744d714fe",
+     "fichier": "52A_dessus_rugosite_449744d714fe.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 531268,
+     "octets_origine": 886696
+    }
+   },
+   "constantes": {}
+  },
+  "induit": {
+   "images": {
+    "couleur": {
+     "empreinte": "c2f915e9b015",
+     "fichier": "52A_induit_couleur_c2f915e9b015.png",
+     "taille": [
+      512,
+      512
+     ],
+     "octets": 281750,
+     "octets_origine": 281750
+    },
+    "metal": {
+     "empreinte": "70bb3f75dd55",
+     "fichier": "52A_induit_metal_70bb3f75dd55.png",
+     "taille": [
+      512,
+      512
+     ],
+     "octets": 113990,
+     "octets_origine": 195934
+    },
+    "normale": {
+     "empreinte": "2058f6906100",
+     "fichier": "52A_induit_normale_2058f6906100.png",
+     "taille": [
+      512,
+      512
+     ],
+     "octets": 277929,
+     "octets_origine": 277929
+    },
+    "rugosite": {
+     "empreinte": "a3b7429e5cdc",
+     "fichier": "52A_induit_rugosite_a3b7429e5cdc.png",
+     "taille": [
+      512,
+      512
+     ],
+     "octets": 104837,
+     "octets_origine": 179994
+    }
+   },
+   "constantes": {}
+  },
+  "lueur": {
+   "images": {
+    "couleur": {
+     "empreinte": "3db8d9b25eb4",
+     "fichier": "52A_lueur_couleur_3db8d9b25eb4.png",
+     "taille": [
+      256,
+      256
+     ],
+     "octets": 61097,
+     "octets_origine": 61097
+    },
+    "lumiere": {
+     "empreinte": "7a0ef3fca428",
+     "fichier": "52A_lueur_lumiere_7a0ef3fca428.png",
+     "taille": [
+      256,
+      256
+     ],
+     "octets": 29580,
+     "octets_origine": 49700
+    },
+    "metal": {
+     "empreinte": "e3213f8bde6c",
+     "fichier": "54B_glace_metal_e3213f8bde6c.png",
+     "taille": [
+      256,
+      256
+     ],
+     "octets": 141,
+     "octets_origine": 1120
+    },
+    "normale": {
+     "empreinte": "f7b52c938e93",
+     "fichier": "52A_lueur_normale_f7b52c938e93.png",
+     "taille": [
+      256,
+      256
+     ],
+     "octets": 56287,
+     "octets_origine": 56287
+    },
+    "rugosite": {
+     "empreinte": "f0fe43512c0e",
+     "fichier": "52A_lueur_rugosite_f0fe43512c0e.png",
+     "taille": [
+      256,
+      256
+     ],
+     "octets": 886,
+     "octets_origine": 3000
+    }
+   },
+   "constantes": {
+    "metal": 0
+   },
+   "emission": {
+    "dejaCorrigee": true,
+    "force": 2.8357,
+    "teinte": [
+     0.23913,
+     1.0,
+     0.99292
+    ],
+    "couleurSousMasque": [
+     0.01926,
+     0.14878,
+     0.64181
+    ],
+    "partSombre": 0.0,
+    "forceCompensee": 2.8357,
+    "teinteCompensee": [
+     0.23913,
+     1.0,
+     0.99292
+    ]
+   }
+  },
+  "moteur": {
+   "images": {
+    "couleur": {
+     "empreinte": "0bd405d1e78e",
+     "fichier": "52A_moteur_couleur_0bd405d1e78e.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 1250720,
+     "octets_origine": 1250720
+    },
+    "metal": {
+     "empreinte": "d87fe17b24ce",
+     "fichier": "52A_moteur_metal_d87fe17b24ce.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 436125,
+     "octets_origine": 752937
+    },
+    "normale": {
+     "empreinte": "39254e3f3a81",
+     "fichier": "52A_moteur_normale_39254e3f3a81.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 1590620,
+     "octets_origine": 1590620
+    },
+    "rugosite": {
+     "empreinte": "5a3775bc2489",
+     "fichier": "52A_moteur_rugosite_5a3775bc2489.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 520620,
+     "octets_origine": 882024
+    }
+   },
+   "constantes": {}
+  },
+  "patin": {
+   "images": {
+    "couleur": {
+     "empreinte": "6daef3ee9a4e",
+     "fichier": "52A_patin_couleur_6daef3ee9a4e.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 1330874,
+     "octets_origine": 1330874
+    },
+    "metal": {
+     "empreinte": "db7b120bf14e",
+     "fichier": "52A_patin_metal_db7b120bf14e.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 458951,
+     "octets_origine": 778004
+    },
+    "normale": {
+     "empreinte": "0e190e3938b0",
+     "fichier": "52A_patin_normale_0e190e3938b0.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 1540819,
+     "octets_origine": 1540819
+    },
+    "rugosite": {
+     "empreinte": "16637ee79007",
+     "fichier": "52A_patin_rugosite_16637ee79007.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 539944,
+     "octets_origine": 904435
+    }
+   },
+   "constantes": {}
+  },
+  "poignee": {
+   "images": {
+    "couleur": {
+     "empreinte": "d1695186e6a4",
+     "fichier": "52A_poignee_couleur_d1695186e6a4.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 1180282,
+     "octets_origine": 1180282
+    },
+    "metal": {
+     "empreinte": "30f0189714fe",
+     "fichier": "52A_poignee_metal_30f0189714fe.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 154444,
+     "octets_origine": 284872
+    },
+    "normale": {
+     "empreinte": "70b62ea35c32",
+     "fichier": "52A_poignee_normale_70b62ea35c32.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 1768345,
+     "octets_origine": 1768345
+    },
+    "rugosite": {
+     "empreinte": "84a4437c9513",
+     "fichier": "52A_poignee_rugosite_84a4437c9513.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 440184,
+     "octets_origine": 760614
+    }
+   },
+   "constantes": {}
+  },
+  "rail": {
+   "images": {
+    "couleur": {
+     "empreinte": "41cbe39a1399",
+     "fichier": "52A_rail_couleur_41cbe39a1399.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 988270,
+     "octets_origine": 988270
+    },
+    "metal": {
+     "empreinte": "89dbcd9bf9e8",
+     "fichier": "52A_rail_metal_89dbcd9bf9e8.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 451063,
+     "octets_origine": 761134
+    },
+    "normale": {
+     "empreinte": "231bfbff10b2",
+     "fichier": "52A_rail_normale_231bfbff10b2.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 1493702,
+     "octets_origine": 1493702
+    },
+    "rugosite": {
+     "empreinte": "c23dca63c8d6",
+     "fichier": "52A_rail_rugosite_c23dca63c8d6.png",
+     "taille": [
+      1024,
+      1024
+     ],
+     "octets": 468534,
+     "octets_origine": 782584
+    }
+   },
+   "constantes": {}
+  }
+ },
+ "avertissements": []
+}

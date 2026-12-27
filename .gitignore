@@ -1,0 +1,12 @@
+# Images d'essai des armes
+armes-speciales/armes/*/rendus/essai*/
+
+# Fichiers de travail de la conversion, recréés par roblox/outils/
+*.blend
+*.blend1
+*.glb
+empreinte.txt
+armes-speciales/roblox/[0-9]*/uv/
+armes-speciales/roblox/[0-9]*/textures/
+armes-speciales/roblox/[0-9]*/*.fbx
+armes-speciales/roblox/[0-9]*/*.png
