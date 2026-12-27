@@ -391,6 +391,21 @@ local function ouvrirChantier(modele: Instance, ancre: Ancre, options: OptionsCo
 		table.clear(instances)
 	end
 	surveillance = modele.Destroying:Connect(fermer)
+	task.defer(function() -- après creer() : tous les effets existent
+		local vues: { [string]: boolean } = {}
+		local liste: { Instance } = {}
+		for _, objet in instances do
+			for _, d in objet:GetDescendants() do
+				if (d:IsA("Beam") or d:IsA("ParticleEmitter")) and d.Texture ~= "" and not vues[d.Texture] then
+					vues[d.Texture] = true
+					table.insert(liste, d)
+				end
+			end
+		end
+		if #liste > 0 then
+			game:GetService("ContentProvider"):PreloadAsync(liste)
+		end
+	end)
 
 	return {
 		base = base,
@@ -510,6 +525,7 @@ function Bonbonne.creer(modele: Instance, reglages: Options?): Effet
 
 	-- 1. Repos ------------------------------------------------------------
 	local lueur = ch.lumiere(ch.attache("Lueur_Gueule", GUEULE), "Lueur_Gueule", VERT_LAMPE, 1.2, 1.8)
+	lueur.Shadows = true
 	-- Le masque des écailles est dans l'image du tube : on ne touche qu'à sa force.
 	local ecailles: SurfaceAppearance? = nil
 	local tube = trouverPiece(modele, ANCRE.piece)
@@ -559,7 +575,7 @@ function Bonbonne.creer(modele: Instance, reglages: Options?): Effet
 		postillons = ch.particules(sortie, "Postillons", "goutte", {
 			Color = ColorSequence.new(VERT_ACIDE), LightEmission = 0.3, LightInfluence = 0.2, Brightness = 1.5,
 			Lifetime = NumberRange.new(0.25, 0.45), Speed = NumberRange.new(5 * s, 13 * s), Drag = 1, SpreadAngle = Vector2.new(9, 9),
-			Acceleration = Vector3.new(0, -14 * s, 0), Size = suite({ { 0, 0.07, 0.03 }, { 1, 0.02 } }, s), Transparency = NumberSequence.new(0),
+			Acceleration = Vector3.new(0, -14 * s, 0), Size = suite({ { 0, 0.07, 0.03 }, { 1, 0.02 } }, s), Transparency = NumberSequence.new(0), Orientation = Enum.ParticleOrientation.VelocityParallel, Squash = NumberSequence.new(-0.9),
 		})
 	end
 
@@ -669,7 +685,7 @@ function Bonbonne.creer(modele: Instance, reglages: Options?): Effet
 			table.insert(emetteurs, { nombre = 9, e = ch.particules(a, "Venin", "goutte", {
 				Color = ColorSequence.new(VERT_ACIDE), LightEmission = 0.3, LightInfluence = 0.2, Brightness = 1.5,
 				Lifetime = NumberRange.new(0.3, 0.6), Speed = NumberRange.new(4, 11), Drag = 1, SpreadAngle = Vector2.new(65, 65),
-				Acceleration = Vector3.new(0, -26, 0), Size = suite({ { 0, 0.18, 0.07 }, { 1, 0.05 } }), Transparency = NumberSequence.new(0),
+				Acceleration = Vector3.new(0, -26, 0), Size = suite({ { 0, 0.18, 0.07 }, { 1, 0.05 } }), Transparency = NumberSequence.new(0), Orientation = Enum.ParticleOrientation.VelocityParallel, Squash = NumberSequence.new(-0.9),
 			}) })
 			table.insert(emetteurs, { nombre = 4, e = ch.particules(a, "Brume", "vapeur", {
 				Color = couleurs({ { 0, VERT_ACIDE }, { 1, VERT_SOMBRE } }), LightEmission = 0.1, LightInfluence = 0.6, Brightness = 1.2,

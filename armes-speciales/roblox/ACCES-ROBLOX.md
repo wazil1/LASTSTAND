@@ -2,11 +2,11 @@
 
 ## Ce qui a été envoyé
 
-Le 27/12/2026, l'auteur du projet a accepté l'envoi, sur **son compte Roblox personnel** (pas un groupe), des 9 modèles, de leurs images et des images d'effets : 320 fichiers d'après les listes d'envoi de l'équipe, sans les 3 images de métal entièrement noires. Des images recuites ont pu être renvoyées ensuite (`REMPLACEMENTS.md`, `studio/ENVOI.md`). Chaque envoi a été fait en **« Restricted »** (privé), et l'auteur a aussi activé lui-même le réglage Asset Privacy de son compte.
+Le 27/12/2026, l'auteur du projet a accepté l'envoi, sur **son compte Roblox personnel** (pas un groupe), des 9 modèles, de leurs images et des images d'effets : 320 fichiers d'après les listes d'envoi de l'équipe, sans les 3 images de métal entièrement noires. 16 images recuites ont été renvoyées ensuite (`REMPLACEMENTS.md`), soit **336 fichiers** au contrôle final (`studio/controle/rapport.md`). Chaque envoi a été fait en **« Restricted »** (privé), et l'auteur a aussi activé lui-même le réglage Asset Privacy de son compte.
 
 Ce qui a été constaté :
 
-- Sans compte, Roblox refuse de livrer les 320 fichiers (réponse 403). Contrôle fait un par un.
+- Sans compte, Roblox refuse de livrer les 336 fichiers (réponse 403). Contrôle fait un par un.
 - Dans la place de test de l'auteur, créée par le même compte, les fichiers se chargent en édition et en essai, sans qu'aucune autorisation ait été donnée à la main. On ne sait pas si c'est parce que le créateur est le même ou parce qu'une autorisation s'est ajoutée toute seule.
 - **Avec un autre compte connecté : jamais essayé.** Ne pas supposer que cela marche sans rien faire.
 - Trois images de métal entièrement noires n'ont pas été envoyées, exprès (`import/README.md`).

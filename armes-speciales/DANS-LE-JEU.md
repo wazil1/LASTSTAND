@@ -13,8 +13,8 @@ Ce qui est écrit sur le jeu vient de la lecture des sources de la version publi
 | Le montage (matières, verre, articulations) | `roblox/import/Montage.luau` | fonctionne dans Studio pour les 9 modèles |
 | Où poser les mains et d'où part le tir | points d'attache sous la pièce `Racine` (tableau plus bas) | placés, jamais essayés avec des bras |
 | Les pièces qui bougent | liaisons Motor6D créées par le montage ; axes et courses dans `armes/<code>/FINI.md` | prêtes, animations non validées |
-| Les effets de tir | `roblox/effets/<code>.luau` | proposition, non validée |
-| Tenir une arme en vue du joueur, dans une place de test | `roblox/import/EssaiArme.client.luau` | essai, taille en main à valider |
+| Les effets de tir | `roblox/effets/<code>.luau`, branchés par `roblox/studio/effets/Branchement.luau` | tournent dans la place de test ; l'auteur a gardé le tir avec toutes les idées sur les neuf modèles |
+| Tenir une arme et tirer, dans une place de test | `roblox/import/EssaiArme.client.luau` | sept armes tenues et tirées ; taille en main 0,3 choisie sur le Gyroscope, à revoir pour les autres |
 
 Il n'y a pas encore de fichier modèle Roblox tout monté (`.rbxm`) dans ce dépôt : les armes montées sont dans la place de test de l'auteur. Pour les obtenir ailleurs, suivre `roblox/import/README.md`.
 
@@ -52,7 +52,7 @@ Chaque arme du jeu a un numéro, de LS 01 à LS 50. Ce numéro sert d'indice dan
 
 1. **La forme des armes.** Les 50 armes du jeu sont fabriquées pendant la partie à partir de données (`AssetService:CreateEditableMesh`) et colorées par des teintes, sans image. Les armes spéciales sont des pièces avec images, envoyées sur Roblox. `Rig.luau` ne sait pas les charger : il faut un second chemin pour elles.
 2. **Les numéros.** Le jeu attend un nombre de 1 à 50 partout (`Mesures`, `Chargeur`, `Gunsmith.family`, et `Armurerie.luau` lit les deux premiers chiffres de l'identifiant). Les armes spéciales s'appellent 52A, 52C, 54B, 54C, 55C, 57B, 58A. Il faut leur donner des numéros à elles, ce qui rejoint la décision en attente sur la renumérotation (`ETAT.md`).
-3. **Le tir.** Ces armes ne tirent pas des balles : arc électrique, jet de givre, fléchette d'acide, flamme, trou noir. `Balistique.luau` est à lire avant de décider comment brancher leurs dégâts. Les idées de tir de chaque arme sont dans son `FINI.md`, toutes à l'état de proposition.
+3. **Le tir.** Ces armes ne tirent pas des balles : arc électrique, jet de givre, fléchette d'acide, flamme, trou noir. `Balistique.luau` est à lire avant de décider comment brancher leurs dégâts. L'aspect du tir est choisi (`ETAT.md`, « Effets de tir ») ; ce qui manque, ce sont les dégâts et le code serveur.
 4. **Les bras et les animations.** Les bras du jeu sont posés par `Rig.luau` avec ses propres poses. Aucune pose n'existe pour les armes spéciales.
 5. **La taille.** Les modèles font 6 à 9 studs de long. `EssaiArme.client.luau` les tient à l'échelle 0,3 : valeur d'essai, à valider par l'auteur.
 6. **Le poids.** Presque toutes dépassent 30 000 triangles. À mesurer dans le jeu, et prévoir une version légère pour l'arme vue chez les autres joueurs.
@@ -60,9 +60,9 @@ Chaque arme du jeu a un numéro, de LS 01 à LS 50. Ce numéro sert d'indice dan
 
 ## Ordre conseillé (proposition, jamais essayée)
 
-1. Dans une **place de test**, tenir une seule arme en vue du joueur avec `EssaiArme.client.luau`. Commencer par le Gyroscope : c'est le seul modèle déjà comparé aux images validées dans Studio.
-2. Faire valider par l'auteur la taille en main et la position.
-3. Brancher l'effet de tir de cette arme (`roblox/effets/README.md`) et le faire valider.
+1. Dans une **place de test**, tenir une seule arme en vue du joueur avec `EssaiArme.client.luau`. C'est fait chez l'auteur pour sept armes ; ailleurs, il faut d'abord remonter l'arme (`roblox/import/README.md`). Commencer par le Gyroscope, le modèle le plus contrôlé.
+2. Faire valider par l'auteur la taille en main et la position, arme par arme.
+3. Brancher l'effet de tir de cette arme avec `roblox/studio/effets/Branchement.luau` (mode d'emploi : `roblox/studio/effets/BRANCHER.md`).
 4. Lire `Combat.luau`, `Rig.luau` et `Balistique.luau`, puis proposer à l'auteur comment une arme spéciale entre dans le jeu : numéro, emplacement dans l'arsenal, munitions, dégâts.
 5. L'ajouter au jeu dans une **copie** de la place, jamais dans la place publiée.
 6. Mesurer images par seconde et mémoire, sur PC et sur téléphone.
@@ -82,4 +82,4 @@ Le jeu continue d'évoluer chez l'auteur après la version publiée : lui demand
 - La façon de passer de l'aspect de base à l'aspect amélioré (Chalumeau, Gyroscope) : jamais décidée.
 - Une version légère pour l'arme vue chez les autres joueurs.
 
-`roblox/import/EssaiArme.client.luau` ne branche que les effets du Gyroscope. `roblox/studio/effets/EssaiArme-branche.client.luau` les branche pour toutes les armes, mais n'avait pas encore tourné en jeu à la date du relevé.
+`roblox/import/EssaiArme.client.luau` est la version finale de l'essai jouable : elle tient l'arme par `MainDroite` et branche les effets de toutes les armes par `Branchement`. `roblox/studio/effets/EssaiArme-branche.client.luau` en est une version de travail plus ancienne.

@@ -10,7 +10,7 @@ Tout ce qui sert à faire passer les armes de Blender à Roblox, puis à les mon
 | `outils/` | la chaîne de conversion : alléger, déplier, cuire les images, assembler, comparer |
 | `import/` | ce qu'on met dans Roblox : modèles `.fbx`, fiches, images, `Montage.luau` |
 | `effets/` | effets de tir et lueurs, un module Luau par arme |
-| `studio/` | travail en cours dans Roblox Studio, état brut : une fiche par arme, captures, réglages de lumière |
+| `studio/` | montage des neuf modèles dans Roblox Studio, notes brutes : une fiche par arme, captures, réglages de lumière, rapport de contrôle |
 
 ## Les neuf modèles
 

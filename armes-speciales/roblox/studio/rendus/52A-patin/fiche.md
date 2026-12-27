@@ -4,6 +4,7 @@ Montée dans `ServerStorage.Armes`, zéro écart avec le manifeste. Planche rega
 
 - Pièces : 17, dont 5 mobiles. Points d'attache : 5.
 - **Triangles : 57 272, au-dessus du budget de 30 000.** Rien n'est simplifié.
+- Mémoire (plafond calculé, pas une mesure en jeu) : textures **176,9 Mo** pour 40 images distinctes (32 en 1024, 4 en 512, 4 en 256), maillages environ 3,5 Mo (61 298 sommets). Méthode et limites : `controle/rapport.md`.
 - Envoyé : 1 modèle et 40 images, approuvés et privés (`envoyes-52A-patin.csv`).
 - Lumière : `reglages-52A-patin.luau`, identique au module `Reglages-52A-patin`, déjà appliqué au modèle. À rappeler si l'arme est remontée. Pas de lampe : le module d'effets pose les siennes.
 - Caméras de la planche : droite et gauche, focale 60,01 ; joueur, focale 59,4, calée à l'œil sur l'image.
@@ -44,7 +45,15 @@ Mode édition, arme seule, taille 1, plein cadre, vue 810 x 550, sur ce PC, aucu
 
 ## Pas vérifié
 
-- Mesure en vrai jeu : faite en mode édition, pour ne pas toucher à `EssaiArme`.
+- Tableau de fluidité ci-dessus : fait en mode édition. Mesure en jeu faite depuis, voir la relecture plus bas.
 - Téléphone, plusieurs joueurs, éclairage du vrai jeu, arme dans les mains d'un personnage.
-- Mémoire propre à l'arme.
+- Mémoire réelle en jeu.
 - Aspect du tir et des idées : mesurés, pas regardés.
+
+## Relecture du 27/12/2026 (contrôle)
+
+- La vue joueur avec effets a été regardée mais aucune capture n'a été gardée.
+- Fluidité en jeu, arme en main (échelle 0,3), idées allumées, sur le terrain d'essai, 45 s après la prise en main, vue 1066 x 588. **Au repos : 60 images par seconde, 220 appels de dessin (pic 236). Pendant 12 tirs en 12 s : 60 images par seconde, 217 appels (pic 237)**, 1 % d'images les plus lentes à 55 images par seconde. Le terrain seul prend 9 de ces appels. Carte graphique : 3,8 à 4,7 ms, contre 3,8 ms pour le terrain seul.
+- Ombres, comptées à part : 260 appels de plus quand l'arme est en main, 0 quand elle est retirée.
+- Mémoire réelle : pas séparable. Toute la place, les 9 armes de l'Exposition comprises, est montée à 108 Mo de textures au plus, puis redescendue à 88 Mo ; 20 Mo de maillages.
+- L'arme a été tenue et tirée dans l'essai jouable (captures dans `rendus/en-jeu/`).

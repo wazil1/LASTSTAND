@@ -375,6 +375,21 @@ local function ouvrirChantier(modele: Instance, ancre: Ancre, options: OptionsCo
 		table.clear(instances)
 	end
 	surveillance = modele.Destroying:Connect(fermer)
+	task.defer(function() -- après creer() : tous les effets existent
+		local vues: { [string]: boolean } = {}
+		local liste: { Instance } = {}
+		for _, objet in instances do
+			for _, d in objet:GetDescendants() do
+				if (d:IsA("Beam") or d:IsA("ParticleEmitter")) and d.Texture ~= "" and not vues[d.Texture] then
+					vues[d.Texture] = true
+					table.insert(liste, d)
+				end
+			end
+		end
+		if #liste > 0 then
+			game:GetService("ContentProvider"):PreloadAsync(liste)
+		end
+	end)
 
 	return {
 		base = base,
@@ -410,6 +425,7 @@ end
 export type Options = OptionsCommunes & {
 	leger: boolean?, -- version des autres joueurs : 16 bandes au lieu de 43
 	vacillement: boolean?, -- la flamme tremble un peu (true par défaut)
+	largeurFlamme: number?, -- largeur des langues (1 par défaut)
 	-- PROPOSÉ, PAS VALIDÉ par l'utilisateur : tout est à false par défaut.
 	tourbillon: boolean?, -- les trois langues tournent autour du dard
 	ouies: boolean?, -- les ouïes brillent plus fort pendant le tir
@@ -430,6 +446,7 @@ local ANCRE: Ancre = { piece = "Coque", centre = Vector3.new(3.04815, 0, -0.0055
 local AXE_Z = 0.27 -- hauteur de l'axe de la bouche
 local DEPART = 6.02 -- début de la flamme
 local LONGUEUR = 4.9 -- longueur des langues ; le dard s'arrête à 0,80 x 4,9 = 3,9
+local DEBORD = 0.012 -- chaque bande dépasse sa jonction de cette part de la longueur
 local PAS = 5 / 3 -- radians par unité : 1,3 tour sur 4,9 unités
 local RAYON: Cles = { { 0, 0.341 }, { 0.13, 0.409 }, { 0.55, 0.558 }, { 0.85, 0.62 }, { 1, 0.527 } }
 local EPAISSEUR: Cles = { { 0, 0.0765 }, { 0.4, 0.136 }, { 1, 0.17 } }
@@ -487,7 +504,7 @@ function Chalumeau.creer(modele: Instance, reglages: Options?): Effet
 	end
 
 	-- 2. Les trois langues ------------------------------------------------
-	type Noeud = { attache: Attachment, u: number, depart: number }
+	type Noeud = { attache: Attachment, u: number, depart: number, tete: boolean }
 	type Bande = { faisceau: Beam, l0: number, l1: number, n0: number, n1: number }
 	local bandes: { Bande } = {}
 	local noeuds: { Noeud } = {}
@@ -518,50 +535,57 @@ function Chalumeau.creer(modele: Instance, reglages: Options?): Effet
 
 	local segments = if leger then 4 else 6
 	local couches = if leger then 1 else 2
+	-- Les bandes voisines se recouvrent et se fondent : mises bout à bout, leurs bords laissaient des encoches noires.
+	local epaisse = options.largeurFlamme or 1
 	for langue = 0, 2 do
 		local depart = langue * math.pi * 2 / 3
-		local avant: Noeud? = nil
-		local vitesseAvant = 0
-		for i = 0, segments do
-			local u = i / segments
-			local n: Noeud = { attache = ch.attache("Langue_" .. (langue + 1) .. "_" .. i, Vector3.zero), u = u, depart = depart }
-			local vitesse = orienter(n)
+		local function noeud(nom: string, u: number, tete: boolean): (Noeud, number)
+			local n: Noeud = { attache = ch.attache("Langue_" .. (langue + 1) .. "_" .. nom, Vector3.zero), u = u, depart = depart, tete = tete }
 			table.insert(noeuds, n)
-			if avant then
-				local u0 = avant.u
-				for couche = 1, couches do
-					local coeur = couche == 2
-					local teintes: Couleurs, voile: Cles = {}, {}
-					for q = 0, 4 do
-						local w = u0 + (u - u0) * q / 4
-						local chaud = if coeur then ORANGE_CLAIR else ORANGE
-						table.insert(teintes, { q / 4, BLEU_LANGUE:Lerp(chaud, math.clamp((w - 0.12) / 0.18, 0, 1)) })
-						table.insert(voile, { q / 4, 1 - courbe(FORCE, w) * (if coeur then 0.5 else 0.65) })
-					end
-					local large = (if coeur then 2.4 else 5.2) * plein
-					local b = ch.faisceau(avant.attache, n.attache, if coeur then "Langue_Coeur" else "Langue", "flamme_langue", {
-						Color = couleurs(teintes),
-						Transparency = suite(voile),
-						LightEmission = if coeur then 1 else 0.8,
-						Brightness = if coeur then 1.8 else 1.5,
-						Segments = if leger then 8 else 10,
-						TextureLength = 1,
-						TextureSpeed = 4,
-						CurveSize0 = vitesseAvant * (u - u0) / 3,
-						CurveSize1 = vitesse * (u - u0) / 3,
-						ZOffset = if coeur then 0.02 * s else 0,
-					})
-					table.insert(bandes, {
-						faisceau = b,
-						l0 = courbe(EPAISSEUR, u0) * large * s,
-						l1 = courbe(EPAISSEUR, u) * large * s,
-						n0 = u0,
-						n1 = u,
-					})
+			return n, orienter(n)
+		end
+		for i = 1, segments do
+			local u0, u1 = (i - 1) / segments - DEBORD, i / segments + DEBORD
+			local debut, vitesse0 = noeud(i .. "a", u0, true)
+			local bout, vitesse1 = noeud(i .. "b", u1, false)
+			local fondu = 2 * DEBORD / (u1 - u0) -- part de la bande partagée avec sa voisine
+			for couche = 1, couches do
+				local coeur = couche == 2
+				local function voileA(q: number): number
+					return 1 - courbe(FORCE, u0 + (u1 - u0) * q) * (if coeur then 0.5 else 0.65)
 				end
+				local teintes: Couleurs = {}
+				for q = 0, 4 do
+					local w = u0 + (u1 - u0) * q / 4
+					local chaud = if coeur then ORANGE_CLAIR else ORANGE
+					table.insert(teintes, { q / 4, BLEU_LANGUE:Lerp(chaud, math.clamp((w - 0.12) / 0.18, 0, 1)) })
+				end
+				local voile: Cles = {
+					{ 0, if i == 1 then voileA(0) else 1 },
+					{ fondu, voileA(fondu) }, { 0.25, voileA(0.25) }, { 0.5, voileA(0.5) }, { 0.75, voileA(0.75) }, { 1 - fondu, voileA(1 - fondu) },
+					{ 1, 1 },
+				}
+				local large = (if coeur then 2.4 else 5.2) * plein * epaisse
+				local b = ch.faisceau(debut.attache, bout.attache, if coeur then "Langue_Coeur" else "Langue", "flamme_langue", {
+					Color = couleurs(teintes),
+					Transparency = suite(voile),
+					LightEmission = if coeur then 0.7 else 0.6,
+					Brightness = if coeur then 1 else 1.1, -- plus fort, tout le feu devient blanc en jeu
+					Segments = if leger then 16 else 24,
+					TextureLength = (u1 - u0) * segments, -- un peu plus d'une image : la suivante tombe juste
+					TextureSpeed = 4,
+					CurveSize0 = vitesse0 * (u1 - u0) / 3,
+					CurveSize1 = vitesse1 * (u1 - u0) / 3,
+					ZOffset = if coeur then 0.02 * s else 0,
+				})
+				table.insert(bandes, {
+					faisceau = b,
+					l0 = courbe(EPAISSEUR, u0) * large * s,
+					l1 = courbe(EPAISSEUR, u1) * large * s,
+					n0 = u0,
+					n1 = u1,
+				})
 			end
-			avant = n
-			vitesseAvant = vitesse
 		end
 	end
 
@@ -578,7 +602,7 @@ function Chalumeau.creer(modele: Instance, reglages: Options?): Effet
 		if not leger then
 			table.insert(bandes, {
 				faisceau = ch.faisceau(dards[i], dards[i + 1], "Dard_Halo", "halo_bande", {
-					Color = ColorSequence.new(BLEU_DARD), Transparency = voileHalo, LightEmission = 1, Brightness = 2.5,
+					Color = ColorSequence.new(BLEU_DARD), Transparency = voileHalo, LightEmission = 1, Brightness = 0.75,
 					TextureLength = 1, TextureSpeed = 5, Segments = 4,
 				}),
 				l0 = a[2] * 5 * pleinHalo * s, l1 = math.max(b[2], 0.05) * 5 * pleinHalo * s, n0 = a[1], n1 = b[1],
@@ -586,7 +610,7 @@ function Chalumeau.creer(modele: Instance, reglages: Options?): Effet
 		end
 		table.insert(bandes, {
 			faisceau = ch.faisceau(dards[i], dards[i + 1], "Dard", "dard", {
-				Color = ColorSequence.new(BLANC_BLEU), Transparency = voileCoeur, LightEmission = 1, Brightness = 5,
+				Color = ColorSequence.new(Color3.fromRGB(135, 165, 255)), Transparency = voileCoeur, LightEmission = 1, Brightness = 0.65,
 				TextureLength = 1, TextureSpeed = 7, Segments = 6, ZOffset = 0.05 * s,
 			}),
 			l0 = a[2] * 2.2 * pleinDard * s, l1 = b[2] * 2.2 * pleinDard * s, n0 = a[1], n1 = b[1],
@@ -597,7 +621,7 @@ function Chalumeau.creer(modele: Instance, reglages: Options?): Effet
 	table.insert(bandes, {
 		faisceau = ch.faisceau(dards[1], fin, "Halo_Large", "halo_bande", {
 			Color = ColorSequence.new(BLEU_LARGE), Transparency = suite({ { 0, 0.45 }, { 0.55, 0.65 }, { 1, 1 } }),
-			LightEmission = 1, Brightness = 1.5, TextureLength = 2, TextureSpeed = 3, Segments = 6, ZOffset = -0.05 * s,
+			LightEmission = 1, Brightness = 0.8, TextureLength = 2, TextureSpeed = 3, Segments = 6, ZOffset = -0.05 * s,
 		}),
 		l0 = 1.0 * pleinHalo * s, l1 = 1.25 * pleinHalo * s, n0 = 0, n1 = 0.9,
 	})
@@ -610,31 +634,31 @@ function Chalumeau.creer(modele: Instance, reglages: Options?): Effet
 
 	-- Le dard vu de face : sans ces grains, une bande vue par le bout ne montre rien.
 	table.insert(continus, ch.particules(bouche, "Grains_Dard", "lueur", {
-		Color = ColorSequence.new(BLANC_BLEU), LightEmission = 1, Brightness = 2, Rate = 24,
+		Color = ColorSequence.new(BLANC_BLEU), LightEmission = 1, Brightness = 0.08, Rate = 24,
 		Lifetime = NumberRange.new(0.2), Speed = NumberRange.new(15 * s), SpreadAngle = Vector2.zero, LockedToPart = true,
 		Size = suite({ { 0, 0.55 }, { 0.3, 0.5 }, { 1, 0.1 } }, s), Transparency = suite({ { 0, 0.5 }, { 0.8, 0.6 }, { 1, 1 } }),
 	}))
 	table.insert(continus, ch.particules(bouche, "Lueur_Bouche", "lueur", {
-		Color = ColorSequence.new(BLEU_LANGUE), LightEmission = 1, Brightness = 1.5, Rate = 12,
+		Color = ColorSequence.new(BLEU_LANGUE), LightEmission = 1, Brightness = 0.4, Rate = 12,
 		Lifetime = NumberRange.new(0.2, 0.3), Speed = NumberRange.new(0.01), LockedToPart = true,
 		Size = suite({ { 0, 1.1, 0.15 }, { 1, 1.3, 0.15 } }, s), Transparency = suite({ { 0, 1 }, { 0.4, 0.65 }, { 1, 1 } }),
 	}))
 	-- La lueur rouge diffuse entre les langues.
 	table.insert(continus, ch.particules(milieu, "Braise", "lueur", {
-		Color = ColorSequence.new(BRAISE), LightEmission = 1, Brightness = 1, Rate = 8,
+		Color = ColorSequence.new(BRAISE), LightEmission = 1, Brightness = 0.6, Rate = 8,
 		Lifetime = NumberRange.new(0.4, 0.6), Speed = NumberRange.new(1.5 * s), LockedToPart = true,
 		Size = suite({ { 0, 1.7, 0.2 }, { 1, 2.1, 0.2 } }, s), Transparency = suite({ { 0, 1 }, { 0.4, 0.82 }, { 1, 1 } }),
 	}))
 	-- Flammèches détachées des langues : elles cassent le bord trop net des bandes.
 	if not leger then
 		for _, n in noeuds do
-			if n.u > 0.3 and n.u < 0.9 then
+			if n.tete and n.u > 0.3 and n.u < 0.9 then
 				local e = ch.particules(n.attache, "Flammeches", "flammeche", {
-					Color = couleurs({ { 0, ORANGE_CLAIR }, { 0.5, ORANGE }, { 1, BRAISE } }), LightEmission = 0.8, Brightness = 1.5, Rate = 7,
+					Color = ColorSequence.new(Color3.fromRGB(255, 115, 45)), LightEmission = 0.6, Brightness = 0.6, Rate = 7,
 					EmissionDirection = Enum.NormalId.Right, -- axe X de l'attache : le long de la langue
 					Lifetime = NumberRange.new(0.22, 0.38), Speed = NumberRange.new(1.5 * s, 3 * s), SpreadAngle = Vector2.new(14, 14), LockedToPart = true,
 					Rotation = NumberRange.new(-180, 180), RotSpeed = NumberRange.new(-60, 60),
-					Size = suite({ { 0, 0.6, 0.1 }, { 1, 1.1, 0.2 } }, s), Transparency = suite({ { 0, 0.6 }, { 0.5, 0.65 }, { 1, 1 } }),
+					Size = suite({ { 0, 0.6, 0.1 }, { 1, 1.1, 0.2 } }, s), Transparency = suite({ { 0, 1 }, { 0.3, 0.84 }, { 1, 1 } }),
 				})
 				table.insert(continus, e)
 			end

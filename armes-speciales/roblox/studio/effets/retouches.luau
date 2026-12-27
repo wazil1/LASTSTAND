@@ -291,6 +291,9 @@ return {
 		if lampeTrou then
 			lampeTrou.Brightness = forceTrou * (1 + 0.8 * elan)
 		end
+		for _, l in voyants do
+			l.Enabled = allume
+		end
 		flash.Brightness = 7 * elan
 ]] },
 	-- Gyroscope : l'éclair de départ était tout blanc et cachait la bouche ; plus petit, violet, coeur noir visible
@@ -302,4 +305,191 @@ return {
 		Size = suite({ { 0, 1.2 }, { 0.3, 1.6 }, { 1, 0 } }, s), Transparency = suite({ { 0, 0.1 }, { 1, 0.5 } }),
 ]] },
 	{ "58A-gyroscope", "LightEmission = 1, Brightness = 5, Lifetime = NumberRange.new(0.12, 0.26),", "LightEmission = 1, Brightness = 2.5, Lifetime = NumberRange.new(0.12, 0.26)," },
+	-- Images demandées dès la création : au premier tir, une bande sans son image est une plaque unie
+	{ "commun", [[
+	surveillance = modele.Destroying:Connect(fermer)
+]], [[
+	surveillance = modele.Destroying:Connect(fermer)
+	task.defer(function() -- après creer() : tous les effets existent
+		local vues: { [string]: boolean } = {}
+		local liste: { Instance } = {}
+		for _, objet in instances do
+			for _, d in objet:GetDescendants() do
+				if (d:IsA("Beam") or d:IsA("ParticleEmitter")) and d.Texture ~= "" and not vues[d.Texture] then
+					vues[d.Texture] = true
+					table.insert(liste, d)
+				end
+			end
+		end
+		if #liste > 0 then
+			game:GetService("ContentProvider"):PreloadAsync(liste)
+		end
+	end)
+]] },
+	-- Bonbonne : sans ombre, la lampe de la gueule traverse le chargeur et verdit le tube (vue joueur)
+	{ "55C-bonbonne", [[
+	-- Le masque des écailles est dans l'image du tube]], [[
+	lueur.Shadows = true
+	-- Le masque des écailles est dans l'image du tube]] },
+	-- Gyroscope : petite lampe rouge près de chaque voyant (oubliée), et force de la lampe du tube réglable
+	{ "58A-gyroscope", [[
+	porteeBille: number?, -- en studs (60 par défaut)
+]], [[
+	porteeBille: number?, -- en studs (60 par défaut)
+	-- Réglages de lumière, pas des idées :
+	forceTube: number?, -- lampe du tube (1,2 par défaut) ; plus faible sur l'améliorée, dont le cuivre rosit
+	forceVoyant: number?, -- lampes rouges des voyants (0,5 par défaut) ; 0 : aucune
+]] },
+	{ "58A-gyroscope", [[
+	lampe("Lueur_Tube", ch.point(4.95, 0, 0.05), 1.2, 3)
+]], [[
+	lampe("Lueur_Tube", ch.point(4.95, 0, 0.05), options.forceTube or 1.2, 3)
+	local voyants: { PointLight } = {} -- fixes : elles ne suivent pas le tir
+	local forceVoyant = options.forceVoyant or 0.5
+	if forceVoyant > 0 then
+		for nom, y in { Lueur_Voyant_D = -0.52, Lueur_Voyant_G = 0.52 } do
+			table.insert(voyants, ch.lumiere(ch.attache(nom, ch.point(1.27, y, -0.42)), nom, Color3.fromRGB(255, 60, 35), forceVoyant, 1.1))
+		end
+	end
+]] },
+	-- Chalumeau : langues sans encoches, largeur réglable
+	{ "57B-chalumeau", [[
+	vacillement: boolean?, -- la flamme tremble un peu (true par défaut)
+]], [[
+	vacillement: boolean?, -- la flamme tremble un peu (true par défaut)
+	largeurFlamme: number?, -- largeur des langues (1 par défaut)
+]] },
+	{ "57B-chalumeau", [[
+local PAS = 5 / 3]], [[
+local DEBORD = 0.012 -- chaque bande dépasse sa jonction de cette part de la longueur
+local PAS = 5 / 3]] },
+	{ "57B-chalumeau", "type Noeud = { attache: Attachment, u: number, depart: number }", "type Noeud = { attache: Attachment, u: number, depart: number, tete: boolean }" },
+	{ "57B-chalumeau", "if n.u > 0.3 and n.u < 0.9 then", "if n.tete and n.u > 0.3 and n.u < 0.9 then" },
+	{ "57B-chalumeau", [[
+	local segments = if leger then 4 else 6
+	local couches = if leger then 1 else 2
+	for langue = 0, 2 do
+		local depart = langue * math.pi * 2 / 3
+		local avant: Noeud? = nil
+		local vitesseAvant = 0
+		for i = 0, segments do
+			local u = i / segments
+			local n: Noeud = { attache = ch.attache("Langue_" .. (langue + 1) .. "_" .. i, Vector3.zero), u = u, depart = depart }
+			local vitesse = orienter(n)
+			table.insert(noeuds, n)
+			if avant then
+				local u0 = avant.u
+				for couche = 1, couches do
+					local coeur = couche == 2
+					local teintes: Couleurs, voile: Cles = {}, {}
+					for q = 0, 4 do
+						local w = u0 + (u - u0) * q / 4
+						local chaud = if coeur then ORANGE_CLAIR else ORANGE
+						table.insert(teintes, { q / 4, BLEU_LANGUE:Lerp(chaud, math.clamp((w - 0.12) / 0.18, 0, 1)) })
+						table.insert(voile, { q / 4, 1 - courbe(FORCE, w) * (if coeur then 0.5 else 0.65) })
+					end
+					local large = (if coeur then 2.4 else 5.2) * plein
+					local b = ch.faisceau(avant.attache, n.attache, if coeur then "Langue_Coeur" else "Langue", "flamme_langue", {
+						Color = couleurs(teintes),
+						Transparency = suite(voile),
+						LightEmission = if coeur then 1 else 0.8,
+						Brightness = if coeur then 1.8 else 1.5,
+						Segments = if leger then 8 else 10,
+						TextureLength = 1,
+						TextureSpeed = 4,
+						CurveSize0 = vitesseAvant * (u - u0) / 3,
+						CurveSize1 = vitesse * (u - u0) / 3,
+						ZOffset = if coeur then 0.02 * s else 0,
+					})
+					table.insert(bandes, {
+						faisceau = b,
+						l0 = courbe(EPAISSEUR, u0) * large * s,
+						l1 = courbe(EPAISSEUR, u) * large * s,
+						n0 = u0,
+						n1 = u,
+					})
+				end
+			end
+			avant = n
+			vitesseAvant = vitesse
+		end
+	end
+
+]], [[
+	local segments = if leger then 4 else 6
+	local couches = if leger then 1 else 2
+	-- Les bandes voisines se recouvrent et se fondent : mises bout à bout, leurs bords laissaient des encoches noires.
+	local epaisse = options.largeurFlamme or 1
+	for langue = 0, 2 do
+		local depart = langue * math.pi * 2 / 3
+		local function noeud(nom: string, u: number, tete: boolean): (Noeud, number)
+			local n: Noeud = { attache = ch.attache("Langue_" .. (langue + 1) .. "_" .. nom, Vector3.zero), u = u, depart = depart, tete = tete }
+			table.insert(noeuds, n)
+			return n, orienter(n)
+		end
+		for i = 1, segments do
+			local u0, u1 = (i - 1) / segments - DEBORD, i / segments + DEBORD
+			local debut, vitesse0 = noeud(i .. "a", u0, true)
+			local bout, vitesse1 = noeud(i .. "b", u1, false)
+			local fondu = 2 * DEBORD / (u1 - u0) -- part de la bande partagée avec sa voisine
+			for couche = 1, couches do
+				local coeur = couche == 2
+				local function voileA(q: number): number
+					return 1 - courbe(FORCE, u0 + (u1 - u0) * q) * (if coeur then 0.5 else 0.65)
+				end
+				local teintes: Couleurs = {}
+				for q = 0, 4 do
+					local w = u0 + (u1 - u0) * q / 4
+					local chaud = if coeur then ORANGE_CLAIR else ORANGE
+					table.insert(teintes, { q / 4, BLEU_LANGUE:Lerp(chaud, math.clamp((w - 0.12) / 0.18, 0, 1)) })
+				end
+				local voile: Cles = {
+					{ 0, if i == 1 then voileA(0) else 1 },
+					{ fondu, voileA(fondu) }, { 0.25, voileA(0.25) }, { 0.5, voileA(0.5) }, { 0.75, voileA(0.75) }, { 1 - fondu, voileA(1 - fondu) },
+					{ 1, 1 },
+				}
+				local large = (if coeur then 2.4 else 5.2) * plein * epaisse
+				local b = ch.faisceau(debut.attache, bout.attache, if coeur then "Langue_Coeur" else "Langue", "flamme_langue", {
+					Color = couleurs(teintes),
+					Transparency = suite(voile),
+					LightEmission = if coeur then 0.7 else 0.6,
+					Brightness = if coeur then 1 else 1.1, -- plus fort, tout le feu devient blanc en jeu
+					Segments = if leger then 16 else 24,
+					TextureLength = (u1 - u0) * segments, -- un peu plus d'une image : la suivante tombe juste
+					TextureSpeed = 4,
+					CurveSize0 = vitesse0 * (u1 - u0) / 3,
+					CurveSize1 = vitesse1 * (u1 - u0) / 3,
+					ZOffset = if coeur then 0.02 * s else 0,
+				})
+				table.insert(bandes, {
+					faisceau = b,
+					l0 = courbe(EPAISSEUR, u0) * large * s,
+					l1 = courbe(EPAISSEUR, u1) * large * s,
+					n0 = u0,
+					n1 = u1,
+				})
+			end
+		end
+	end
+
+]] },
+	-- Feu moins fort, choisi en jeu contre l'image validée
+	{ "57B-chalumeau", "BLEU_DARD), Transparency = voileHalo, LightEmission = 1, Brightness = 2.5", "BLEU_DARD), Transparency = voileHalo, LightEmission = 1, Brightness = 0.75" },
+	{ "57B-chalumeau", "ColorSequence.new(BLANC_BLEU), Transparency = voileCoeur, LightEmission = 1, Brightness = 5", "ColorSequence.new(Color3.fromRGB(135, 165, 255)), Transparency = voileCoeur, LightEmission = 1, Brightness = 0.65" },
+	{ "57B-chalumeau", "LightEmission = 1, Brightness = 1.5, TextureLength = 2", "LightEmission = 1, Brightness = 0.8, TextureLength = 2" },
+	{ "57B-chalumeau", "BLANC_BLEU), LightEmission = 1, Brightness = 2, Rate = 24", "BLANC_BLEU), LightEmission = 1, Brightness = 0.08, Rate = 24" },
+	{ "57B-chalumeau", "BLEU_LANGUE), LightEmission = 1, Brightness = 1.5, Rate = 12", "BLEU_LANGUE), LightEmission = 1, Brightness = 0.4, Rate = 12" },
+	{ "57B-chalumeau", "BRAISE), LightEmission = 1, Brightness = 1, Rate = 8", "BRAISE), LightEmission = 1, Brightness = 0.6, Rate = 8" },
+	{ "57B-chalumeau", "couleurs({ { 0, ORANGE_CLAIR }, { 0.5, ORANGE }, { 1, BRAISE } }), LightEmission = 0.8, Brightness = 1.5, Rate = 7", "ColorSequence.new(Color3.fromRGB(255, 115, 45)), LightEmission = 0.6, Brightness = 0.6, Rate = 7" },
+	{ "57B-chalumeau", "{ { 0, 0.6 }, { 0.5, 0.65 }, { 1, 1 } }", "{ { 0, 1 }, { 0.3, 0.84 }, { 1, 1 } }" },
+	-- L'améliorée rosissait en vue joueur : ce sont ces deux lampes, pas celle du tube
+	{ "58A-gyroscope", [[
+	forceVoyant: number?,]], [[
+	forceLampesTrou: number?, -- deux lampes du trou noir, si l'arme n'a pas la sienne (1,6 par défaut)
+	forceVoyant: number?,]] },
+	{ "58A-gyroscope", "ch.point(2.80, -0.32, 0.28), 1.6, 3)", "ch.point(2.80, -0.32, 0.28), options.forceLampesTrou or 1.6, 3)" },
+	{ "58A-gyroscope", "ch.point(2.75, 0.30, -0.10), 1.6, 3)", "ch.point(2.75, 0.30, -0.10), options.forceLampesTrou or 1.6, 3)" },
+	-- L'image de la goutte est une bille : on l'étire dans le sens du vol
+	{ "55C-bonbonne", "{ { 0, 0.07, 0.03 }, { 1, 0.02 } }, s), Transparency = NumberSequence.new(0),", "{ { 0, 0.07, 0.03 }, { 1, 0.02 } }, s), Transparency = NumberSequence.new(0), Orientation = Enum.ParticleOrientation.VelocityParallel, Squash = NumberSequence.new(-0.9)," },
+	{ "55C-bonbonne", "{ { 0, 0.18, 0.07 }, { 1, 0.05 } }), Transparency = NumberSequence.new(0),", "{ { 0, 0.18, 0.07 }, { 1, 0.05 } }), Transparency = NumberSequence.new(0), Orientation = Enum.ParticleOrientation.VelocityParallel, Squash = NumberSequence.new(-0.9)," },
 }

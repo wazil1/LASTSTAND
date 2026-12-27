@@ -375,6 +375,21 @@ local function ouvrirChantier(modele: Instance, ancre: Ancre, options: OptionsCo
 		table.clear(instances)
 	end
 	surveillance = modele.Destroying:Connect(fermer)
+	task.defer(function() -- après creer() : tous les effets existent
+		local vues: { [string]: boolean } = {}
+		local liste: { Instance } = {}
+		for _, objet in instances do
+			for _, d in objet:GetDescendants() do
+				if (d:IsA("Beam") or d:IsA("ParticleEmitter")) and d.Texture ~= "" and not vues[d.Texture] then
+					vues[d.Texture] = true
+					table.insert(liste, d)
+				end
+			end
+		end
+		if #liste > 0 then
+			game:GetService("ContentProvider"):PreloadAsync(liste)
+		end
+	end)
 
 	return {
 		base = base,
@@ -417,6 +432,10 @@ export type Options = OptionsCommunes & {
 	charge: boolean?, -- 0,35 s de matière aspirée avant le départ
 	bille: boolean?, -- petite bille noire cerclée de violet, pour l'image seulement
 	porteeBille: number?, -- en studs (60 par défaut)
+	-- Réglages de lumière, pas des idées :
+	forceTube: number?, -- lampe du tube (1,2 par défaut) ; plus faible sur l'améliorée, dont le cuivre rosit
+	forceLampesTrou: number?, -- deux lampes du trou noir, si l'arme n'a pas la sienne (1,6 par défaut)
+	forceVoyant: number?, -- lampes rouges des voyants (0,5 par défaut) ; 0 : aucune
 }
 export type Effet = {
 	repos: (self: Effet) -> (),
@@ -492,10 +511,17 @@ function Gyroscope.creer(modele: Instance, reglages: Options?): Effet
 			posee.Brightness = forceTrou
 		end)
 	else
-		lampe("Lueur_Trou_D", ch.point(2.80, -0.32, 0.28), 1.6, 3)
-		lampe("Lueur_Trou_G", ch.point(2.75, 0.30, -0.10), 1.6, 3)
+		lampe("Lueur_Trou_D", ch.point(2.80, -0.32, 0.28), options.forceLampesTrou or 1.6, 3)
+		lampe("Lueur_Trou_G", ch.point(2.75, 0.30, -0.10), options.forceLampesTrou or 1.6, 3)
 	end
-	lampe("Lueur_Tube", ch.point(4.95, 0, 0.05), 1.2, 3)
+	lampe("Lueur_Tube", ch.point(4.95, 0, 0.05), options.forceTube or 1.2, 3)
+	local voyants: { PointLight } = {} -- fixes : elles ne suivent pas le tir
+	local forceVoyant = options.forceVoyant or 0.5
+	if forceVoyant > 0 then
+		for nom, y in { Lueur_Voyant_D = -0.52, Lueur_Voyant_G = 0.52 } do
+			table.insert(voyants, ch.lumiere(ch.attache(nom, ch.point(1.27, y, -0.42)), nom, Color3.fromRGB(255, 60, 35), forceVoyant, 1.1))
+		end
+	end
 	local flash = ch.lumiere(ch.attache("Lueur_Tir", B), "Lueur_Tir", VIOLET, 0, 14)
 
 	-- 3. Départ du tir : À VALIDER ----------------------------------------
@@ -577,6 +603,9 @@ function Gyroscope.creer(modele: Instance, reglages: Options?): Effet
 		end
 		if lampeTrou then
 			lampeTrou.Brightness = forceTrou * (1 + 0.8 * elan)
+		end
+		for _, l in voyants do
+			l.Enabled = allume
 		end
 		flash.Brightness = 7 * elan
 		flash.Enabled = elan > 0.01

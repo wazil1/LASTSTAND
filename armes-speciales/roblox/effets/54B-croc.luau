@@ -376,6 +376,21 @@ local function ouvrirChantier(modele: Instance, ancre: Ancre, options: OptionsCo
 		table.clear(instances)
 	end
 	surveillance = modele.Destroying:Connect(fermer)
+	task.defer(function() -- après creer() : tous les effets existent
+		local vues: { [string]: boolean } = {}
+		local liste: { Instance } = {}
+		for _, objet in instances do
+			for _, d in objet:GetDescendants() do
+				if (d:IsA("Beam") or d:IsA("ParticleEmitter")) and d.Texture ~= "" and not vues[d.Texture] then
+					vues[d.Texture] = true
+					table.insert(liste, d)
+				end
+			end
+		end
+		if #liste > 0 then
+			game:GetService("ContentProvider"):PreloadAsync(liste)
+		end
+	end)
 
 	return {
 		base = base,

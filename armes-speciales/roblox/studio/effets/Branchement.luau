@@ -9,6 +9,7 @@ type Reglage = {
 	prete: boolean, -- true quand l'arme a passé son tour dans Studio
 	choisi: boolean?, -- true : l'utilisateur a choisi le tir avec toutes les idées, allumé d'office
 	module: string?, -- sans valeur : le nom de l'arme
+	reglages: { [string]: any }?, -- réglages propres à l'arme, avec ou sans idées
 	idees: { [string]: boolean }, -- toutes les idées, allumées ensemble (touche G)
 	cadence: number, -- secondes entre deux tirs, choisies pour la démonstration
 	continu: boolean?, -- la flamme dure tant que le bouton est tenu
@@ -20,32 +21,32 @@ local CHALUMEAU = { tourbillon = true, ouies = true, detente = true }
 
 local ARMES: { [string]: Reglage } = {
 	["52A-patin"] = {
-		prete = false, cadence = 1, vise = true,
+		prete = true, choisi = true, cadence = 1, vise = true,
 		idees = { bobinesEnChaine = true, hublotsEteints = true, pompe = true, rechargement = true },
 	},
 	["52C-catenaire"] = {
-		prete = false, cadence = 0.5, vise = true, coups = 6,
+		prete = true, choisi = true, cadence = 0.5, vise = true, coups = 6,
 		idees = { dynamosEmballees = true, sauts = true, fusiblesEteints = true, rechargement = true },
 	},
 	["54B-croc"] = {
-		prete = true, cadence = 0.4, -- ne pas animer Aiguille : elle est aussi peinte sur le cadran
+		prete = true, choisi = true, cadence = 0.4,
 		idees = { vapeur = true, tambour = true, volants = true, chiens = true, detentes = true },
 	},
 	["54C-azote"] = {
-		prete = true, cadence = 0.3, coups = 12,
+		prete = true, choisi = true, cadence = 0.3, coups = 12,
 		idees = { vapeur = true, munitions = true, mecanique = true, detente = true },
 	},
 	["55C-bonbonne"] = {
-		prete = false, cadence = 0.5, vise = true, coups = 16,
+		prete = true, choisi = true, cadence = 0.5, vise = true, coups = 16,
 		idees = {
 			pulsation = true, gouttes = true, souffle = true, fleches = true, chargeur = true,
 			brume = true, vol = true, eclats = true, flaque = true, machoire = true,
 		},
 	},
-	["57B-chalumeau"] = { prete = false, cadence = 0, continu = true, idees = CHALUMEAU },
-	["57B-chalumeau-amelioree"] = { prete = false, cadence = 0, continu = true, module = "57B-chalumeau", idees = CHALUMEAU },
+	["57B-chalumeau"] = { prete = true, choisi = true, cadence = 0, continu = true, idees = CHALUMEAU },
+	["57B-chalumeau-amelioree"] = { prete = true, choisi = true, cadence = 0, continu = true, module = "57B-chalumeau", idees = CHALUMEAU },
 	["58A-gyroscope"] = { prete = true, choisi = true, cadence = 0.4, idees = GYROSCOPE },
-	["58A-gyroscope-amelioree"] = { prete = false, cadence = 0.4, module = "58A-gyroscope", idees = GYROSCOPE },
+	["58A-gyroscope-amelioree"] = { prete = true, choisi = true, cadence = 0.4, module = "58A-gyroscope", reglages = { forceTube = 0.4, forceLampesTrou = 0.6 }, idees = GYROSCOPE },
 }
 
 local M = { ARMES = ARMES }
@@ -86,7 +87,10 @@ function M.prendre(arme: Model, idees: boolean, reglages: { [string]: any }?, fo
 		return nil
 	end
 	local code = r.module or arme.Name
-	local options: { [string]: any } = table.clone(reglages or {})
+	local options: { [string]: any } = table.clone(r.reglages or {})
+	for nom, valeur in reglages or {} do
+		options[nom] = valeur
+	end
 	if idees then
 		for nom, oui in r.idees do
 			options[nom] = oui

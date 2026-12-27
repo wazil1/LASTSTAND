@@ -1,6 +1,6 @@
 # 58A Gyroscope : effets et pièces mobiles
 
-Essayé dans Studio le 27 décembre 2026, version normale seulement. Module : `ServerStorage.Effets["58A-gyroscope"]`, identique à `modules/58A-gyroscope.luau` (25752 octets, somme <numero>).
+Essayé dans Studio le 27 décembre 2026, version normale ; l'améliorée a sa fiche. Module : `ServerStorage.Effets["58A-gyroscope"]`, identique à `modules/58A-gyroscope.luau` (27061 octets, somme <numero>).
 
 ## Pièces mobiles
 
@@ -40,20 +40,22 @@ Idées en plus : `anneaux`, `disque`, `courant`, `bagues`, `detente`, `charge` (
 
 Autres : `58A-repos`, `58A-gauche-repos`, `58A-tir-2-onde`, `58A-idee-charge`, `58A-tenue-echelle-03`.
 
-## Chiffres
+## Voyants rouges
 
-| Mesure (PC de l'utilisateur, test en jeu dans Studio) | Images par seconde | Pire image |
-|---|---|---|
-| Repos | 60,3 | 18,4 ms |
-| Un tir toutes les 0,4 s | 60,0 | 18,3 ms |
-| Même tir, six idées (sans `charge`) | 60,0 | 18,6 ms |
-| Même tir, arme à l'échelle 0,3 devant la caméra | 60,2 | 18,6 ms |
+Deux petites lampes rouges (`Lueur_Voyant_D` et `_G`, force 0,5, portée 1,1). Vues de près (`58A-voyant.jpg`) : les voyants luisent, le manomètre ne rougit que sur le bord. L'autre place prévue n'a pas été essayée, celle-ci tombe sur le voyant.
 
-Le compteur plafonne à 60 : la marge restante n'est pas connue. Un rendu Blender tournait peut-être pendant ces mesures : à refaire au calme si un chiffre précis est voulu. Par tir : 17 particules (19 avec la charge), 5 émetteurs, 2 lampes ajoutées, aucune bande lumineuse. Avec `bille`, chaque bille en vol ajoute 1 émetteur et 1 lampe.
+## Chiffres (refaits en jeu, sans Blender en marche)
 
+| Cas | Images/s | Appels de dessin (pic) | Lampes | Émetteurs |
+|---|---|---|---|---|
+| Sans effet | 60 | 41 (41) | 1 | 0 |
+| Repos | 60 | 41 (41) | 4 | 5 |
+| Tir seul, toutes les 0,4 s | 60 | 44 (46) | 4 | 5 |
+| Tir avec toutes les idées | 60 | 45 (48) | 4 | 5 |
+
+Le compteur plafonne à 60. 17 particules par tir, 19 avec la charge. Chaque bille en vol ajoute 1 émetteur et 1 lampe.
 ## Non vérifié
 
-- Version améliorée.
 - Quart de tour du ressort (il glisse) et des deux sphères noires. L'aiguille gauche a été tournée, mais elle est trop petite sur l'image pour juger.
 - Téléphone, manette, plusieurs joueurs, zombies et terrain chargé.
 - Le branchement dans `EssaiArme` : essayé en jeu par le chef, pas par moi.

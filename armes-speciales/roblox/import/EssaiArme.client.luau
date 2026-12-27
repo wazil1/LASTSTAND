@@ -7,7 +7,9 @@ local dossier = game:GetService("ReplicatedStorage"):WaitForChild("ArmesEssai")
 local cam = workspace.CurrentCamera
 
 local ECHELLE = 0.3 -- les armes font 6 a 9 studs : taille en main a valider par l'utilisateur
-local PRISE = CFrame.new(0.78, -0.66, -2.05) * CFrame.Angles(math.rad(3), math.rad(5), 0)
+-- Ou se trouve la main droite devant la camera : chaque arme y est tenue par son point MainDroite
+local MAIN = CFrame.new(0.82, -0.94, -1.39) * CFrame.Angles(math.rad(3), math.rad(5), 0)
+local PRISE = MAIN
 local INSPECTER = CFrame.new(0.15, -0.1, -2.6) * CFrame.Angles(math.rad(6), math.rad(75), math.rad(-4))
 
 joueur.CameraMode = Enum.CameraMode.LockFirstPerson
@@ -24,14 +26,12 @@ local rang, arme = 1, nil :: Model?
 
 -- Effets : repos valide ; tir et idees = PROPOSITIONS, visibles dans la place de test seulement
 local EFFETS = game:GetService("ReplicatedStorage"):WaitForChild("Effets")
-local AVEC_EFFETS: { [string]: any } = { -- arme prete -> toutes ses idees allumees (touche G)
-	["58A-gyroscope"] = { anneaux = true, disque = true, courant = true, bagues = true, detente = true, charge = true, bille = true },
-}
-local effet, idees = nil :: any, true -- 58A : tir avec toutes les idees choisi par l'utilisateur le 27/12/2026
+local Branchement = (require :: any)(EFFETS:WaitForChild("Branchement")) -- table des armes et de leurs idees
+local effet, idees = nil :: any, false
 
 local function prendre(n: number)
 	if effet then
-		effet:detruire() -- avant l'arme
+		effet.detruire() -- avant l'arme
 		effet = nil
 	end
 	if arme then
@@ -44,12 +44,13 @@ local function prendre(n: number)
 			d.Range *= ECHELLE -- ScaleTo ne reduit pas les lampes
 		end
 	end
+	local main = m:FindFirstChild("MainDroite", true)
+	if main and main:IsA("Attachment") then
+		PRISE = MAIN * CFrame.new(-m:GetPivot():PointToObjectSpace(main.WorldPosition))
+	end
 	m.Parent = workspace
 	arme = m
-	if AVEC_EFFETS[m.Name] then -- apres ScaleTo : le module mesure l'echelle a la creation
-		effet = (require :: any)(EFFETS:FindFirstChild(m.Name)).creer(m, if idees then AVEC_EFFETS[m.Name] else nil)
-		effet:repos()
-	end
+	effet = Branchement.prendre(m, idees) -- apres ScaleTo, les lampes et Parent ; nil si l'arme n'est pas prete
 end
 
 local contexte = Instance.new("InputContext")
@@ -66,29 +67,49 @@ local function touche(nom: string, code: Enum.KeyCode): InputAction
 end
 local suivante, inspecter = touche("ArmeSuivante", Enum.KeyCode.E), touche("Inspecter", Enum.KeyCode.F)
 local tirer, bascule = touche("Tirer", Enum.KeyCode.MouseLeftButton), touche("Idees", Enum.KeyCode.G)
+local recharge = touche("Recharger", Enum.KeyCode.R)
 contexte.Parent = joueur
+
+-- Idees allumees d'office seulement si l'utilisateur les a choisies pour cette arme ; G change
+local function choisir(n: number)
+	local r = Branchement.ARMES[liste[n].Name]
+	idees = r ~= nil and r.choisi == true
+	prendre(n)
+end
 
 local examen = false
 suivante.Pressed:Connect(function()
 	rang = rang % #liste + 1
-	prendre(rang)
+	choisir(rang)
 end)
 bascule.Pressed:Connect(function()
 	idees = not idees
 	prendre(rang)
 end)
-local dernier = 0
 tirer.Pressed:Connect(function()
-	if effet and os.clock() - dernier > 0.4 then
-		dernier = os.clock()
-		effet:tirer()
+	if effet then
+		local ignorer: { Instance } = { arme :: Instance }
+		if joueur.Character then
+			table.insert(ignorer, joueur.Character)
+		end
+		effet.appuyer(Branchement.viser(ignorer)) -- la cadence est dans la table
+	end
+end)
+tirer.Released:Connect(function() -- le Chalumeau brule tant qu'on tient
+	if effet then
+		effet.lacher()
+	end
+end)
+recharge.Pressed:Connect(function()
+	if effet then
+		effet.recharger()
 	end
 end)
 inspecter.Pressed:Connect(function()
 	examen = not examen
 end)
 
-prendre(1)
+choisir(1)
 
 local pose, avant, retard, pas = PRISE, cam.CFrame, Vector2.zero, 0
 RunService:BindToRenderStep("EssaiArme", Enum.RenderPriority.Camera.Value + 1, function(dt: number)

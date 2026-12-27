@@ -190,3 +190,17 @@ Les six armes et les deux versions améliorées sont montées dans la place de t
 ## A la fin
 
 - Prevenir par SendMessage la discussion « Mettre LASTSTAND a jour sur GitHub » (<discussion>) quand tout est monte, regle et controle : un seul message, avec la liste des fichiers finaux (reglages, effets, fiches, planches). Pas avant.
+
+## Etat au 27/12/2026, apres le tour des effets
+
+- 9 modeles montes, lumiere reglee, planches et fiches dans rendus/<code>/ ; effets des 9 armes dans ServerStorage.Effets et ReplicatedStorage.Effets ; EssaiArme branche (Branchement) avec tenue par MainDroite ; place sauvee version 18.
+- Tirs : seul le Gyroscope de base est choisi (toutes les idees). Les 8 autres attendent le choix de l'utilisateur (planches rendus/en-jeu/tirs-1.png et tirs-2.png).
+- Reste : choix des tirs, memoire par arme, Bonbonne petite en main, avertissements d'images d'effets en console, budget de triangles depasse (Patin 57 272, Bonbonne 44 266, Gyroscopes 34 904), experience privee a verifier, dossier Documents\Armes-envoi a proposer de supprimer, prevenir la discussion GitHub a la fin.
+
+## Choix du 27/12/2026 : tirs
+
+L'utilisateur garde le tir avec les idées pour TOUTES les armes (réponse « Toutes les armes »). `choisi = true` sur les 9 modèles dans `effets/Branchement.luau` et dans les deux copies de la place (ServerStorage.Effets et ReplicatedStorage.Effets).
+
+## Contrôle du 27/12/2026
+
+Mémoire calculée par arme dans `controle/rapport.md` (plafond, surestimé). Fiches complétées d'une section « Relecture ». Reste : fluidité du Croc et de l'Azote avec effets, mémoire réelle ; bloqué tant que la fenêtre Studio est réduite (vue 3D blanche = fenêtre réduite dans la barre des tâches).
