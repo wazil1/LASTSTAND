@@ -1,0 +1,8 @@
+{ "titre":"CATÉNAIRE : sortie et rangement, captures en jeu (4 instants de la sortie, puis le rangement)", "sortie":"sortie-jeu.png", "largeur":430, "cadre":[0.44,0.22,0.56,0.78],
+  "colonnes":["1  Elle arrive","2  Temps fort","3  Elle se pose","4  Prête","5  Rangement"],
+  "lignes":[
+    {"nom":"A  Montée franche","note":"0,66 s · prête à 0,50 s · monte d'en bas, dépasse, s'affaisse","images":["sortie/A-1.jpg","sortie/A-2.jpg","sortie/A-3.jpg","sortie/A-4.jpg","sortie/A-5.jpg"]},
+    {"nom":"B  Pantographe","note":"0,90 s · prête à 0,80 s · arrive de profil, les griffes se déploient d'un coup","images":["sortie/B-1.jpg","sortie/B-2.jpg","sortie/B-3.jpg","sortie/B-4.jpg","sortie/B-5.jpg"]},
+    {"nom":"C  Mise sous tension","note":"1,20 s · prête à 1,02 s · l'index bascule l'interrupteur, les dynamos démarrent","images":["sortie/C-1.jpg","sortie/C-2.jpg","sortie/C-3.jpg","sortie/C-4.jpg","sortie/C-5.jpg"]},
+    {"nom":"D  De l'épaule","note":"1,00 s · prête à 0,84 s · bouche au ciel, puis tombe dans la main gauche","images":["sortie/D-1.jpg","sortie/D-2.jpg","sortie/D-3.jpg","sortie/D-4.jpg","sortie/D-5.jpg"]}
+  ] }

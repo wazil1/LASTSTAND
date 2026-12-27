@@ -1,0 +1,5 @@
+{ "titre":"CROC · étape 1 : les 4 variantes en jeu (avec le bandeau du jeu)", "sortie":"../planche-mains-1-jeu.png", "largeur":700,
+  "cadre":[0.3,0.42,0.7,0.58],
+  "lignes":[
+   {"noms":["A  État actuel","B  Poigne serrée"],"images":["jeu-A.jpg","jeu-B.jpg"]},
+   {"noms":["C  Arme remontée","D  Arme penchée, coude sorti"],"images":["jeu-C.jpg","jeu-D.jpg"]} ] }

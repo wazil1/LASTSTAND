@@ -1,0 +1,8 @@
+{ "titre":"GYROSCOPE + : sortie et rangement, captures en jeu (elle flotte, la main la rattrape)", "sortie":"sortie-jeu-plus.png", "largeur":380, "cadre":[0.5,0.22,0.5,0.78],
+ "colonnes":["1  elle arrive","2  elle flotte au-dessus de la main ouverte","3  elle tourne sur elle-même","4  la main la rattrape","5  rangement : la main s'ouvre, elle retombe"],
+ "lignes":[
+{"nom":"A  Montée sèche, puis elle flotte","note":"0,84 s","images":["sortie-jeu-plus/A1.jpg","sortie-jeu-plus/A2.jpg","sortie-jeu-plus/A3.jpg","sortie-jeu-plus/A4.jpg","sortie-jeu-plus/A5.jpg"]},
+{"nom":"B  Dégainé de la hanche, puis elle flotte","note":"0,94 s","images":["sortie-jeu-plus/B1.jpg","sortie-jeu-plus/B2.jpg","sortie-jeu-plus/B3.jpg","sortie-jeu-plus/B4.jpg","sortie-jeu-plus/B5.jpg"]},
+{"nom":"C  Réveil du gyroscope à l'envers, puis elle flotte","note":"1,28 s","images":["sortie-jeu-plus/C1.jpg","sortie-jeu-plus/C2.jpg","sortie-jeu-plus/C3.jpg","sortie-jeu-plus/C4.jpg","sortie-jeu-plus/C5.jpg"]},
+{"nom":"D  Garde haute, elle s'abat, puis elle flotte","note":"1,14 s","images":["sortie-jeu-plus/D1.jpg","sortie-jeu-plus/D2.jpg","sortie-jeu-plus/D3.jpg","sortie-jeu-plus/D4.jpg","sortie-jeu-plus/D5.jpg"]}
+ ] }

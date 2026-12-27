@@ -1,0 +1,17 @@
+{
+  "titre": "AZOTE : tir (captures en jeu ; le recul se juge surtout sur la vidéo)",
+  "sortie": "tir-jeu-1.png",
+  "largeur": 760,
+  "cadre": [0.5, 0.45, 0.5, 0.55],
+  "colonnes": 2,
+  "lignes": [
+    { "nom": "A  Sec : un coup net, elle revient sans dépasser", "note": "au repos / au sommet du recul",
+      "images": ["captures-citees/plan-tir-1-1.jpg", "captures-citees/plan-tir-1-2.jpg"] },
+    { "nom": "B  Coup de bélier : lourd, la pointe monte, retour lent", "note": "au repos / au sommet du recul",
+      "images": ["captures-citees/plan-tir-1-1.jpg", "captures-citees/plan-tir-2-2.jpg"] },
+    { "nom": "C  Harpon : elle pique en avant, puis le recul", "note": "elle pique (0,045 s) / elle recule (0,13 s)",
+      "images": ["captures-citees/plan-tir-3-1.jpg", "captures-citees/plan-tir-3-2.jpg"] },
+    { "nom": "D  Frisson : elle vrille et vibre après chaque coup", "note": "au repos / au sommet (vrillée)",
+      "images": ["captures-citees/plan-tir-1-1.jpg", "captures-citees/plan-tir-4-2.jpg"] }
+  ]
+}

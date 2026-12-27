@@ -1,0 +1,33 @@
+{
+ "titre": "BONBONNE : la fléchette en vol, 4 essais (captures en jeu juste après le clic, zoom sur le centre)",
+ "sortie": "vol-jeu-4.png",
+ "largeur": 760,
+ "cadre": [
+  0.3,
+  0.33,
+  0.4,
+  0.42
+ ],
+ "lignes": [
+  {
+   "noms": [
+    "A  Sans trait (comme aujourd'hui)",
+    "B  Trait fin, fléchette lente"
+   ],
+   "images": [
+    "vol-jeu-4/A.jpg",
+    "vol-jeu-4/B.jpg"
+   ]
+  },
+  {
+   "noms": [
+    "C  Trait fin, fléchette rapide",
+    "D  Trait large, fléchette lente"
+   ],
+   "images": [
+    "vol-jeu-4/C.jpg",
+    "vol-jeu-4/D.jpg"
+   ]
+  }
+ ]
+}

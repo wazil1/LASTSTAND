@@ -1,0 +1,8 @@
+{ "titre":"CROC · étape 3 : recharge, 2,6 s (captures en jeu)", "sortie":"../planche-recharge-1.png", "largeur":400,
+  "cadre":[0.36,0.02,0.64,0.98],
+  "colonnes":["1.","2.","3.","4.","5."],
+  "lignes":[
+   {"nom":"A  Par le bas","note":"la main sort le tambour vide par le bas, remonte un neuf, le claque","images":["A1.jpg","A2.jpg","A3.jpg","A4.jpg","A5.jpg"]},
+   {"nom":"B  Barillet","note":"il sort sur le côté, la main le lance (deux tours), claque de la paume","images":["B1.jpg","B2.jpg","B3.jpg","B4.jpg","B5.jpg"]},
+   {"nom":"C  Remontoir","note":"pas d'échange : trois crans tirés sous le tambour, les volants repartent","images":["C1.jpg","C2.jpg","C3.jpg","C4.jpg","C5.jpg"]},
+   {"nom":"D  Croc au ciel","note":"arme dressée, le vide tombe, le neuf claqué par dessous, l'arme retombe dans la main","images":["D1.jpg","D2.jpg","D3.jpg","D4.jpg","D5.jpg"]} ] }

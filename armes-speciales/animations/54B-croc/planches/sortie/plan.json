@@ -1,0 +1,8 @@
+{ "titre":"CROC · étape 2 : sortie et rangement (captures en jeu)", "sortie":"../planche-sortie-1.png", "largeur":400,
+  "cadre":[0.36,0.02,0.64,0.98],
+  "colonnes":["1. elle arrive","2.","3.","4. en main","rangement"],
+  "lignes":[
+   {"nom":"A  Montée franche","note":"d'en bas, courte et sèche · 0,6 s","images":["A1.jpg","A2.jpg","A3.jpg","A4.jpg","A5.jpg"]},
+   {"nom":"B  Par le côté","note":"couchée, le tambour passe devant toi · 0,7 s","images":["B1.jpg","B2.jpg","B3.jpg","B4.jpg","B5.jpg"]},
+   {"nom":"C  Croc au ciel","note":"descend de l'épaule, tombe dans la main · 1 s","images":["C1.jpg","C2.jpg","C3.jpg","C4.jpg","C5.jpg"]},
+   {"nom":"D  Tambour lancé","note":"la main gauche le fait tourner d'un tour · 1 s","images":["D1.jpg","D2.jpg","D3.jpg","D4.jpg","D5.jpg"]} ] }

@@ -1,0 +1,64 @@
+{
+ "titre": "BONBONNE : le tir, il souffle dans le tube (captures en jeu, gestes figés)",
+ "sortie": "tir-jeu.png",
+ "largeur": 372,
+ "cadre": [
+  0.33,
+  0.4,
+  0.5,
+  0.6
+ ],
+ "colonnes": [
+  "repos",
+  "l'embout arrive à la bouche",
+  "juste avant",
+  "il souffle",
+  "retour"
+ ],
+ "lignes": [
+  {
+   "nom": "A  Souffle sec : droit à la bouche",
+   "note": "0,48 s : le plus sobre",
+   "images": [
+    "tir-jeu/repos.jpg",
+    "tir-jeu/A-008.jpg",
+    "tir-jeu/A-012.jpg",
+    "tir-jeu/A-016.jpg",
+    "tir-jeu/A-034.jpg"
+   ]
+  },
+  {
+   "nom": "B  Souffle court : à mi-chemin, vif",
+   "note": "0,40 s : l'écran bouge moins",
+   "images": [
+    "tir-jeu/repos.jpg",
+    "tir-jeu/B-006.jpg",
+    "tir-jeu/B-009.jpg",
+    "tir-jeu/B-013.jpg",
+    "tir-jeu/B-028.jpg"
+   ]
+  },
+  {
+   "nom": "C  Coup de fouet : gueule levée, puis elle s'abat",
+   "note": "0,48 s : le plus méchant",
+   "images": [
+    "tir-jeu/repos.jpg",
+    "tir-jeu/C-008.jpg",
+    "tir-jeu/C-011.jpg",
+    "tir-jeu/C-016.jpg",
+    "tir-jeu/C-034.jpg"
+   ]
+  },
+  {
+   "nom": "D  Le serpent crache : bouteille en vue, recul puis coup en avant",
+   "note": "0,48 s : montre la bouteille",
+   "images": [
+    "tir-jeu/repos.jpg",
+    "tir-jeu/D-008.jpg",
+    "tir-jeu/D-012.jpg",
+    "tir-jeu/D-0165.jpg",
+    "tir-jeu/D-035.jpg"
+   ]
+  }
+ ]
+}

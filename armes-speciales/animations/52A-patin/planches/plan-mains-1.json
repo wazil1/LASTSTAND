@@ -1,0 +1,5 @@
+{ "titre":"PATIN : mains et port", "sortie":"planche-mains-1.png", "largeur":760,
+  "cadre":[0.36,0.42,0.64,0.58],
+  "lignes":[
+    {"noms":["A  Etat actuel : main a plat sous la pompe","B  Poigne serree, index tendu, bras rentre"],"images":["captures/mains-A.jpg","captures/mains-B.jpg"]},
+    {"noms":["C  Prise par le cote, coude sorti","D  Arme relevee et penchee, main droite visible"],"images":["captures/mains-C.jpg","captures/mains-D.jpg"]} ] }

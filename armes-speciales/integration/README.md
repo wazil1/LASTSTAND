@@ -2,7 +2,7 @@
 
 Depuis le 27/12/2026, les neuf modèles peuvent être sortis, tenus et tirés **en mission, dans une copie de LAST STAND**, avec leurs effets, et ils blessent et tuent les ennemis. C'est une version d'essai : elle n'est ni dans le jeu publié, ni dans le menu Équipement.
 
-Copie prise le 27/12/2026 à 19 h, pendant le travail. Les mains et les animations étaient en chantier à cette heure.
+Journal et scripts repris le 28/12/2026 à 0 h 30, pendant le travail. Les captures de ce dossier datent du 27/12 à 19 h. Depuis, tout ce qui bouge (arme, mains, gestes) passe par un moteur d'animation : voir `../animations/`.
 
 ## Ouvrir en premier
 
@@ -15,7 +15,7 @@ Copie prise le 27/12/2026 à 19 h, pendant le travail. Les mains et les animatio
 | Fichier | Rôle |
 |---|---|
 | `ETAT.md` | journal de l'intégration (état brut, écrit par l'équipe pour elle-même) |
-| `scripts/ArmesSpeciales.client.luau` | script du joueur : tient l'arme devant la caméra, lit les touches, lance les effets, pose les mains, envoie les tirs au serveur |
+| `scripts/ArmesSpeciales.client.luau` | script du joueur : lit les touches, lance les effets, envoie les tirs au serveur. L'arme, les mains et les gestes sont placés par le moteur de `../animations/commun/` |
 | `scripts/Speciales.luau` | module du serveur : vérifie chaque tir et blesse les ennemis ; table `REGLAGES` des dégâts, portées, chargeurs |
 | `scripts/RETOUCHES-DU-JEU.md` | les quelques lignes ajoutées à trois scripts du jeu (`Combat`, `Combat/Hud`, `Survie`) |
 | `retours-joueur/` | deux séances d'un testeur (une discussion d'assistant IA qui joue et critique), avec ses captures |
@@ -23,7 +23,7 @@ Copie prise le 27/12/2026 à 19 h, pendant le travail. Les mains et les animatio
 
 ## Touches de l'essai
 
-En mission : **5** sortir ou ranger l'arme spéciale, **6** arme suivante, **clic** tirer, **clic droit** viser, **R** recharger, **1 / 2 / molette** revenir aux armes normales. Touches d'essai : **7** tenue du Chalumeau, **8** recul, **9** ne plus mourir, **0** mains.
+En mission : **5** sortir ou ranger l'arme spéciale, **6** arme suivante, **clic** tirer, **clic droit** viser, **R** recharger, **N** inspecter, **1 / 2 / molette** revenir aux armes normales. Touches d'essai : **0** variante suivante du geste en cours de choix, **7** rejouer le geste, **8** ralenti, **9** ne plus mourir.
 
 ## Refaire cet essai ailleurs
 
@@ -33,8 +33,9 @@ Il faut, dans l'ordre :
 2. Les neuf modèles montés, dans `ReplicatedStorage.ArmesSpeciales` : suivre `../roblox/import/README.md`.
 3. Les modules d'effets et `Branchement`, dans `ReplicatedStorage.Effets` : `../roblox/effets/` et `../roblox/studio/effets/Branchement.luau`.
 4. `scripts/ArmesSpeciales.client.luau` comme LocalScript dans `StarterPlayer.StarterPlayerScripts`.
-5. `scripts/Speciales.luau` comme ModuleScript nommé `Speciales`, enfant du script `ServerScriptService.Survie`.
-6. Les retouches de `scripts/RETOUCHES-DU-JEU.md`.
+5. Le moteur d'animation, dans un dossier `ReplicatedStorage.AnimationsSpeciales` : `Moteur`, `Gants`, `Banc` (`../animations/commun/`) et un ModuleScript par arme, nommé par son code (`../animations/<code>/Animations.luau`).
+6. `scripts/Speciales.luau` comme ModuleScript nommé `Speciales`, enfant du script `ServerScriptService.Survie`.
+7. Les retouches de `scripts/RETOUCHES-DU-JEU.md`.
 
 Cette marche à suivre est déduite du journal. Elle n'a pas été rejouée depuis ce dépôt.
 
@@ -44,28 +45,28 @@ Décidé par l'auteur, d'après le journal :
 
 - taille en main : échelle 0,3 ;
 - tenue : Gyroscopes et Bonbonne prennent la tenue proposée, le Patin garde l'ancienne, Caténaire, Croc et Azote ne changent pas ;
-- mains : celles du jeu de base, avec la pose d'une arme du jeu qui ressemble, main gauche posée sur la poignée de l'arme spéciale (pose A choisie sur le Croc, « pareil pour les prochaines »).
+- mains : celles du jeu de base, main gauche posée sur la poignée de l'arme spéciale ;
+- mains, port et gestes, arme par arme et étape par étape : le tableau des choix est dans `../animations/README.md`.
 
 Propositions, jamais acceptées :
 
 - **toutes les valeurs de jeu** (dégâts, portée, cadence, chargeur, recharge, réserve illimitée) ;
 - la façon d'obtenir une arme (aujourd'hui : tout joueur, touche 5) ;
-- la visée, le recul, les marques de couleur sur les cibles ;
-- la tenue réduite et tournée du Chalumeau ;
-- la prise à deux mains de la Bonbonne.
+- la visée, les marques de couleur sur les cibles ;
+- le recul et les gestes des étapes pas encore choisies (`../animations/README.md`).
 
 ## Ce qui manque encore
 
 - Les armes dans le menu Équipement : fiche au catalogue, aperçu, niveau requis, place dans le kit.
 - Les coéquipiers ne voient ni l'arme ni ses effets. Jamais essayé à plusieurs.
-- Gestes des mains (tir, rechargement), sons de tir, manette et tactile.
+- Les gestes qui restent à choisir (`../animations/`), les sons de tir, la manette et le tactile.
 - Les points relevés par le testeur à la séance 2 : tir invisible du Patin et de la Bonbonne, Chalumeau trop faible, clic court qui part en deux coups, arme qui cache la cible en visée.
-- `MODE_ESSAI` (touche 9) est allumé dans `Speciales.luau` : **à mettre à `false` avant toute version jouable**.
+- `MODE_ESSAI` (touche 9) est allumé dans `Speciales.luau` : **à mettre à `false` avant toute version jouable**. Même chose pour `ESSAIS`, en tête de `ArmesSpeciales.client.luau`.
 - Fluidité non mesurée dans le jeu.
 
 ## À savoir pour lire ces notes
 
-- Le journal porte des sections datées du 28/12/2026 : elles ont été écrites le 27/12 au soir, la date est celle notée par l'équipe.
+- Dans le journal, plusieurs sections datées du 28/12/2026 ont été écrites le 27/12 au soir : la date est celle notée par l'équipe.
 - Les ennemis du jeu actuel sont des soldats armés, pas des zombies.
 - Sur les captures, le nom du joueur affiché par le jeu est masqué par un rectangle sombre, en bas à gauche.
 - Absent de ce dépôt : la copie du jeu (`LASTSTAND-copie.rbxl`), le fichier `armes-speciales.rbxm` qui a servi à transporter les modèles d'une place à l'autre (il contient les numéros Roblox privés de l'auteur), les sources du jeu (`sources-v1/`, déjà dans la version publiée) et six planches de comparaison (`planche-*.png`) citées par le journal. Les captures séparées des mêmes essais sont là.

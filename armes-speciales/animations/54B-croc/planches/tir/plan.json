@@ -1,0 +1,6 @@
+{ "titre":"CROC · étape 4 : recul au tir (captures en jeu, arme figée au plus fort du recul)", "sortie":"../planche-tir-1.png", "largeur":640,
+  "cadre":[0.42,0.42,0.98,0.94],
+  "lignes":[
+   {"noms":["Au repos, pour comparer","A  Sec et lourd : recule droit, lève un peu, revient net"],"images":["repos.jpg","A.jpg"]},
+   {"noms":["B  Ruade : la bouche monte haut, l'arme roule et rebondit","C  Morsure : coup droit dans l'épaule (presque pas de montée)…"],"images":["B.jpg","C.jpg"]},
+   {"noms":["C  … puis le croc replonge vers l'avant","D  Une-deux : un coup la jette à droite, le suivant à gauche"],"images":["C2.jpg","D.jpg"]} ] }

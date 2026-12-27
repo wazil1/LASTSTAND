@@ -1,8 +1,8 @@
 # État des armes spéciales
 
-Relevé du 27 décembre 2026, 19 h. Les neuf modèles sont montés, réglés et contrôlés dans la place de test de l'auteur, et **ils sont à l'essai dans une copie du jeu** : on les sort, on tire, ils tuent des ennemis en mission. Ils ne sont pas dans le jeu publié ni dans le menu Équipement. À mettre à jour à chaque changement.
+Relevé du 28 décembre 2026, 0 h 30. Les neuf modèles sont montés, réglés et contrôlés dans la place de test de l'auteur, et **ils sont à l'essai dans une copie du jeu** : on les sort, on tire, ils tuent des ennemis en mission. Ils ne sont pas dans le jeu publié ni dans le menu Équipement. À mettre à jour à chaque changement.
 
-Sources les plus fraîches : `integration/ETAT.md` (journal de l'essai dans le jeu), `roblox/studio/controle/rapport.md` (contrôle final du montage) et `roblox/studio/rendus/<code>/fiche.md` (une fiche par arme).
+Sources les plus fraîches : `animations/README.md` (gestes et mains), `integration/ETAT.md` (journal de l'essai dans le jeu), `roblox/studio/controle/rapport.md` (contrôle final du montage) et `roblox/studio/rendus/<code>/fiche.md` (une fiche par arme).
 
 ## Les quatre niveaux
 
@@ -44,14 +44,25 @@ Les neuf dessins Blender sont **validés** par l'auteur. Les neuf modèles Roblo
 
 ## Dans le jeu : essai sur une copie
 
-Tout est dans `integration/` (commencer par son `README.md`). En bref, au 27/12/2026, 19 h :
+Tout est dans `integration/` (commencer par son `README.md`). En bref :
 
 - Les neuf modèles se sortent en mission (touche 5), se tiennent en vue du joueur à l'échelle 0,3, tirent avec leurs effets et blessent les ennemis par les mêmes chemins que les armes du jeu.
 - Essayé sur une carte (Cap Azur), en solo, quelques minutes. Dégâts constatés par un outil d'essai, pas en visant à la souris.
 - Deux séances d'un testeur : la Caténaire est jugée la mieux intégrée, le Chalumeau la moins bien (flamme trop courte, trop faible).
 - **Décidé par l'auteur** : la tenue en main des Gyroscopes, de la Bonbonne et du Patin ; des mains reprises du jeu de base, posées sur les poignées des armes.
 - **Propositions** : toutes les valeurs de jeu (dégâts, portée, cadence, chargeur), la visée, le recul, la façon d'obtenir une arme.
-- En chantier à cette heure : les mains et les animations.
+- Les mains et les gestes sont en cours : section suivante.
+
+## Gestes et mains
+
+Tout est dans `animations/` (commencer par son `README.md`, qui porte le tableau des choix). En bref, au 28/12/2026, 0 h 30 :
+
+- Un moteur commun place l'arme, des gants articulés et les pièces mobiles, côté client. Les gestes sont écrits en code, un module par arme. Rien n'est publié sur Roblox.
+- L'auteur choisit étape par étape sur 4 variantes, d'après des captures prises en jeu : mains et port, sortie, recharge, tir, visée, repos, inspection, chargeur vide, puis les sons.
+- **Décidé par l'auteur** : mains et port des sept armes ; sortie de six armes (pas la Bonbonne) ; recharge du Croc et de l'Azote ; tir du Croc, de l'Azote et de la Bonbonne ; trait de la fléchette de la Bonbonne.
+- **Pas commencé ou pas choisi** : tout le reste, dont la visée, le repos, l'inspection et les sons de toutes les armes.
+- Les durées, le recul et l'instant où l'on peut tirer sont des propositions.
+- Les gestes ont été jugés sur des instants figés pris en jeu et sur des vidéos que l'équipe n'a pas pu visionner elle-même.
 
 ## Mesures faites
 
@@ -71,7 +82,7 @@ Sur le PC de l'auteur seulement. Le compteur plafonne à 60 images par seconde (
 
 - Aucune arme dans le jeu publié ni dans le menu Équipement : l'essai est une copie locale, avec des valeurs proposées.
 - Aucun essai à plusieurs joueurs : les coéquipiers ne voient ni l'arme ni ses effets.
-- Aucun son de tir, aucun geste des mains, ni manette ni tactile.
+- Aucun son de tir, ni manette ni tactile.
 - Aucune mesure de fluidité dans le jeu, ni sur téléphone.
 - Aucune mémoire réelle arme par arme.
 - Aucun essai d'accès aux fichiers Roblox avec un autre compte que celui de l'auteur (`roblox/ACCES-ROBLOX.md`).
@@ -79,7 +90,7 @@ Sur le PC de l'auteur seulement. Le compteur plafonne à 60 images par seconde (
 
 ## Ce qui reste à faire
 
-1. **Finir l'intégration dans le jeu**, toujours sur une copie : menu Équipement (catalogue, aperçu, niveau requis), vue des coéquipiers, gestes des mains, sons, et les points relevés par le testeur. La liste est dans `integration/README.md`, le détail du jeu dans `DANS-LE-JEU.md`. Il manque un fichier modèle Roblox tout monté (`.rbxm`) par arme dans ce dépôt : les armes montées sont dans les places de l'auteur.
+1. **Finir l'intégration dans le jeu**, toujours sur une copie : menu Équipement (catalogue, aperçu, niveau requis), vue des coéquipiers, sons, et les points relevés par le testeur. Finir les gestes : `animations/README.md`. La liste est dans `integration/README.md`, le détail du jeu dans `DANS-LE-JEU.md`. Il manque un fichier modèle Roblox tout monté (`.rbxm`) par arme dans ce dépôt : les armes montées sont dans les places de l'auteur.
 2. **Corriger les écarts relevés** : lampe rouge du voyant des Gyroscopes (essai et valeurs dans le rapport de contrôle), lumière verte de la Bonbonne (`Shadows = true` sur `Lueur_Gueule`, coût pas mesuré), vue joueur trop blanche de l'Azote.
 3. **Alléger** : sept modèles sur neuf dépassent les 30 000 triangles. Prévoir une version plus légère pour les armes des autres joueurs. Si la mémoire gêne, passer des images de 1024 à 512 (nouveaux envois sur Roblox).
 4. **Mesurer** sur téléphone et dans le vrai jeu, en surveillant les ombres.
@@ -88,4 +99,4 @@ Sur le PC de l'auteur seulement. Le compteur plafonne à 60 images par seconde (
    - la 8ᵉ arme (il en voulait 8, il en a choisi 7 sur 24) ;
    - Patin et Caténaire portent le même numéro (52) et le même élément, Croc et Azote aussi (54) : à différencier et renuméroter ;
    - une flamme plus bleue ou plus longue pour le Chalumeau amélioré (proposée, sans réponse) ;
-   - la tenue réduite et tournée du Chalumeau, et la prise à deux mains de la Bonbonne (essais montrés, sans réponse notée).
+   - les étapes d'animation qui restent, arme par arme (tableau dans `animations/README.md`).

@@ -1,0 +1,5 @@
+{ "titre":"CROC · étape 1 : mains et port (ce que voit le joueur)", "sortie":"../planche-mains-1.png", "largeur":700,
+  "cadre":[0.3,0.42,0.7,0.58],
+  "lignes":[
+   {"noms":["A  État actuel : main à plat sous la poignée","B  Poigne serrée : doigts refermés sur la corde"],"images":["joueur-A.jpg","joueur-B.jpg"]},
+   {"noms":["C  Arme remontée : main droite visible, tambour entier","D  Arme penchée : tambour tourné vers toi, coude sorti"],"images":["joueur-C.jpg","joueur-D.jpg"]} ] }

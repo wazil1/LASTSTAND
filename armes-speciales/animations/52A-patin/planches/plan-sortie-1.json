@@ -1,0 +1,8 @@
+{ "titre":"PATIN : sortie et rangement (captures en jeu)", "sortie":"planche-sortie-1.png", "largeur":470,
+  "cadre":[0.28,0.12,0.72,0.82],
+  "colonnes":["sortie : debut","sortie : milieu","sortie : fin","rangement (ligne D : la main revient a la pompe)"],
+  "lignes":[
+    {"nom":"A  Montee lourde par le bas (0,8 s)","note":"La plus simple et la plus courte","images":["captures/sortie-A1.jpg","captures/sortie-A2.jpg","captures/sortie-A3.jpg","captures/sortie-A5.jpg"]},
+    {"nom":"B  Par la droite, puis coup de pompe (1,15 s)","note":"La main gauche attrape la pompe et la pousse","images":["captures/sortie-B1.jpg","captures/sortie-B2.jpg","captures/sortie-B3.jpg","captures/sortie-B5.jpg"]},
+    {"nom":"C  Tombee de l'epaule (0,95 s)","note":"On voit la dynamo et les hublots de pres","images":["captures/sortie-C1.jpg","captures/sortie-C2.jpg","captures/sortie-C3.jpg","captures/sortie-C5.jpg"]},
+    {"nom":"D  Rearmement du disjoncteur (1,3 s)","note":"La main gauche vient a cote du rail, le pouce rabat le couteau","images":["captures/sortie-D1.jpg","captures/sortie-D2.jpg","captures/sortie-D3.jpg","captures/sortie-D4.jpg"]} ] }

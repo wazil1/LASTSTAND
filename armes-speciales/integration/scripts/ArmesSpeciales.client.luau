@@ -1,233 +1,77 @@
---!strict
--- ARMES SPECIALES (copie de travail, 27/12/2026) : tient une arme speciale en vue joueur pendant une mission.
--- Touches : 5 = sortir ou ranger l'arme speciale ; 6 = arme speciale suivante ; clic = tirer ; clic droit = viser ; R = recharger ;
--- 1 / 2 / molette = revenir aux armes normales ; 7 = tenue (essai) ; 8 = recul (essai) ; 9 = mode d'essai sans mort (copie seulement).
--- L'arme est un modele place dans le monde devant la camera (les particules ne se dessinent pas dans le ViewportFrame du jeu).
--- Effets : ReplicatedStorage.Effets.Branchement (equipe des armes). Degats : serveur, ServerScriptService.Survie.Speciales.
--- Les coequipiers ne voient ni l'arme ni ses effets : pas encore fait.
+--!nonstrict
+-- ARMES SPECIALES (copie de travail) : touches, tirs, effets et etats. CODE COMMUN : seul le chef Studio y touche.
+-- Tout ce qui bouge (tenue, mains, sortie, recharge, tir...) est dans ReplicatedStorage.AnimationsSpeciales : Moteur + un module par arme.
+-- Touches : 5 sortir ou ranger ; 6 arme suivante ; clic tirer ; clic droit viser ; R recharger ; N inspecter ; 1 / 2 / molette armes normales.
+-- Essais (copie seulement) : 0 variante suivante ; 7 rejouer le geste ; 8 ralenti ; 9 sans mort.
+-- Attributs du joueur pour les essais : ArmeVoulueLS (code), AnimEtapeLS, AnimVarianteLS, AnimFigeLS ("sortir:0.35").
 local RunService = game:GetService("RunService")
 local RS = game:GetService("ReplicatedStorage")
+local UIS = game:GetService("UserInputService")
 local joueur = game:GetService("Players").LocalPlayer
-local remote = RS:WaitForChild("ArmeSpeciale") :: RemoteEvent
+local remote = RS:WaitForChild("ArmeSpeciale")
 local dossier = RS:WaitForChild("ArmesSpeciales")
-local Branchement = (require :: any)(RS:WaitForChild("Effets"):WaitForChild("Branchement"))
+local Branchement = require(RS:WaitForChild("Effets"):WaitForChild("Branchement"))
+local Anim = RS:WaitForChild("AnimationsSpeciales")
+local Moteur = require(Anim:WaitForChild("Moteur"))
+local Gants = require(Anim:WaitForChild("Gants"))
 
-local ECHELLE = 0.3
-local MAIN = CFrame.new(0.82, -0.94, -1.39) * CFrame.Angles(math.rad(3), math.rad(5), 0)
-local NOMS: { [string]: string } = {
+local ESSAIS = true -- touches 0, 7, 8 et ligne d'aide : a mettre a false avant toute version jouable
+local NOMS = {
 	["52A-patin"] = "PATIN", ["52C-catenaire"] = "CATENAIRE", ["54B-croc"] = "CROC", ["54C-azote"] = "AZOTE",
 	["55C-bonbonne"] = "BONBONNE", ["57B-chalumeau"] = "CHALUMEAU", ["57B-chalumeau-amelioree"] = "CHALUMEAU +",
 	["58A-gyroscope"] = "GYROSCOPE", ["58A-gyroscope-amelioree"] = "GYROSCOPE +",
 }
--- ESSAIS A FAIRE VALIDER PAR L'UTILISATEUR (retours du joueur-testeur, 27/12). Rien n'est definitif.
--- Interrupteurs : attributs du joueur, poses chez lui seulement. Touche 7 : tenue ancienne / proposee. Touche 8 : recul.
---   TenueProposeeLS = true : chaque arme prend son reglage ci-dessous. Sinon : echelle 0,3 et prise d'origine pour toutes.
---   ReculLS = true : petit recul visuel a chaque tir.
--- decalage : deplacement de la prise, en studs, dans le repere de la camera (droite, haut, arriere). echelle : facteur sur 0,3.
--- recul : { studs vers l'arriere, degres vers le haut, secondes }.
--- TENUE TRANCHEE PAR L'UTILISATEUR (28/12/2026) : Gyroscopes et Bonbonne prennent la tenue proposee d'office ; Patin garde
--- l'ancienne ; Catenaire, Croc et Azote inchanges. Reste en essai (touche 7) : le Chalumeau, a reduire un peu et a tourner.
-local TENUE: { [string]: Vector3 } = {
-	["55C-bonbonne"] = Vector3.new(-0.2, 0.42, 0.25),
-	["58A-gyroscope"] = Vector3.new(0.3, -0.3, -0.45),
-	["58A-gyroscope-amelioree"] = Vector3.new(0.3, -0.3, -0.45),
-}
-local TENUE_PROPOSEE_AU_DEPART = true -- ne concerne plus que le Chalumeau
-local RECUL_AU_DEPART = false
-type Essai = { decalage: Vector3?, echelle: number?, tourne: CFrame?, recul: { number } }
-local ESSAIS: { [string]: Essai } = {
-	["52A-patin"] = { recul = { 0.16, 2.2, 0.28 } },
-	["52C-catenaire"] = { recul = { 0.1, 1.4, 0.2 } },
-	["54B-croc"] = { recul = { 0.2, 3, 0.26 } },
-	["54C-azote"] = { recul = { 0.07, 1, 0.16 } },
-	["55C-bonbonne"] = { recul = { 0.05, 0.8, 0.16 } },
-	["57B-chalumeau"] = { decalage = Vector3.new(0.05, 0.1, -0.1), echelle = 0.82, tourne = CFrame.Angles(0, math.rad(14), math.rad(-8)), recul = { 0.012, 0.15, 0.1 } },
-	["57B-chalumeau-amelioree"] = { decalage = Vector3.new(0.05, 0.1, -0.1), echelle = 0.82, tourne = CFrame.Angles(0, math.rad(14), math.rad(-8)), recul = { 0.016, 0.2, 0.1 } },
-	["58A-gyroscope"] = { recul = { 0.12, 2, 0.22 } },
-	["58A-gyroscope-amelioree"] = { recul = { 0.14, 2.4, 0.24 } },
-}
-joueur:SetAttribute("TenueProposeeLS", TENUE_PROPOSEE_AU_DEPART)
-joueur:SetAttribute("ReculLS", RECUL_AU_DEPART)
-local tirA = -10 -- heure du dernier tir, pour le recul
--- Visee (proposition) : clic droit tenu, l'arme se rapproche du centre. Deplacement en studs (droite, haut, arriere).
-local VISEE = Vector3.new(-0.3, 0.06, 0.1)
-local viseK = 0
-local rechargeA = -10 -- evite deux recharges de suite avant la reponse du serveur
 
--- MAINS (essai, 28/12/2026, a faire choisir par l'utilisateur sur planche de 4). Touche 0 : variante suivante (0 = sans mains).
--- On reprend les mains du jeu de base ET leurs poses : les cinq pieces rigides que ReplicatedStorage.FPS.Rig fabrique
--- (L gant gauche, R gant droit, I index, A manche gauche, C manche droite), copiees depuis PlayerGui...RigLS, et la pose de
--- repos (clip "idle") d'une arme du jeu qui ressemble a l'arme speciale, lue dans ReplicatedStorage.FPS.lsNN.
--- Familles relevees : 29 Olympia / 17 Model 1887 (crosse droite, main droite inclinee de 28 deg) ; 3 M4A1 / 12 SPAS-12
--- (poignee pistolet, main gauche sous le garde-main) ; 44 Striker / 23 AUG / 22 MP7 (poignee avant verticale) ;
--- 6 Desert Eagle / 43 Python (arme de poing, main gauche en coupe).
--- droite / gauche : numero de l'arme du jeu dont on prend la pose de chaque main. snap : attache de l'arme speciale sur
--- laquelle on aligne la main gauche en longueur. d : retouche de l'ensemble ; g : retouche de la main gauche (studs).
-type Prise = { nom: string, droite: number, gauche: number?, snap: string?, bas: number?, k: number?, d: CFrame?, g: Vector3? }
-local ALLONGE = { A = 1.8, C = 1 } -- la manche gauche est allongee pour que son bout sorte de l'ecran
--- Choix de l'utilisateur (28/12/2026) : prise A du Croc (pose de l'Olympia), « mais il faut que la main aille plus bas
--- chercher la poignee qu'on a creee sur l'arme, et fais pareil pour les prochaines ». Regle : la pose vient d'une arme
--- du jeu, puis la main gauche est posee sur la poignee avant de l'arme speciale (attache snap), en hauteur aussi.
--- bas : hauteur du centre du gant par rapport a l'attache (-0.09 = paume sous une poignee couchee ; 0 = poignee debout).
-local MAINS: { [string]: { Prise } } = {
-	["54B-croc"] = { { nom = "Olympia, main sur la poignee cordee", droite = 29, gauche = 29, snap = "MainGauche" } },
-	["52A-patin"] = { { nom = "M60 + pompe du SPAS-12", droite = 38, gauche = 12, snap = "MainGauche" } },
-	["52C-catenaire"] = { { nom = "M4A1 + poignee avant du Striker", droite = 3, gauche = 44, snap = "MainGauche", bas = 0 } },
-	["54C-azote"] = { { nom = "AUG, poignee avant", droite = 23, gauche = 23, snap = "MainGauche", bas = 0 } },
-	["57B-chalumeau"] = { { nom = "M4A1, main sous la coque", droite = 3, gauche = 3, snap = "MainGauche" } },
-	["57B-chalumeau-amelioree"] = { { nom = "M4A1, main sous la coque", droite = 3, gauche = 3, snap = "MainGauche" } },
-	["55C-bonbonne"] = { { nom = "deux mains sous le tube (a inventer)", droite = 3, gauche = 29, snap = "MainGauche", k = 0.6 } }, -- mains reduites : a taille 1 elles cachent l'arme
-	["58A-gyroscope"] = { { nom = "arme de poing, une main", droite = 6 } },
-	["58A-gyroscope-amelioree"] = { { nom = "arme de poing, une main", droite = 6 } },
-}
-local HttpService = game:GetService("HttpService")
-local FPS = RS:WaitForChild("FPS")
-local centres: { [string]: Vector3 }? = nil
-local poses: { [number]: { [string]: CFrame } } = {}
-local function lirePose(n: number): ({ [string]: CFrame }, { [string]: Vector3 })
-	if not centres then
-		local commun = HttpService:JSONDecode((require :: any)(FPS:WaitForChild("common")))
-		local c: { [string]: Vector3 } = {}
-		for tag, g in commun.groups do
-			local lo, hi = Vector3.one * 50, Vector3.one * -50
-			for _, r in g[1] do
-				local p = Vector3.new(r[1], r[2], r[3])
-				lo, hi = lo:Min(p), hi:Max(p)
-			end
-			c[tag] = (lo + hi) / 2
-		end
-		centres = c
-	end
-	if not poses[n] then
-		local data = HttpService:JSONDecode((require :: any)(FPS:WaitForChild(string.format("ls%02d", n))))
-		local cle: any = nil
-		for _, clip in data.clips do
-			if clip.id == "idle" then
-				cle = clip.keys[1]
-			end
-		end
-		local function mat(j: number): CFrame -- ordre des cles de Rig : W L R F B D X I A C
-			return CFrame.new(table.unpack(data.mats[cle[j + 1]]))
-		end
-		local L, R = mat(2), mat(3)
-		poses[n] = { L = L, R = R, I = R * mat(8), A = L * mat(9), C = R * mat(10) }
-	end
-	return poses[n], centres :: { [string]: Vector3 }
-end
-joueur:SetAttribute("MainsVarianteLS", 1)
-local mains: { [string]: BasePart } = {}
-local mainsRel: { [string]: CFrame } = {}
-local mainsModele: Model? = nil
-local function oterMains()
-	if mainsModele then
-		mainsModele:Destroy()
-		mainsModele = nil
-	end
-	table.clear(mains)
-	table.clear(mainsRel)
-end
-local function poserMains(m: Model, nom: string)
-	oterMains()
-	local prises = MAINS[nom]
-	local prise = prises and prises[joueur:GetAttribute("MainsVarianteLS") :: number]
-	local rig = joueur:WaitForChild("PlayerGui"):FindFirstChild("RigLS", true)
-	if not prise or not rig then
-		return
-	end
-	local src: { [string]: BasePart } = {}
-	for _, tag in { "L", "R", "I", "A", "C" } do
-		local p = rig:FindFirstChild(tag)
-		if not (p and p:IsA("BasePart")) then
-			return
-		end
-		src[tag] = p
-	end
-	local pivot = m:GetPivot()
-	local function attache(n: string): Vector3?
-		for _, d in m:GetDescendants() do
-			if d:IsA("Attachment") and d.Name == n then
-				return pivot:PointToObjectSpace(d.WorldPosition)
-			end
-		end
-		return nil
-	end
-	local md = attache("MainDroite")
-	if not md then
-		return
-	end
-	local k = (joueur:GetAttribute("MainsEchelleLS") :: number?) or prise.k or 1
-	local pd, c = lirePose(prise.droite)
-	local gantD = pd.R * c.R -- centre du gant droit dans le repere de l'arme du jeu (origine : sa poignee)
-	-- repere de l'arme du jeu, pose sur l'arme speciale : le gant droit vient sur l'attache MainDroite
-	local F = CFrame.new(md - Vector3.new(0, gantD.Y, gantD.Z) * k) * ((joueur:GetAttribute("MainsEssaiD") :: CFrame?) or prise.d or CFrame.identity)
-	local modele = Instance.new("Model")
-	modele.Name = "MainsSpeciales"
-	local function piece(tag: string, pose: CFrame, decal: Vector3, main: CFrame?): CFrame
-		local w = pose * CFrame.new(c[tag])
-		local rel = F * (w.Rotation + w.Position * k + decal)
-		local p = src[tag]:Clone()
-		p.Size *= k
-		local f = ALLONGE[tag]
-		if f and f ~= 1 and main then -- manche : allongee du cote oppose a la main
-			local long = p.Size.Z
-			local sens = if rel:VectorToObjectSpace(rel.Position - main.Position).Z >= 0 then 1 else -1
-			p.Size = Vector3.new(p.Size.X, p.Size.Y, long * f)
-			rel *= CFrame.new(0, 0, sens * long * (f - 1) / 2)
-		end
-		p.Anchored, p.CanCollide, p.CanQuery, p.CanTouch, p.CastShadow = true, false, false, false, false
-		p.CFrame = pivot * rel
-		p.Parent = modele
-		mains[tag], mainsRel[tag] = p, rel
-		return rel
-	end
-	local droite = piece("R", pd.R, Vector3.zero)
-	piece("I", pd.I, Vector3.zero)
-	piece("C", pd.C, Vector3.zero, droite)
-	if prise.gauche then
-		local pg = lirePose(prise.gauche)
-		local gantG = pg.L * c.L
-		local decal = (joueur:GetAttribute("MainsEssaiG") :: Vector3?) or prise.g or Vector3.zero
-		local cible = prise.snap and attache(prise.snap)
-		if cible then
-			local ici = F:PointToObjectSpace(cible)
-			decal += Vector3.new(0, ici.Y + (prise.bas or -0.09) - gantG.Y * k, ici.Z - gantG.Z * k)
-		end
-		local gauche = piece("L", pg.L, decal)
-		piece("A", pg.A, decal, gauche)
-	end
-	modele.Parent = workspace
-	mainsModele = modele
-end
-
-local liste: { string } = {}
+local liste = {}
 for _, m in dossier:GetChildren() do
 	table.insert(liste, m.Name)
 end
 table.sort(liste)
-
 task.spawn(function() -- les images des armes mettent du temps a arriver : les demander d'avance
 	pcall(function()
 		game:GetService("ContentProvider"):PreloadAsync(dossier:GetChildren())
 	end)
 end)
 
-local rang = 1
-local code: string? = nil
-local arme: Model? = nil
-local effet: any = nil
-local prise = MAIN
-local dernier = 0
-local tenu = false
-local flamme = false -- Chalumeau : la flamme est deja allumee
+local rang, code, mot, effet = 1, nil, nil, nil -- mot : l'arme en main, animee par le Moteur
+local dernier, tenu, flamme = 0, false, false
+local rechargeA = -10
+local pretA = 0 -- heure a partir de laquelle on peut tirer (fin de la sortie)
+local sortant = false -- geste de rangement en cours
+local viseK = 0
+local gants = nil
+local ralenti = 1
+local vues = {} -- armes deja prises pendant cette partie : la premiere prise a son geste
+local demo = nil -- { vise =, vitesse =, course =, vide =, fin = } pendant une demonstration
 
+-- ESSAI EN COURS ---------------------------------------------------------------------------------------------------
+local function essaiDe(nom)
+	local d = Moteur.donnees(nom)
+	if not d or not ESSAIS then
+		return nil
+	end
+	local etape = joueur:GetAttribute("AnimEtapeLS") or d.etape
+	if not etape then
+		return nil
+	end
+	local l = Moteur.lettres(d, nom, etape)
+	local v = joueur:GetAttribute("AnimVarianteLS")
+	if not table.find(l, v) then
+		v = (d.choix and d.choix[etape]) or l[1]
+	end
+	return { etape = etape, variante = v, lettres = l, donnees = d }
+end
+
+-- AFFICHAGE --------------------------------------------------------------------------------------------------------
 local ecran = Instance.new("ScreenGui")
 ecran.Name = "ArmeSpecialeHUD"
 ecran.ResetOnSpawn = false
 ecran.DisplayOrder = 50
+ecran.IgnoreGuiInset = true
 local texte = Instance.new("TextLabel")
 texte.AnchorPoint = Vector2.new(1, 1)
-texte.Position = UDim2.new(1, -36, 1, -4) -- sous le compteur, plus sur l'arme
-texte.Size = UDim2.fromOffset(520, 14)
+texte.Position = UDim2.new(1, -36, 1, -4)
+texte.Size = UDim2.fromOffset(900, 14)
 texte.BackgroundTransparency = 1
 texte.Font = Enum.Font.RobotoMono
 texte.TextSize = 11
@@ -236,6 +80,13 @@ texte.TextStrokeTransparency = 0.4
 texte.TextXAlignment = Enum.TextXAlignment.Right
 texte.Text = ""
 texte.Parent = ecran
+local titre = texte:Clone() -- quelle variante on regarde
+titre.AnchorPoint = Vector2.new(0.5, 0)
+titre.Position = UDim2.new(0.5, 0, 0, 44)
+titre.TextSize = 16
+titre.TextXAlignment = Enum.TextXAlignment.Center
+titre.Size = UDim2.fromOffset(900, 20)
+titre.Parent = ecran
 -- Point de visee : le jeu cache son viseur au clic droit (il compte sur la mire de l'arme normale).
 local point = Instance.new("Frame")
 point.Name = "PointVisee"
@@ -249,75 +100,131 @@ Instance.new("UICorner", point).CornerRadius = UDim.new(1, 0)
 local bord = Instance.new("UIStroke", point)
 bord.Color, bord.Transparency = Color3.new(0, 0, 0), 0.4
 point.Parent = ecran
-ecran.IgnoreGuiInset = true
 ecran.Parent = joueur:WaitForChild("PlayerGui")
 
-local function possible(): boolean
+local function possible()
 	return joueur:GetAttribute("EnMission") ~= nil and joueur:GetAttribute("EtatVie") == "Debout" and joueur.Character ~= nil
 end
+local function libre() -- pas dans un menu ni dans le chat
+	return UIS.MouseBehavior == Enum.MouseBehavior.LockCenter
+end
 
-local function ranger(dire: boolean?)
-	tenu, flamme = false, false
-	oterMains()
+-- PRENDRE ET RANGER ------------------------------------------------------------------------------------------------
+local function ranger(dire) -- tout de suite, sans geste
+	tenu, flamme, sortant, demo = false, false, false, nil
 	if effet then
 		effet.detruire() -- avant l'arme
 		effet = nil
 	end
-	if arme then
-		arme:Destroy()
-		arme = nil
+	if mot then
+		mot.detruire()
+		mot = nil
 	end
 	if code and dire ~= false then
 		remote:FireServer("ranger")
 	end
 	code = nil
 	joueur:SetAttribute("SpecialeNomLS", nil)
-	texte.Text = ""
+	texte.Text, titre.Text = "", ""
+	point.Visible = false
 end
 
-local function prendre(n: number)
+local function mesGants()
+	local rig = joueur:WaitForChild("PlayerGui"):FindFirstChild("RigLS", true)
+	local id = joueur:GetAttribute("PersonnageLS") -- 59 a 62 : la tenue de la classe jouee
+	if type(id) ~= "number" or id < 59 or id > 62 then
+		id = Gants.tenue(rig)
+	end
+	if gants and gants.id ~= id then
+		gants.detruire()
+		gants = nil
+	end
+	if not gants then
+		local ok, g = pcall(Gants.creer, id)
+		if ok then
+			gants = g
+		else
+			warn("Gants des armes speciales : " .. tostring(g))
+		end
+	end
+	return gants
+end
+
+local sansMains = 0
+local prendre
+function prendre(n, sansGeste)
 	ranger(false)
 	if not possible() then
 		return
 	end
 	rang = n
 	local nom = liste[n]
-	local m = (dossier:FindFirstChild(nom) :: Model):Clone()
-	local essai = ESSAIS[nom]
-	local propose = joueur:GetAttribute("TenueProposeeLS") == true
-	-- TenueEssaiLS / EchelleEssaiLS : reglage a la volee pendant un essai (prioritaires)
-	local decalage = joueur:GetAttribute("TenueEssaiLS") or (if propose and essai then essai.decalage else nil) or TENUE[nom] or Vector3.zero
-	local tourne = (joueur:GetAttribute("TourneEssaiLS") :: CFrame?) or (if propose and essai then essai.tourne else nil) or CFrame.identity
-	local echelle = ECHELLE * (joueur:GetAttribute("EchelleEssaiLS") or (if propose and essai then essai.echelle else nil) or 1)
-	m:ScaleTo(echelle)
-	for _, d in m:GetDescendants() do
-		if d:IsA("PointLight") then
-			d.Range *= echelle -- ScaleTo ne reduit pas les lampes
-		elseif d:IsA("BasePart") then
-			d.CanCollide, d.CanQuery, d.CanTouch, d.CastShadow = false, false, false, false
+	local mains = mesGants()
+	local m, erreur = Moteur.creer(nom, { essai = essaiDe(nom), gants = mains })
+	if m and not mains then -- gants pas fabriques (memoire pleine un instant) : on reprend l'arme un peu plus tard, sans rejouer la sortie
+		sansMains += 1
+		if sansMains <= 4 then
+			task.delay(2, function()
+				if code == nom and not gants then
+					prendre(n, true)
+				end
+			end)
 		end
+	elseif mains then
+		sansMains = 0
 	end
-	local main = m:FindFirstChild("MainDroite", true)
-	prise = CFrame.new(decalage) * MAIN * tourne
-	if main and main:IsA("Attachment") then
-		prise = prise * CFrame.new(-m:GetPivot():PointToObjectSpace(main.WorldPosition))
+	if not m then
+		warn("Arme speciale " .. nom .. " : " .. tostring(erreur))
+		return
 	end
+	mot, code = m, nom
 	joueur:SetAttribute("SpecialeNomLS", NOMS[nom] or nom)
-	m:PivotTo(workspace.CurrentCamera.CFrame * prise)
-	m.Parent = workspace
-	arme, code = m, nom
-	effet = Branchement.prendre(m, true) -- apres ScaleTo, les lampes et Parent ; tir "avec les idees", choix de l'utilisateur
+	effet = nil
+	mot.montrer(workspace)
+	effet = Branchement.prendre(mot.arme, true) -- apres ScaleTo, les lampes et Parent ; tir "avec les idees", choix de l'utilisateur
+	mot.effet = effet
+	local premiere = not vues[nom]
+	vues[nom] = true
+	pretA = os.clock() + (if sansGeste then 0 else mot.sortir(premiere))
+	mot.maj(0, workspace.CurrentCamera.CFrame) -- en place avant la premiere image
 	dernier = os.clock()
 	remote:FireServer("prendre", nom)
-	poserMains(m, nom)
 end
 
+-- Range avec son geste, puis fait la suite (arme normale ou arme suivante).
+local function rangerAvecGeste(suite)
+	if sortant then
+		return
+	end
+	tenu = false
+	if effet then
+		effet.lacher()
+		flamme = false
+	end
+	local function fin()
+		sortant = false
+		ranger(suite == nil)
+		if suite then
+			suite()
+		end
+	end
+	if mot and mot.ranger(fin) then
+		sortant = true
+	else
+		fin()
+	end
+end
+
+-- TIRER ET RECHARGER -----------------------------------------------------------------------------------------------
+local function occupe()
+	return sortant or os.clock() < pretA
+end
 local function recharger()
 	local reste, taille = joueur:GetAttribute("SpecialeChargeur"), joueur:GetAttribute("SpecialeTaille")
 	if type(reste) == "number" and type(taille) == "number" and reste >= taille then
 		return -- chargeur plein
 	end
-	if code and effet and not joueur:GetAttribute("SpecialeRecharge") and os.clock() - rechargeA > 0.6 then
+	if code and effet and not occupe() and not joueur:GetAttribute("SpecialeRecharge") and os.clock() - rechargeA > 0.6 then
 		rechargeA = os.clock()
 		effet.lacher()
 		flamme = false
@@ -325,9 +232,16 @@ local function recharger()
 		remote:FireServer("recharger", code)
 	end
 end
+-- Le geste de recharge dure exactement le temps donne par le serveur.
+joueur:GetAttributeChangedSignal("SpecialeRecharge"):Connect(function()
+	local due = joueur:GetAttribute("SpecialeRecharge")
+	if due and mot then
+		mot.recharger(math.max(0.2, due - workspace:GetServerTimeNow()), (joueur:GetAttribute("SpecialeChargeur") or 1) <= 0)
+	end
+end)
 
-local function tirer(): boolean
-	if not (code and arme and effet) or not possible() then
+local function tirer()
+	if not (code and mot and effet) or not possible() or occupe() then
 		return false
 	end
 	if joueur:GetAttribute("SpecialeRecharge") then
@@ -344,80 +258,140 @@ local function tirer(): boolean
 		return false
 	end
 	dernier = os.clock()
-	local ignorer: { Instance } = { arme :: Instance, joueur.Character :: Instance }
 	if not (r.continu and flamme) then
-		effet.appuyer(Branchement.viser(ignorer, 250))
+		if mot.enCours() then
+			mot.stop() -- tirer coupe une inspection
+		end
+		effet.appuyer(Branchement.viser({ mot.arme, joueur.Character }, 250))
 	end
 	flamme = r.continu == true
-	tirA = os.clock()
+	mot.tirer()
 	local c = workspace.CurrentCamera.CFrame
 	remote:FireServer("tir", code, c.Position, c.LookVector)
 	return true
 end
 
+-- DEMONSTRATION de l'etape en cours (touche 7) : le geste seul, sans tirer ni depenser de munitions.
+local function demontrer()
+	if not mot then
+		return
+	end
+	local e = essaiDe(code)
+	local etape = e and e.etape
+	demo = nil
+	if etape == "sortie" then
+		if not mot.ranger(function() if mot then mot.sortir(false) end end) then
+			mot.sortir(false)
+		end
+	elseif etape == "recharge" then
+		mot.recharger(nil, false)
+	elseif etape == "tir" then
+		local m = mot
+		task.spawn(function()
+			for _ = 1, 4 do
+				if mot ~= m then
+					return
+				end
+				effet.appuyer(Branchement.viser({ m.arme, joueur.Character }, 250))
+				m.tirer()
+				task.wait(math.max(0.25, Branchement.ARMES[code].cadence) / ralenti)
+			end
+			if mot == m then
+				effet.lacher()
+			end
+		end)
+	elseif etape == "visee" then
+		demo = { vise = true, fin = os.clock() + 2 }
+	elseif etape == "repos" then
+		demo = { vitesse = 16, fin = os.clock() + 2.5, puis = { vitesse = 23, course = true, fin = os.clock() + 5 } }
+	elseif etape == "inspection" then
+		mot.inspecter()
+	elseif etape == "vide" then
+		demo = { vide = true, fin = os.clock() + 2 }
+	end
+end
+
+-- TOUCHES ----------------------------------------------------------------------------------------------------------
 local contexte = Instance.new("InputContext")
 contexte.Name = "ArmesSpeciales"
 contexte.Priority = 3000
-local function touche(nom: string, ...: Enum.KeyCode): InputAction
+local function touche(nom, k, f)
 	local a = Instance.new("InputAction")
 	a.Name = nom
 	a.Type = Enum.InputActionType.Bool
-	for _, k in { ... } do
-		local b = Instance.new("InputBinding")
-		b.KeyCode = k
-		b.Parent = a
-	end
+	local b = Instance.new("InputBinding")
+	b.KeyCode = k
+	b.Parent = a
 	a.Parent = contexte
-	return a
+	a.Pressed:Connect(f)
 end
-local sortir, suivante = touche("Sortir", Enum.KeyCode.Five), touche("Suivante", Enum.KeyCode.Six)
-local tenueTouche, reculTouche = touche("TenueEssai", Enum.KeyCode.Seven), touche("ReculEssai", Enum.KeyCode.Eight)
-local essaiTouche = touche("EssaiSansMort", Enum.KeyCode.Nine)
-local mainsTouche = touche("MainsEssai", Enum.KeyCode.Zero)
-mainsTouche.Pressed:Connect(function()
-	local n = if code and MAINS[code] then #MAINS[code] else 0
-	joueur:SetAttribute("MainsVarianteLS", ((joueur:GetAttribute("MainsVarianteLS") :: number) + 1) % (n + 1))
-end)
-for _, nom in { "MainsVarianteLS", "MainsEssaiD", "MainsEssaiG", "MainsEchelleLS", "TenueEssaiLS" } do
-	joueur:GetAttributeChangedSignal(nom):Connect(function()
-		if arme and code then
-			prendre(rang) -- reprend l'arme : la prise peut aussi deplacer l'arme
-		end
-	end)
-end
-essaiTouche.Pressed:Connect(function()
-	remote:FireServer("essai")
-end)
-contexte.Parent = joueur
-
-local function libre(): boolean -- pas dans un menu ni dans le chat
-	return game:GetService("UserInputService").MouseBehavior == Enum.MouseBehavior.LockCenter
-end
-sortir.Pressed:Connect(function()
+touche("Sortir", Enum.KeyCode.Five, function()
 	if code then
-		ranger()
+		rangerAvecGeste()
 	elseif possible() and libre() then
 		prendre(rang)
 	end
 end)
-tenueTouche.Pressed:Connect(function()
-	joueur:SetAttribute("TenueProposeeLS", not joueur:GetAttribute("TenueProposeeLS"))
+touche("Suivante", Enum.KeyCode.Six, function()
+	if not (possible() and libre()) then
+		return
+	end
 	if code then
+		local suivant = rang % #liste + 1
+		joueur:SetAttribute("AnimVarianteLS", nil)
+		rangerAvecGeste(function()
+			prendre(suivant)
+		end)
+	else
 		prendre(rang)
 	end
 end)
-reculTouche.Pressed:Connect(function()
-	joueur:SetAttribute("ReculLS", not joueur:GetAttribute("ReculLS"))
-end)
-suivante.Pressed:Connect(function()
-	if possible() and libre() then
-		prendre(if code then rang % #liste + 1 else rang)
+touche("Inspecter", Enum.KeyCode.N, function()
+	if mot and not occupe() and not mot.enCours() and libre() then
+		mot.inspecter()
 	end
 end)
+if ESSAIS then
+	touche("EssaiVariante", Enum.KeyCode.Zero, function()
+		local e = code and essaiDe(code)
+		if e and #e.lettres > 0 then
+			joueur:SetAttribute("AnimVarianteLS", e.lettres[(table.find(e.lettres, e.variante) or 0) % #e.lettres + 1])
+		end
+	end)
+	touche("EssaiRejouer", Enum.KeyCode.Seven, demontrer)
+	touche("EssaiRalenti", Enum.KeyCode.Eight, function()
+		ralenti = if ralenti == 1 then 0.25 else 1
+	end)
+	touche("EssaiSansMort", Enum.KeyCode.Nine, function()
+		remote:FireServer("essai")
+	end)
+	local function reprendre()
+		if code then
+			prendre(rang, true)
+			demontrer()
+		end
+	end
+	joueur:GetAttributeChangedSignal("AnimVarianteLS"):Connect(reprendre)
+	joueur:GetAttributeChangedSignal("AnimEtapeLS"):Connect(reprendre)
+	joueur:GetAttributeChangedSignal("ArmeVoulueLS"):Connect(function()
+		local n = table.find(liste, joueur:GetAttribute("ArmeVoulueLS"))
+		if n and possible() then
+			joueur:SetAttribute("AnimVarianteLS", nil)
+			prendre(n)
+		end
+	end)
+	joueur:GetAttributeChangedSignal("AnimFigeLS"):Connect(function()
+		local q = joueur:GetAttribute("AnimFigeLS")
+		if mot then
+			local nom, t = (q or ""):match("^(%w+):([%d%.]+)$")
+			mot.figer(nom, tonumber(t))
+		end
+	end)
+end
+contexte.Parent = joueur
 -- Clic, R, 1 et 2 sont deja pris par le jeu (ContextActionService dans Combat, qui les absorbe) : une InputAction
--- ne les recoit pas (essaye le 27/12). On les lit donc avec UserInputService, comme le jeu. 5 et 6 sont libres.
-local UIS = game:GetService("UserInputService")
-UIS.InputBegan:Connect(function(entree: InputObject)
+-- ne les recoit pas (essaye le 27/12). On les lit donc avec UserInputService, comme le jeu.
+UIS.InputBegan:Connect(function(entree)
 	if not code then
 		return
 	end
@@ -431,15 +405,15 @@ UIS.InputBegan:Connect(function(entree: InputObject)
 			recharger()
 		end
 	elseif entree.KeyCode == Enum.KeyCode.One or entree.KeyCode == Enum.KeyCode.Two then
-		ranger()
+		rangerAvecGeste()
 	end
 end)
-UIS.InputChanged:Connect(function(entree: InputObject)
+UIS.InputChanged:Connect(function(entree)
 	if code and entree.UserInputType == Enum.UserInputType.MouseWheel and libre() then
-		ranger() -- la molette change d'arme normale : on rend la main au jeu
+		rangerAvecGeste() -- la molette change d'arme normale : on rend la main au jeu
 	end
 end)
-UIS.InputEnded:Connect(function(entree: InputObject)
+UIS.InputEnded:Connect(function(entree)
 	if entree.UserInputType == Enum.UserInputType.MouseButton1 then
 		tenu = false
 		if effet then
@@ -449,9 +423,9 @@ UIS.InputEnded:Connect(function(entree: InputObject)
 	end
 end)
 
--- Marques sur les cibles (proposition) : le serveur date GelLS / VeninLS / FeuLS sur l'ennemi, on le teinte tant que ca dure.
+-- MARQUES SUR LES CIBLES (proposition) : le serveur date GelLS / VeninLS / FeuLS sur l'ennemi, on le teinte tant que ca dure.
 local CS = game:GetService("CollectionService")
-local TEINTES: { { any } } = {
+local TEINTES = {
 	{ "FeuLS", Color3.fromRGB(255, 140, 40) },
 	{ "VeninLS", Color3.fromRGB(110, 255, 90) },
 	{ "GelLS", Color3.fromRGB(120, 220, 255) },
@@ -461,7 +435,7 @@ task.spawn(function()
 		task.wait(0.1)
 		local maintenant = workspace:GetServerTimeNow()
 		for _, modele in CS:GetTagged("MarqueSpecialeLS") do
-			local couleur: Color3? = nil
+			local couleur = nil
 			for _, t in TEINTES do
 				local fin = modele:GetAttribute(t[1])
 				if type(fin) == "number" and fin > maintenant then
@@ -469,19 +443,18 @@ task.spawn(function()
 					break
 				end
 			end
-			local marque = modele:FindFirstChild("MarqueSpecialeLS") :: Highlight?
+			local marque = modele:FindFirstChild("MarqueSpecialeLS")
 			if couleur then
 				if not marque then
-					local h = Instance.new("Highlight")
-					h.Name = "MarqueSpecialeLS"
-					h.DepthMode = Enum.HighlightDepthMode.Occluded
-					h.FillTransparency = 0.55
-					h.OutlineTransparency = 0.15
-					h.Parent = modele
-					marque = h
+					marque = Instance.new("Highlight")
+					marque.Name = "MarqueSpecialeLS"
+					marque.DepthMode = Enum.HighlightDepthMode.Occluded
+					marque.FillTransparency = 0.55
+					marque.OutlineTransparency = 0.15
+					marque.Parent = modele
 				end
-				(marque :: Highlight).FillColor = couleur;
-				(marque :: Highlight).OutlineColor = couleur
+				marque.FillColor = couleur
+				marque.OutlineColor = couleur
 			elseif marque then
 				marque:Destroy()
 			end
@@ -489,7 +462,7 @@ task.spawn(function()
 	end
 end)
 -- Catenaire : arcs vers les ennemis voisins touches (le serveur envoie les points).
-remote.OnClientEvent:Connect(function(quoi: any, depart: any, points: any)
+remote.OnClientEvent:Connect(function(quoi, depart, points)
 	if quoi ~= "arcs" or typeof(depart) ~= "Vector3" or type(points) ~= "table" then
 		return
 	end
@@ -519,11 +492,15 @@ remote.OnClientEvent:Connect(function(quoi: any, depart: any, points: any)
 	end
 end)
 
-local avant, retard, pas = workspace.CurrentCamera.CFrame, Vector2.zero, 0
-RunService:BindToRenderStep("ArmesSpeciales", Enum.RenderPriority.Last.Value, function(dt: number)
-	texte.Text = if joueur:GetAttribute("EssaiSansMortLS") then "MODE ESSAI : sans mort  [9]" else ""
-	local m = arme
-	if not m or not code then
+-- CHAQUE IMAGE -----------------------------------------------------------------------------------------------------
+local avant, retard = workspace.CurrentCamera.CFrame, Vector2.zero
+RunService:BindToRenderStep("ArmesSpeciales", Enum.RenderPriority.Last.Value, function(dt)
+	if not possible() then
+		vues = {} -- nouvelle partie : la premiere prise rejoue son geste
+	end
+	if not mot or not code then
+		texte.Text = if joueur:GetAttribute("EssaiSansMortLS") then "MODE ESSAI : sans mort  [9]" else ""
+		titre.Text = ""
 		point.Visible = false
 		return
 	end
@@ -531,40 +508,38 @@ RunService:BindToRenderStep("ArmesSpeciales", Enum.RenderPriority.Last.Value, fu
 		ranger()
 		return
 	end
-	local r = Branchement.ARMES[code]
 	if tenu and libre() then -- bouton tenu : l'arme retire a sa cadence (proposition)
 		if not tirer() and (joueur:GetAttribute("SpecialeRecharge") or (joueur:GetAttribute("SpecialeChargeur") or 1) <= 0) then
 			effet.lacher()
-		flamme = false
+			flamme = false
 		end
+	end
+	if not mot then
+		return
 	end
 	local cam = workspace.CurrentCamera
 	local rx, ry = (avant:Inverse() * cam.CFrame):ToOrientation()
 	avant = cam.CFrame
 	retard = retard:Lerp(Vector2.new(math.clamp(rx, -0.08, 0.08), math.clamp(ry, -0.08, 0.08)), 1 - math.exp(-10 * dt))
-	local racine = (joueur.Character :: Model):FindFirstChild("HumanoidRootPart") :: BasePart?
+	local racine = joueur.Character:FindFirstChild("HumanoidRootPart")
 	local v = if racine then (racine.AssemblyLinearVelocity * Vector3.new(1, 0, 1)).Magnitude else 0
-	pas += dt * v * 0.55
-	local a = math.min(v / 16, 1) * 0.03
-	local recul = CFrame.identity
-	local essai = ESSAIS[code]
-	if essai and joueur:GetAttribute("ReculLS") == true then
-		local t = (os.clock() - tirA) / essai.recul[3]
-		if t < 1 then
-			local k = (1 - t) * (1 - t) -- part fort, revient doucement
-			recul = CFrame.new(0, 0, essai.recul[1] * k) * CFrame.Angles(math.rad(essai.recul[2]) * k, 0, 0)
-		end
+	if demo and os.clock() > demo.fin then
+		demo = demo.puis
 	end
-	local vise = UIS:IsMouseButtonPressed(Enum.UserInputType.MouseButton2) and libre() and not joueur:GetAttribute("SpecialeRecharge")
+	local d = demo or {}
+	local vise = d.vise or (UIS:IsMouseButtonPressed(Enum.UserInputType.MouseButton2) and libre() and not joueur:GetAttribute("SpecialeRecharge") and not occupe())
 	viseK += ((if vise then 1 else 0) - viseK) * (1 - math.exp(-12 * dt))
-	a *= 1 - 0.7 * viseK
 	point.Visible = viseK > 0.5
-	m:PivotTo(cam.CFrame * CFrame.new(VISEE * viseK) * CFrame.new(math.sin(pas) * a, -math.abs(math.cos(pas)) * a, 0) * CFrame.Angles(-retard.X, -retard.Y, 0) * recul * prise)
-	if mainsModele then
-		local pivot = m:GetPivot()
-		for tag, p in mains do
-			p.CFrame = pivot * mainsRel[tag]
-		end
+	local e = mot.etat
+	e.vise, e.ralenti = viseK, ralenti
+	e.vitesse = d.vitesse or v
+	e.course = d.course or (v > 19 and viseK < 0.3) -- marche 16, course 23
+	e.vide = d.vide or ((joueur:GetAttribute("SpecialeChargeur") or 1) <= 0 and not joueur:GetAttribute("SpecialeRecharge"))
+	mot.maj(dt, cam.CFrame, retard)
+	if ESSAIS and code then
+		local q = essaiDe(code)
+		local x = q and q.variante and Moteur.variantes(q.donnees, code, q.etape)[q.variante]
+		titre.Text = if x then string.format("%s  ·  %s  ·  %s  %s", NOMS[code], Moteur.TITRES[q.etape] or q.etape, q.variante, x.nom or "") else ""
+		texte.Text = string.format("[5] ranger  [6] arme suivante  [0] variante suivante  [7] rejouer  [8] ralenti %s  [9] sans mort %s", if ralenti < 1 then "OUI" else "non", if joueur:GetAttribute("EssaiSansMortLS") then "OUI" else "non")
 	end
-	texte.Text = string.format("[5] ranger  [6] suivante  [7] tenue %s  [8] recul %s  [9] sans mort %s  [0] mains %s", if joueur:GetAttribute("TenueProposeeLS") then "proposee" else "ancienne", if joueur:GetAttribute("ReculLS") then "oui" else "non", if joueur:GetAttribute("EssaiSansMortLS") then "OUI" else "non", tostring(joueur:GetAttribute("MainsVarianteLS")))
 end)

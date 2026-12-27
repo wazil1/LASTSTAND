@@ -1,0 +1,5 @@
+{ "titre":"CROC · étape 1 : les mains de près (vue de contrôle, pas celle du joueur)", "sortie":"../planche-mains-1-pres.png", "largeur":700,
+  "cadre":[0.22,0,0.78,1],
+  "lignes":[
+   {"noms":["A  Main à plat, doigts tendus","B  Doigts refermés, main recalée sur la corde"],"images":["pres-A.jpg","pres-B.jpg"]},
+   {"noms":["C  Comme B, arme plus haute à l'écran","D  Arme penchée, avant-bras qui vient de la gauche"],"images":["pres-C.jpg","pres-D.jpg"]} ] }

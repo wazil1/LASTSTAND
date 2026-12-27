@@ -1,0 +1,33 @@
+{
+ "titre": "BONBONNE : la fléchette en vol, 4 essais (captures en jeu pendant le tir, zoom sur le centre)",
+ "sortie": "vol-jeu.png",
+ "largeur": 760,
+ "cadre": [
+  0.3,
+  0.33,
+  0.4,
+  0.42
+ ],
+ "lignes": [
+  {
+   "noms": [
+    "A  Comme aujourd'hui (0,17 stud)",
+    "B  Grossie 4 fois (0,67 stud)"
+   ],
+   "images": [
+    "vol-jeu/A.jpg",
+    "vol-jeu/B.jpg"
+   ]
+  },
+  {
+   "noms": [
+    "C  Taille d'origine + traînée verte fine",
+    "D  Grossie 3 fois (0,50 stud) + traînée"
+   ],
+   "images": [
+    "vol-jeu/C.jpg",
+    "vol-jeu/D.jpg"
+   ]
+  }
+ ]
+}

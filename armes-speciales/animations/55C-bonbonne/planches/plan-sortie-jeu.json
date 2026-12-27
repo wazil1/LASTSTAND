@@ -1,0 +1,53 @@
+{
+ "titre": "BONBONNE : la sortie de l'arme, 4 façons (captures en jeu, gestes figés, de gauche à droite)",
+ "sortie": "sortie-jeu.png",
+ "largeur": 440,
+ "cadre": [
+  0.3,
+  0.22,
+  0.55,
+  0.78
+ ],
+ "lignes": [
+  {
+   "nom": "A  Montée simple : d'en bas",
+   "note": "0,62 s : la plus sobre",
+   "images": [
+    "sortie-jeu/A-010.jpg",
+    "sortie-jeu/A-020.jpg",
+    "sortie-jeu/A-030.jpg",
+    "sortie-jeu/A-046.jpg"
+   ]
+  },
+  {
+   "nom": "B  En travers : le tube balaie l'écran, la main gauche l'arrête",
+   "note": "0,80 s",
+   "images": [
+    "sortie-jeu/B-012.jpg",
+    "sortie-jeu/B-025.jpg",
+    "sortie-jeu/B-040.jpg",
+    "sortie-jeu/B-058.jpg"
+   ]
+  },
+  {
+   "nom": "C  La bouteille d'abord : tube dressé, il secoue le venin",
+   "note": "1,20 s : montre la bouteille",
+   "images": [
+    "sortie-jeu/C-020.jpg",
+    "sortie-jeu/C-047.jpg",
+    "sortie-jeu/C-092.jpg",
+    "sortie-jeu/C-102.jpg"
+   ]
+  },
+  {
+   "nom": "D  Le serpent frappe : de la hanche, il pique en avant",
+   "note": "0,56 s : la plus méchante",
+   "images": [
+    "sortie-jeu/D-010.jpg",
+    "sortie-jeu/D-018.jpg",
+    "sortie-jeu/D-024.jpg",
+    "sortie-jeu/D-040.jpg"
+   ]
+  }
+ ]
+}

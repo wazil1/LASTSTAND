@@ -1,0 +1,3 @@
+{ "titre":"BONBONNE (B et C corrigées) : mains et port, captures en jeu", "sortie":"mains-jeu.png", "largeur":640, "cadre":[0.5,0.42,0.5,0.52],
+  "lignes":[ {"noms":["A  Petites mains sous le tube (état actuel)","B  Vraies mains, poings serrés"],"images":["mains-jeu/A.jpg","mains-jeu/B.jpg"]},
+             {"noms":["C  Mains écartées, main gauche ouverte","D  Sarbacane : deux mains serrées près de l'embout"],"images":["mains-jeu/C.jpg","mains-jeu/D.jpg"]} ] }

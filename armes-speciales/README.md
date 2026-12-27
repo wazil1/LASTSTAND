@@ -12,7 +12,7 @@ Ce dossier est fait pour être repris par quelqu'un qui n'a pas suivi le travail
 2. [ETAT.md](ETAT.md) : ce qui est validé, vérifié, vu dans Studio ou seulement proposé, et ce qui reste à faire.
 3. [REGLES.md](REGLES.md) : direction artistique, décisions de l'auteur, axes, échelle, limites de Roblox.
 4. [DEMARRER.md](DEMARRER.md) : installer et lancer sur un PC vierge.
-5. [DANS-LE-JEU.md](DANS-LE-JEU.md) : ce qui est prêt et ce qu'il faut construire pour que les armes soient jouables dans le jeu, puis [integration/README.md](integration/README.md) : l'essai déjà fait dans une copie du jeu.
+5. [DANS-LE-JEU.md](DANS-LE-JEU.md) : ce qui est prêt et ce qu'il faut construire pour que les armes soient jouables dans le jeu, puis [integration/README.md](integration/README.md) : l'essai déjà fait dans une copie du jeu, et [animations/README.md](animations/README.md) : les mains et les gestes, en cours.
 6. Le `README.md` puis le `FINI.md` de l'arme qui t'intéresse, dans `armes/`.
 7. [roblox/PIEGES-CONNUS.md](roblox/PIEGES-CONNUS.md) avant de toucher à la conversion ou à Roblox Studio.
 
@@ -45,6 +45,7 @@ Les sept dessins sont validés par l'auteur. Chalumeau et Gyroscope ont un aspec
 | `roblox/effets/` | effets de tir et lueurs, un module Luau par arme | `README.md` |
 | `roblox/studio/` | montage des neuf modèles dans Roblox Studio, notes brutes : fiches par arme, captures, réglages de lumière, rapport de contrôle | `README.md` |
 | `integration/` | les armes à l'essai dans une copie du jeu : journal, scripts ajoutés au jeu, retours d'un testeur, captures | `README.md` |
+| `animations/` | mains et gestes à la première personne : moteur commun, un module par arme, journal des choix, planches | `README.md` |
 
 ## Si tu es une IA
 

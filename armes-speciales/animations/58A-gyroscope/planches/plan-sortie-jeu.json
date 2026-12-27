@@ -1,0 +1,8 @@
+{ "titre":"GYROSCOPE : sortie et rangement, captures en jeu", "sortie":"sortie-jeu.png", "largeur":380, "cadre":[0.5,0.22,0.5,0.78],
+ "colonnes":["1  elle arrive","2","3","4  en place","5  rangement"],
+ "lignes":[
+{"nom":"A  Montée sèche : d'en bas, courte","note":"0,50 s : la plus rapide","images":["sortie-jeu/A1.jpg","sortie-jeu/A2.jpg","sortie-jeu/A3.jpg","sortie-jeu/A4.jpg","sortie-jeu/A5.jpg"]},
+{"nom":"B  Dégainé de la hanche : couchée, puis coup de poignet","note":"0,60 s","images":["sortie-jeu/B1.jpg","sortie-jeu/B2.jpg","sortie-jeu/B3.jpg","sortie-jeu/B4.jpg","sortie-jeu/B5.jpg"]},
+{"nom":"C  Réveil du gyroscope : montée lente, les anneaux tournent puis se calent","note":"0,94 s : la plus lente","images":["sortie-jeu/C1.jpg","sortie-jeu/C2.jpg","sortie-jeu/C3.jpg","sortie-jeu/C4.jpg","sortie-jeu/C5.jpg"]},
+{"nom":"D  Garde haute : bouche au ciel, puis elle s'abat","note":"0,80 s","images":["sortie-jeu/D1.jpg","sortie-jeu/D2.jpg","sortie-jeu/D3.jpg","sortie-jeu/D4.jpg","sortie-jeu/D5.jpg"]}
+ ] }
