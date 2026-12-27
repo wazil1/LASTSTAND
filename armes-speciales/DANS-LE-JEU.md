@@ -1,8 +1,8 @@
 # Mettre les armes spéciales dans le jeu
 
-But : que les sept armes soient jouables dans LAST STAND. **Ce travail n'est pas commencé.** Cette page dit ce qui est prêt, comment le jeu gère ses armes aujourd'hui, et ce qu'il faut construire.
+But : que les sept armes soient jouables dans LAST STAND. **Un premier essai est fait, dans une copie du jeu** (27/12/2026) : les neuf modèles se sortent, tirent et tuent en mission, sans passer par le menu Équipement. Le journal, les scripts et les retours du testeur sont dans [integration/](integration/README.md). Cette page dit ce qui est prêt, comment le jeu gère ses armes, et ce qu'il reste à construire.
 
-Ce qui est écrit sur le jeu vient de la lecture des sources de la version publiée (`src/` dans le ZIP des [versions publiées](https://github.com/wazil1/LASTSTAND/releases)). Rien n'a été essayé dans le jeu.
+Cette page a été écrite avant l'essai, à partir des sources de la version publiée (`src/` dans le ZIP des [versions publiées](https://github.com/wazil1/LASTSTAND/releases)). Quand elle et `integration/ETAT.md` se contredisent, c'est le journal de l'essai qui fait foi : il décrit ce qui a vraiment tourné. Les sections « Ce qui ne colle pas tout seul » et « Ordre conseillé » sont en partie dépassées : l'essai tient l'arme dans le monde devant la caméra, à côté de `Rig.luau`, sans lui donner de numéro LS.
 
 ## Ce qui est prêt pour chaque arme
 

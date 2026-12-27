@@ -1,8 +1,8 @@
 # État des armes spéciales
 
-Relevé du 27 décembre 2026, 17 h, **à la fin du montage dans Roblox Studio**. Les neuf modèles sont montés, réglés et contrôlés dans la place de test de l'auteur. Aucune arme n'est dans le jeu. À mettre à jour à chaque changement.
+Relevé du 27 décembre 2026, 19 h. Les neuf modèles sont montés, réglés et contrôlés dans la place de test de l'auteur, et **ils sont à l'essai dans une copie du jeu** : on les sort, on tire, ils tuent des ennemis en mission. Ils ne sont pas dans le jeu publié ni dans le menu Équipement. À mettre à jour à chaque changement.
 
-Sources les plus fraîches : `roblox/studio/controle/rapport.md` (contrôle final) et `roblox/studio/rendus/<code>/fiche.md` (une fiche par arme).
+Sources les plus fraîches : `integration/ETAT.md` (journal de l'essai dans le jeu), `roblox/studio/controle/rapport.md` (contrôle final du montage) et `roblox/studio/rendus/<code>/fiche.md` (une fiche par arme).
 
 ## Les quatre niveaux
 
@@ -42,6 +42,17 @@ Les neuf dessins Blender sont **validés** par l'auteur. Les neuf modèles Roblo
 - La flamme du Chalumeau et l'ouverture de ses volets avaient été validées en image avant Studio.
 - Sept armes ont été tenues et tirées dans l'essai jouable de la place de test (`roblox/import/EssaiArme.client.luau`). Les deux versions améliorées n'ont pas de capture en jeu.
 
+## Dans le jeu : essai sur une copie
+
+Tout est dans `integration/` (commencer par son `README.md`). En bref, au 27/12/2026, 19 h :
+
+- Les neuf modèles se sortent en mission (touche 5), se tiennent en vue du joueur à l'échelle 0,3, tirent avec leurs effets et blessent les ennemis par les mêmes chemins que les armes du jeu.
+- Essayé sur une carte (Cap Azur), en solo, quelques minutes. Dégâts constatés par un outil d'essai, pas en visant à la souris.
+- Deux séances d'un testeur : la Caténaire est jugée la mieux intégrée, le Chalumeau la moins bien (flamme trop courte, trop faible).
+- **Décidé par l'auteur** : la tenue en main des Gyroscopes, de la Bonbonne et du Patin ; des mains reprises du jeu de base, posées sur les poignées des armes.
+- **Propositions** : toutes les valeurs de jeu (dégâts, portée, cadence, chargeur), la visée, le recul, la façon d'obtenir une arme.
+- En chantier à cette heure : les mains et les animations.
+
 ## Mesures faites
 
 Sur le PC de l'auteur seulement. Le compteur plafonne à 60 images par seconde (limite de l'écran) : la marge n'est pas connue. Tout est dans `roblox/studio/controle/rapport.md`.
@@ -58,21 +69,23 @@ Sur le PC de l'auteur seulement. Le compteur plafonne à 60 images par seconde (
 
 ## Ce qui n'a jamais été fait
 
-- Aucune arme dans le vrai jeu : ni prise en main avec des bras, ni munitions, ni dégâts, ni sons.
-- Aucune mesure sur téléphone, ni avec plusieurs joueurs, des zombies et le terrain chargé.
+- Aucune arme dans le jeu publié ni dans le menu Équipement : l'essai est une copie locale, avec des valeurs proposées.
+- Aucun essai à plusieurs joueurs : les coéquipiers ne voient ni l'arme ni ses effets.
+- Aucun son de tir, aucun geste des mains, ni manette ni tactile.
+- Aucune mesure de fluidité dans le jeu, ni sur téléphone.
 - Aucune mémoire réelle arme par arme.
 - Aucun essai d'accès aux fichiers Roblox avec un autre compte que celui de l'auteur (`roblox/ACCES-ROBLOX.md`).
 - La chaîne de conversion (`roblox/outils/`) n'a pas été relancée en entier depuis une copie de ce dépôt.
 
 ## Ce qui reste à faire
 
-1. **Mettre les armes dans le jeu**, sur une copie : prise en main en première personne, tir, munitions, rechargement, dégâts, sons. Tout est détaillé dans `DANS-LE-JEU.md`. Il manque un fichier modèle Roblox tout monté (`.rbxm`) par arme : les armes montées sont dans la place de test de l'auteur.
+1. **Finir l'intégration dans le jeu**, toujours sur une copie : menu Équipement (catalogue, aperçu, niveau requis), vue des coéquipiers, gestes des mains, sons, et les points relevés par le testeur. La liste est dans `integration/README.md`, le détail du jeu dans `DANS-LE-JEU.md`. Il manque un fichier modèle Roblox tout monté (`.rbxm`) par arme dans ce dépôt : les armes montées sont dans les places de l'auteur.
 2. **Corriger les écarts relevés** : lampe rouge du voyant des Gyroscopes (essai et valeurs dans le rapport de contrôle), lumière verte de la Bonbonne (`Shadows = true` sur `Lueur_Gueule`, coût pas mesuré), vue joueur trop blanche de l'Azote.
 3. **Alléger** : sept modèles sur neuf dépassent les 30 000 triangles. Prévoir une version plus légère pour les armes des autres joueurs. Si la mémoire gêne, passer des images de 1024 à 512 (nouveaux envois sur Roblox).
 4. **Mesurer** sur téléphone et dans le vrai jeu, en surveillant les ombres.
-5. **Régler les chiffres de jeu** : dégâts, munitions, cadence, portée.
+5. **Faire choisir les chiffres de jeu** par l'auteur : dégâts, munitions, cadence, portée. Les valeurs proposées sont dans `integration/scripts/Speciales.luau`.
 6. **Décisions en attente de l'auteur** :
    - la 8ᵉ arme (il en voulait 8, il en a choisi 7 sur 24) ;
    - Patin et Caténaire portent le même numéro (52) et le même élément, Croc et Azote aussi (54) : à différencier et renuméroter ;
    - une flamme plus bleue ou plus longue pour le Chalumeau amélioré (proposée, sans réponse) ;
-   - la taille des armes en main (0,3 à l'essai ; la Bonbonne paraît petite).
+   - la tenue réduite et tournée du Chalumeau, et la prise à deux mains de la Bonbonne (essais montrés, sans réponse notée).

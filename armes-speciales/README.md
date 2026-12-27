@@ -1,8 +1,8 @@
 # LAST STAND · Armes spéciales
 
-Sept armes spéciales pour **LAST STAND**, un jeu de tir contre des zombies sur Roblox. Chaque arme est dessinée dans Blender par un script Python, puis convertie en modèle léger pour Roblox, avec ses effets de tir.
+Sept armes spéciales pour **LAST STAND**, un jeu de tir de survie par vagues sur Roblox. Chaque arme est dessinée dans Blender par un script Python, puis convertie en modèle léger pour Roblox, avec ses effets de tir.
 
-**Les armes ne sont pas encore dans le jeu.** Le jeu lui-même est dans les [versions publiées](https://github.com/wazil1/LASTSTAND/releases) du dépôt.
+**Les armes sont à l'essai dans une copie du jeu, pas dans le jeu publié.** On peut les sortir, tirer et tuer des ennemis en mission ; elles ne sont pas encore dans le menu Équipement (dossier [integration/](integration/)). Le jeu lui-même est dans les [versions publiées](https://github.com/wazil1/LASTSTAND/releases) du dépôt.
 
 Ce dossier est fait pour être repris par quelqu'un qui n'a pas suivi le travail, avec ou sans IA. Tout ce qu'il faut savoir est écrit ici, en français.
 
@@ -12,7 +12,7 @@ Ce dossier est fait pour être repris par quelqu'un qui n'a pas suivi le travail
 2. [ETAT.md](ETAT.md) : ce qui est validé, vérifié, vu dans Studio ou seulement proposé, et ce qui reste à faire.
 3. [REGLES.md](REGLES.md) : direction artistique, décisions de l'auteur, axes, échelle, limites de Roblox.
 4. [DEMARRER.md](DEMARRER.md) : installer et lancer sur un PC vierge.
-5. [DANS-LE-JEU.md](DANS-LE-JEU.md) : ce qui est prêt et ce qu'il faut construire pour que les armes soient jouables dans le jeu.
+5. [DANS-LE-JEU.md](DANS-LE-JEU.md) : ce qui est prêt et ce qu'il faut construire pour que les armes soient jouables dans le jeu, puis [integration/README.md](integration/README.md) : l'essai déjà fait dans une copie du jeu.
 6. Le `README.md` puis le `FINI.md` de l'arme qui t'intéresse, dans `armes/`.
 7. [roblox/PIEGES-CONNUS.md](roblox/PIEGES-CONNUS.md) avant de toucher à la conversion ou à Roblox Studio.
 
@@ -43,7 +43,8 @@ Les sept dessins sont validés par l'auteur. Chalumeau et Gyroscope ont un aspec
 | `roblox/outils/` | la chaîne de conversion Blender vers Roblox | `README.md` |
 | `roblox/import/` | ce qu'on met dans Roblox : modèles `.fbx`, fiches, images, script de montage | `README.md` |
 | `roblox/effets/` | effets de tir et lueurs, un module Luau par arme | `README.md` |
-| `roblox/studio/` | travail en cours dans Roblox Studio, état brut : fiches par arme, captures, réglages de lumière | `README.md` |
+| `roblox/studio/` | montage des neuf modèles dans Roblox Studio, notes brutes : fiches par arme, captures, réglages de lumière, rapport de contrôle | `README.md` |
+| `integration/` | les armes à l'essai dans une copie du jeu : journal, scripts ajoutés au jeu, retours d'un testeur, captures | `README.md` |
 
 ## Si tu es une IA
 
@@ -61,6 +62,6 @@ Les sept dessins sont validés par l'auteur. Chalumeau et Gyroscope ont un aspec
 - Les essais, variantes refusées et anciennes versions de chaque arme.
 - Les fichiers de travail de la conversion (`.blend`, images intermédiaires) : `roblox/outils/` les refabrique.
 - Les numéros Roblox des images et des modèles déjà envoyés : ils appartiennent au compte de l'auteur ([roblox/ACCES-ROBLOX.md](roblox/ACCES-ROBLOX.md)).
-- La place Roblox de test, où les armes sont montées.
+- La place Roblox de test, où les armes sont montées, et la copie du jeu où elles sont à l'essai.
 
 Tout ce qui est ici a été fabriqué pour le projet : aucune image ni aucun modèle ne vient d'ailleurs. Les plugins Blender (licence GPL) sont seulement appelés, pas copiés.
