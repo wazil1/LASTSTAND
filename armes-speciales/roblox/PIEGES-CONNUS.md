@@ -1,5 +1,7 @@
 # Pièges connus
 
+> **Note du 29/12/2026.** Le Chalumeau (57B, base et amélioré) a été abandonné par l'auteur et retiré du dépôt. Ce texte le cite encore, tel qu'il a été écrit : les fichiers `57B-…` dont il parle n'existent plus ici. Il reste six armes et sept modèles.
+
 Chaque ligne est un problème réellement rencontré pendant la conversion ou le montage : problème, cause, solution, puis entre parenthèses où la solution a été vérifiée. À lire avant de toucher à `roblox/`. Les chemins sont relatifs à `roblox/`. Ajouter une ligne à chaque nouveau piège compris.
 
 Difficultés de dessin, arme par arme : `armes/<code>/DIFFICULTES.md`. Histoire de la conversion : `DIFFICULTES-CONVERSION.md`.

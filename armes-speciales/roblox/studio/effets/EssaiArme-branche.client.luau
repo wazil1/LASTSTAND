@@ -89,7 +89,7 @@ tirer.Pressed:Connect(function()
 		effet.appuyer(Branchement.viser(ignorer)) -- la cadence est dans la table
 	end
 end)
-tirer.Released:Connect(function() -- le Chalumeau brule tant qu'on tient
+tirer.Released:Connect(function() -- tir continu : dure tant qu'on tient
 	if effet then
 		effet.lacher()
 	end

@@ -1,5 +1,7 @@
 # Consignes communes de l'équipe Studio
 
+> **Note du 29/12/2026.** Le Chalumeau (57B, base et amélioré) a été abandonné par l'auteur et retiré du dépôt. Ce texte le cite encore, tel qu'il a été écrit : les fichiers `57B-…` dont il parle n'existent plus ici. Il reste six armes et sept modèles.
+
 But : monter les armes de LASTSTAND dans la place de test Roblox, fidèles aux images validées par l'utilisateur. Le Gyroscope (58A) est fait et sert de modèle : `rendus/58A-gyroscope/comparaison.png`. Chemins relatifs à `roblox/studio/` sauf indication.
 
 ## Avant de commencer

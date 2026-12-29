@@ -27,7 +27,7 @@ local SECOURS: { [string]: string } = {
 	eclat_1 = "rbxasset://textures/particles/sparkles_main.dds",
 }
 
--- ===== BLOC COMMUN (le même dans 54B, 54C, 55C, 57B et 58A) =====
+-- ===== BLOC COMMUN (le même dans 54B, 54C, 55C et 58A) =====
 
 local RunService = game:GetService("RunService")
 

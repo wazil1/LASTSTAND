@@ -14,4 +14,4 @@ Les 1 408 scripts extraits se trouvent dans le dossier **src** du ZIP. Le fichie
 
 ## Armes spéciales (en cours)
 
-Sept armes spéciales sont en préparation dans le dossier [armes-speciales](armes-speciales/) : dessins Blender, modèles pour Roblox et effets de tir. Elles sont à l'essai dans une copie du jeu, pas encore dans la version publiée. Pour reprendre ce travail, avec ou sans IA, commencer par [armes-speciales/README.md](armes-speciales/README.md).
+Six armes spéciales sont en préparation dans le dossier [armes-speciales](armes-speciales/) : dessins Blender, modèles pour Roblox et effets de tir. Elles sont à l'essai dans une copie du jeu, pas encore dans la version publiée. Pour reprendre ce travail, avec ou sans IA, commencer par [armes-speciales/README.md](armes-speciales/README.md).

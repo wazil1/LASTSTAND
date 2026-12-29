@@ -1,5 +1,7 @@
 # Contrôle des armes dans Studio
 
+> **Note du 29/12/2026.** Le Chalumeau (57B, base et amélioré) a été abandonné par l'auteur et retiré du dépôt. Ce texte le cite encore, tel qu'il a été écrit : les fichiers `57B-…` dont il parle n'existent plus ici. Il reste six armes et sept modèles.
+
 Tenu par `studio-controle`, au 27/12/2026, troisième passage (fluidité et mémoire en jeu du Croc, de l'Azote et du Patin).
 
 Structure : `Montage.verifier` relancé après les essais en jeu sur les neuf armes, 0 écart partout, aucun script. « Équipe » : chiffres de leur fiche, pas refaits par moi. Appels de dessin et images par seconde : effets au repos, sauf mention.

@@ -1,5 +1,7 @@
 # Montage des armes dans Roblox Studio : plan
 
+> **Note du 29/12/2026.** Le Chalumeau (57B, base et amélioré) a été abandonné par l'auteur et retiré du dépôt. Ce texte le cite encore, tel qu'il a été écrit : les fichiers `57B-…` dont il parle n'existent plus ici. Il reste six armes et sept modèles.
+
 Écrit le 26/12/2026 à 23 h 25 par le chef de l'équipe Studio. **En attente** : rien n'est ouvert, rien n'est envoyé, Studio n'a pas été touché.
 
 Départ : message de `roblox-armes` disant que son travail est fini, ou demande directe de l'utilisateur.

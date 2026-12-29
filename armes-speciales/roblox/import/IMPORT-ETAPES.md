@@ -28,7 +28,7 @@
 | 58A-gyroscope | 2,5 Mo | 38 | 24,2 Mo | 34472 |
 | **Total des 6** | **16,4 Mo** | **231** | **160,4 Mo** | |
 
-Les images communes ne sont comptées qu'une fois dans le total. Chiffres à jour : `total.json`. Le Chalumeau (2 versions) n'est pas compté ici.
+Les images communes ne sont comptées qu'une fois dans le total. Chiffres à jour : `total.json`.
 Pour un premier essai, **une seule arme suffit**.
 
 ## Limites et coûts (doc officielle, version du 18/12/2026)

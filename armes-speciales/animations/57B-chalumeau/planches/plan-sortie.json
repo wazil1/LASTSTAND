@@ -1,7 +1,0 @@
-{"titre":"CHALUMEAU : étape 2, sortie de l'arme (captures en jeu, de gauche à droite)","sortie":"planche-sortie.png","largeur":430,"cadre":[0.3,0.12,0.7,0.82],
-"lignes":[
-{"nom":"A  Levée lourde","note":"monte du bas, dépasse un peu, s'affaisse ; la main gauche empoigne (0,95 s)","images":["captures/sortie-A1.jpg","captures/sortie-A2.jpg","captures/sortie-A3.jpg","captures/sortie-repos.jpg"]},
-{"nom":"B  Vrille","note":"arrive couchée par la droite, se redresse d'un coup de poignet (0,75 s)","images":["captures/sortie-B1.jpg","captures/sortie-B2.jpg","captures/sortie-B3.jpg","captures/sortie-repos.jpg"]},
-{"nom":"C  Coup de gaz","note":"bouche en l'air, les volets s'ouvrent et claquent, puis elle se couche (1,25 s)","images":["captures/sortie-C1.jpg","captures/sortie-C2.jpg","captures/sortie-C3.jpg","captures/sortie-repos.jpg"]},
-{"nom":"D  De l'épaule","note":"bascule d'en haut à droite et tombe dans la main gauche (1,0 s)","images":["captures/sortie-D1.jpg","captures/sortie-D2.jpg","captures/sortie-D3.jpg","captures/sortie-repos.jpg"]},
-{"nom":"Chalumeau +","note":"mêmes gestes (ici B, C, D) ; ses volets s'ouvrent l'un après l'autre, en vague","images":["captures/sortie-Bplus.jpg","captures/sortie-Cplus.jpg","captures/sortie-Dplus.jpg"]}]}

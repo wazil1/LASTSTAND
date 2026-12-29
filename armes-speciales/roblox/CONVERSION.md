@@ -2,6 +2,8 @@
 
 # Armes de LASTSTAND vers Roblox
 
+> **Note du 29/12/2026.** Le Chalumeau (57B, base et amélioré) a été abandonné par l'auteur et retiré du dépôt. Ce texte le cite encore, tel qu'il a été écrit : les fichiers `57B-…` dont il parle n'existent plus ici. Il reste six armes et sept modèles.
+
 **État (2026-12-26) : conversion locale en cours, avec l'accord de l'utilisateur. Ordre : Croc, Gyroscope (2 versions), Caténaire, Patin, Azote (corps F), Chalumeau (2 aspects). La Bonbonne, finie à 23 h 30, passe après les six autres. Rien n'a été envoyé sur Roblox : chaque envoi demande un nouvel accord.**
 
 ## Démarrer une arme
@@ -68,7 +70,7 @@ Si `arme.py` change en route, recommencer à l'étape 1. `alleger.py` garde une 
 
 `$env:AUDIT='1'` puis `deplier.ps1` : liste les copies mal placées sans rien écrire.
 
-Deux aspects sur les mêmes formes (Gyroscope, Chalumeau) : la recette `-amelioree` reprend la recette de base ; copier `leger.blend`, `uv/`, `empreinte.txt` et `effets.blend`, puis ne recuire que les images qui changent.
+Deux aspects sur les mêmes formes (Gyroscope) : la recette `-amelioree` reprend la recette de base ; copier `leger.blend`, `uv/`, `empreinte.txt` et `effets.blend`, puis ne recuire que les images qui changent.
 
 ## Budget
 Environ 30 000 triangles pour l'arme en main, 20 000 au plus par pièce. Une seule arme est vue de près à la fois. Version plus légère à prévoir pour les armes des autres joueurs.

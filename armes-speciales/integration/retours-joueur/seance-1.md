@@ -1,5 +1,7 @@
 # Retour joueur — séance 1 (27/12/2026)
 
+> **Note du 29/12/2026.** Le Chalumeau (57B, base et amélioré) a été abandonné par l'auteur et retiré du dépôt. Ce texte le cite encore, tel qu'il a été écrit : les fichiers `57B-…` dont il parle n'existent plus ici. Il reste six armes et sept modèles.
+
 Copie `LASTSTAND-copie.rbxl`, carte Cap Azur, Classe 1 (M4A1 · M9 · Couteau), seul.
 6 parties jouées, toutes perdues à la vague 1 en 40 à 45 s. Captures : `seance-1-captures/`.
 

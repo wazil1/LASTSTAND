@@ -1,5 +1,7 @@
 # Accès aux fichiers déjà envoyés sur Roblox
 
+> **Note du 29/12/2026.** Le Chalumeau (57B, base et amélioré) a été abandonné par l'auteur et retiré du dépôt. Ce texte le cite encore, tel qu'il a été écrit : les fichiers `57B-…` dont il parle n'existent plus ici. Il reste six armes et sept modèles.
+
 ## Ce qui a été envoyé
 
 Le 27/12/2026, l'auteur du projet a accepté l'envoi, sur **son compte Roblox personnel** (pas un groupe), des 9 modèles, de leurs images et des images d'effets : 320 fichiers d'après les listes d'envoi de l'équipe, sans les 3 images de métal entièrement noires. 16 images recuites ont été renvoyées ensuite (`REMPLACEMENTS.md`), soit **336 fichiers** au contrôle final (`studio/controle/rapport.md`). Chaque envoi a été fait en **« Restricted »** (privé), et l'auteur a aussi activé lui-même le réglage Asset Privacy de son compte.

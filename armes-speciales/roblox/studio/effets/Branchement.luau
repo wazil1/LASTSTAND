@@ -17,7 +17,6 @@ type Reglage = {
 	coups: number?, -- chargeur de démonstration, pour les idées liées aux munitions
 }
 local GYROSCOPE = { anneaux = true, disque = true, courant = true, bagues = true, detente = true, charge = true, bille = true }
-local CHALUMEAU = { tourbillon = true, ouies = true, detente = true }
 
 local ARMES: { [string]: Reglage } = {
 	["52A-patin"] = {
@@ -43,8 +42,6 @@ local ARMES: { [string]: Reglage } = {
 			brume = true, vol = true, eclats = true, flaque = true, machoire = true,
 		},
 	},
-	["57B-chalumeau"] = { prete = true, choisi = true, cadence = 0, continu = true, idees = CHALUMEAU },
-	["57B-chalumeau-amelioree"] = { prete = true, choisi = true, cadence = 0, continu = true, module = "57B-chalumeau", idees = CHALUMEAU },
 	["58A-gyroscope"] = { prete = true, choisi = true, cadence = 0.4, idees = GYROSCOPE },
 	["58A-gyroscope-amelioree"] = { prete = true, choisi = true, cadence = 0.4, module = "58A-gyroscope", reglages = { forceTube = 0.4, forceLampesTrou = 0.6 }, idees = GYROSCOPE },
 }

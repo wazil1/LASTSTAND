@@ -1,6 +1,6 @@
 -- Montre une arme avec ses effets en mode edition (gravite-feu). Les modules s'animent sur PreSimulation, qui ne tourne pas en edition :
 -- on les avance a la main, camera deja en place pour les halos. Effets clones a neuf, car require garde l'ancienne version.
---   require(ServerStorage.GraviteFeu.Montrer).avec("57B-chalumeau", "droite", 83.93, camera, cible, 2, true)   -- true : tire
+--   require(ServerStorage.GraviteFeu.Montrer).avec("58A-gyroscope-amelioree", "droite", 47.75, camera, cible, 2, true)   -- true : tire
 local RunService = game:GetService("RunService")
 local M = {}
 function M.avec(code, cote, focale, camera, cible, duree, tirer)

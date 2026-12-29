@@ -7,7 +7,7 @@
 | LS 01 à LS 50 | les 50 armes déjà dans le jeu, numérotées |
 | LS 51 à LS 58 | les armes spéciales. Trois propositions (A, B, C) ont été dessinées par numéro, soit 24 ; l'auteur en a retenu 7 |
 | `52A`, `54B`... | le code d'une arme spéciale : son numéro LS et la lettre de la proposition retenue |
-| aspect de base, aspect amélioré | deux habillages de la même arme (Chalumeau, Gyroscope). Comment le joueur passe de l'un à l'autre n'est pas décidé |
+| aspect de base, aspect amélioré | deux habillages de la même arme (Gyroscope). Comment le joueur passe de l'un à l'autre n'est pas décidé |
 | « camo » | camouflage : habillage spécial d'une arme, à la façon de Call of Duty |
 | « 115 » | marquage tiré de Call of Duty Zombies, refusé par l'auteur et remplacé par « 750 V » |
 | pistolet laser de Black Ops 2 | l'arme de poing de Call of Duty qui a servi de référence pour la tenue à une main du Gyroscope |
@@ -28,7 +28,6 @@
 | `hero` | la vue principale d'une arme, de trois quarts |
 | `d1`, `d2`... | gros plans |
 | `gauche`, `joueur` | côté gauche, et vue du joueur en jeu. Rendues en miroir : ne rien en tirer |
-| `oA`, `qB`, `pE`, `pF` | versions du Chalumeau : `oA` base, `qB` améliorée, `pE` et `pF` en train de tirer. Le chiffre qui suit est l'angle de vue (2 trois quarts avant, 3 trois quarts arrière, 4 côté gauche, 5 côté droit) |
 | `p52A()`, `p54B()`, `p55S()`, `harpon()`, `arme()` | la fonction qui construit l'arme, dans son `arme.py`. Les noms viennent de l'histoire de chaque arme |
 | `Ech` | nombre d'échantillons du rendu : plus il est grand, plus l'image est propre et lente |
 | planche | une image qui en colle plusieurs, pour comparer |

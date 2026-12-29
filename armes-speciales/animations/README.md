@@ -13,7 +13,6 @@ Les gestes des armes vues par le joueur : mains, sortie, recharge, recul, visée
 | Croc (`54B-croc`) | **B** | **C** | **D** | **D** |  |  |  |  | visee |
 | Azote (`54C-azote`) | **B** | **B** | **B** | **C** |  |  |  |  | visee |
 | Bonbonne (`55C-bonbonne`) | **C** |  |  | **A** |  |  |  |  | sortie |
-| Chalumeau (`57B-chalumeau`) | **B** | **C** |  |  |  |  |  |  | recharge |
 | Gyroscope (`58A-gyroscope`) | **B** | **B** |  |  |  |  |  |  | recharge |
 
 Ordre des étapes : mains, sortie, recharge, tir, visée, repos, inspection, vide, puis les sons. Le détail de chaque choix, avec les mots exacts de l'auteur, est dans `<code>/SUIVI.md`.
@@ -39,13 +38,13 @@ Ordre des étapes : mains, sortie, recharge, tir, visée, repos, inspection, vid
 | `banc2.ps1`, `tour.ps1` | Banc dans une deuxième fenêtre Studio ; file d'attente quand plusieurs agents partagent Studio. |
 | `bande.ps1`, `planche.ps1` | Assemblent une planche à partir d'un plan. |
 
-Codes : `52A-patin`, `52C-catenaire`, `54B-croc`, `54C-azote`, `55C-bonbonne`, `57B-chalumeau`, `58A-gyroscope`. Chalumeau et Gyroscope ont une version améliorée, réglée dans la table `amelioree` du même module.
+Codes : `52A-patin`, `52C-catenaire`, `54B-croc`, `54C-azote`, `55C-bonbonne`, `58A-gyroscope`. Le Gyroscope a une version améliorée, réglée dans la table `amelioree` du même module.
 
 ## Ce qu'il faut autour
 
 Ces scripts ne marchent pas seuls. Ils attendent, dans la place :
 
-- les 9 modèles d'armes dans `ReplicatedStorage.ArmesSpeciales` (fabrication : `../roblox/`) ;
+- les 7 modèles d'armes dans `ReplicatedStorage.ArmesSpeciales` (fabrication : `../roblox/`) ;
 - leurs effets dans `ReplicatedStorage.Effets` (`../roblox/effets/`) ;
 - le module serveur `Survie.Speciales` (`../integration/scripts/`) ;
 - les mains du jeu LAST STAND (`ReplicatedStorage.FPS`), qui viennent du jeu lui-même.
@@ -77,5 +76,6 @@ Les chemins d'un plan sont relatifs au dossier du plan. `planche.ps1` les compl�
 
 - Les modules sont ceux du disque. Un module peut être en avance sur ce qui est sauvé dans la place d'essai.
 - Rien n'a été relancé dans Studio depuis ce dépôt.
+- Le Chalumeau (57B) a été abandonné par l'auteur le 29/12/2026 : son module, son journal et ses planches sont retirés. `CONSIGNES.md` le cite encore, et `commun/ArmesSpeciales.client.luau` a perdu ses deux noms d'affichage, retirés à la main.
 - Durées, recul, instant « prêt à tirer » : des propositions, pas des décisions.
 - `ESSAIS = true` en tête de `ArmesSpeciales.client.luau` (touches 0, 7, 8, titre vert) : à mettre à `false` avant une version jouable.

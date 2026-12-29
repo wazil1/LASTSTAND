@@ -1,5 +1,7 @@
 # Conversion vers Roblox : erreurs et difficultés rencontrées
 
+> **Note du 29/12/2026.** Le Chalumeau (57B, base et amélioré) a été abandonné par l'auteur et retiré du dépôt. Ce texte le cite encore, tel qu'il a été écrit : les fichiers `57B-…` dont il parle n'existent plus ici. Il reste six armes et sept modèles.
+
 > Écrit pendant la conversion, avant les essais dans Roblox Studio. « Rien n'a encore été testé dans Roblox » n'est plus vrai : l'état actuel est dans `../ETAT.md`.
 
 Écrit par l'agent Roblox. Essai complet fait sur l'Azote ; Croc cuit, Gyroscope et Caténaire en préparation, Patin en pause. Rien n'a encore été testé dans Roblox même : les images comparées viennent de Blender.

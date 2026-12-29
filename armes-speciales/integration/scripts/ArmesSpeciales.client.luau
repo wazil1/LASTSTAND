@@ -18,7 +18,7 @@ local Gants = require(Anim:WaitForChild("Gants"))
 local ESSAIS = true -- touches 0, 7, 8 et ligne d'aide : a mettre a false avant toute version jouable
 local NOMS = {
 	["52A-patin"] = "PATIN", ["52C-catenaire"] = "CATENAIRE", ["54B-croc"] = "CROC", ["54C-azote"] = "AZOTE",
-	["55C-bonbonne"] = "BONBONNE", ["57B-chalumeau"] = "CHALUMEAU", ["57B-chalumeau-amelioree"] = "CHALUMEAU +",
+	["55C-bonbonne"] = "BONBONNE",
 	["58A-gyroscope"] = "GYROSCOPE", ["58A-gyroscope-amelioree"] = "GYROSCOPE +",
 }
 

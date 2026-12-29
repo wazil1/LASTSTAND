@@ -1,5 +1,7 @@
 # Brancher les effets de toutes les armes dans EssaiArme
 
+> **Note du 29/12/2026.** Le Chalumeau (57B, base et amélioré) a été abandonné par l'auteur et retiré du dépôt. Ce texte le cite encore, tel qu'il a été écrit : les fichiers `57B-…` dont il parle n'existent plus ici. Il reste six armes et sept modèles.
+
 Préparé puis essayé en jeu le 27/12/2026 : les 9 armes sont `prete = true`, une fiche par arme dans ce dossier. La table des options est dans `Branchement.luau`, copiée dans `ServerStorage.Effets.Branchement`.
 
 ## Pour le chef

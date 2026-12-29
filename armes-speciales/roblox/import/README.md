@@ -7,7 +7,7 @@ Lire d'abord `../ACCES-ROBLOX.md` : les fichiers déjà envoyés sont privés et
 | Fichier | Rôle |
 |---|---|
 | `<code>/` | un dossier par modèle : `.fbx`, `manifeste.json`, `manifeste.luau` |
-| `images/` | les 299 images, nommées par les fiches |
+| `images/` | les 273 images, nommées par les fiches |
 | `Montage.luau` | **le script de montage** : matières, transparence, points d'attache, articulations ; `monter` puis `verifier` |
 | `Reglages.luau` | réglages de lumière trouvés à l'œil dans Studio. Ne contient que le Gyroscope : les autres armes restent à régler |
 | `Vitrine.luau` | même éclairage et même cadrage pour toutes les armes, pour les comparer aux images validées |

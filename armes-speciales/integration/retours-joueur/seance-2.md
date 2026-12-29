@@ -1,5 +1,7 @@
 # Retour joueur — séance 2 (27/12/2026) : les armes spéciales dans le jeu
 
+> **Note du 29/12/2026.** Le Chalumeau (57B, base et amélioré) a été abandonné par l'auteur et retiré du dépôt. Ce texte le cite encore, tel qu'il a été écrit : les fichiers `57B-…` dont il parle n'existent plus ici. Il reste six armes et sept modèles.
+
 Copie `LASTSTAND-copie.rbxl`, Cap Azur, une partie de 7 min en mode d'essai (touche 9), 10 éliminations, puis mort volontaire arme spéciale en main. Captures : `seance-2-captures/`.
 
 ## Limites de mon test

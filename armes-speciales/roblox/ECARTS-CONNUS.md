@@ -14,8 +14,6 @@ Toutes les comparaisons ont été faites dans Blender. Rien n'a encore été vu 
 | 52C Caténaire | 40 622 | 36 | `52C-catenaire.fbx`, 2,6 Mo, 00:17 | 32, 27,8 Mo | 00:17 |
 | 54B Croc | 42 432 | 26 | `54B-croc.fbx`, 2,6 Mo, 01:45 | 54, 26,8 Mo | 01:45 |
 | 54C Azote | 35 102 | 17 | `54C-azote.fbx`, 2,4 Mo, 23:58 | 39, 25,5 Mo | 23:58 |
-| 57B Chalumeau | 23 544 | 22 | `57B-chalumeau.fbx`, 1,8 Mo, 01:48 | 18, 4,6 Mo | 01:48 |
-| 57B Chalumeau amélioré | 23 544 | 22 | `57B-chalumeau-amelioree.fbx`, 1,8 Mo, 01:48 | 18, 4,8 Mo | 01:48 |
 | 58A Gyroscope | 34 904 | 39 | `58A-gyroscope.fbx`, 2,4 Mo, 01:49 | 38, 23,2 Mo | 01:49 |
 | 58A Gyroscope amélioré | 34 904 | 39 | `58A-gyroscope-amelioree.fbx`, 2,4 Mo, 01:49 | 43, 23,2 Mo | 01:49 |
 | 55C Bonbonne | 44 266 | 28 | `55C-bonbonne.fbx`, 3,0 Mo, 00:36 | 46, 21,8 Mo | 00:36 |
@@ -57,23 +55,6 @@ Toutes les comparaisons ont été faites dans Blender. Rien n'a encore été vu 
   - Pointes de la bouche : gravure moins marquée à gauche que sur l'image validée.
   - Numéro « 54 » de la crosse en partie caché et moins net.
   - Glace sans réfraction : couleur et transparence peintes.
-
-## 57B Chalumeau
-
-- **À prendre :** `roblox/import/57B-chalumeau/` (modèle, `manifeste.json`, `manifeste.luau`) et les images que la fiche nomme dans `roblox/import/images/`.
-- **Vu par l'utilisateur :** profil et côté gauche, juste avant la dernière retouche (« 57 » des bouteilles).
-- **Écarts connus :**
-  - Feu un peu plus lisse que l'original.
-  - Aucune image validée du côté gauche pour cette version : comparée au rendu de l'original.
-  - Vue joueur jamais comparée.
-
-## 57B Chalumeau amélioré
-
-- **À prendre :** `roblox/import/57B-chalumeau-amelioree/` (modèle, `manifeste.json`, `manifeste.luau`) et les images que la fiche nomme dans `roblox/import/images/`.
-- **Vu par l'utilisateur :** profil et côté gauche de cette version.
-- **Écarts connus :**
-  - Mêmes remarques que la version de base.
-  - Mêmes formes que la version de base, mais son propre modèle : les volets ont un dépliage différent. Ne pas réutiliser le modèle de base.
 
 ## 58A Gyroscope
 

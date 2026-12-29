@@ -1,6 +1,6 @@
 # LAST STAND · Armes spéciales
 
-Sept armes spéciales pour **LAST STAND**, un jeu de tir de survie par vagues sur Roblox. Chaque arme est dessinée dans Blender par un script Python, puis convertie en modèle léger pour Roblox, avec ses effets de tir.
+Six armes spéciales pour **LAST STAND**, un jeu de tir de survie par vagues sur Roblox. Chaque arme est dessinée dans Blender par un script Python, puis convertie en modèle léger pour Roblox, avec ses effets de tir.
 
 **Les armes sont à l'essai dans une copie du jeu, pas dans le jeu publié.** On peut les sortir, tirer et tuer des ennemis en mission ; elles ne sont pas encore dans le menu Équipement (dossier [integration/](integration/)). Le jeu lui-même est dans les [versions publiées](https://github.com/wazil1/LASTSTAND/releases) du dépôt.
 
@@ -18,7 +18,7 @@ Ce dossier est fait pour être repris par quelqu'un qui n'a pas suivi le travail
 
 Un mot inconnu (`hero`, atlas, cuisson, recette, « idées », LS 52A...) : [GLOSSAIRE.md](GLOSSAIRE.md).
 
-## Les sept armes
+## Les six armes
 
 | Code | Arme | Élément | En une phrase | Triangles (Roblox) | Pièces |
 |---|---|---|---|---|---|
@@ -27,10 +27,11 @@ Un mot inconnu (`hero`, atlas, cuisson, recette, « idées », LS 52A...) : [GLO
 | 54B | [Croc](armes/54B-croc/) | gel | deux canons, un croc de boucher, une main gelée dans un tambour de glace | 42 432 | 26 |
 | 54C | [Azote](armes/54C-azote/) | givre | lance à azote liquide, pointe de glace | 35 102 | 17 |
 | 55C | [Bonbonne](armes/55C-bonbonne/) | acide | sarbacane de bronze à tête de vipère | 44 266 | 28 |
-| 57B | [Chalumeau](armes/57B-chalumeau/) | feu | réacteur monobloc qui crache une flamme ; deux aspects | 23 544 | 22 |
 | 58A | [Gyroscope](armes/58A-gyroscope/) | gravité | arme de poing à trou noir ; deux aspects | 34 904 | 39 |
 
-Les sept dessins sont validés par l'auteur. Chalumeau et Gyroscope ont un aspect de base et un aspect amélioré, soit **neuf modèles Roblox**.
+Les six dessins sont validés par l'auteur. Le Gyroscope a un aspect de base et un aspect amélioré, soit **sept modèles Roblox**.
+
+Une septième arme, le Chalumeau (57B, feu), a été abandonnée par l'auteur le 29/12/2026 et retirée du dépôt. Les journaux des séances passées (`integration/ETAT.md`, `integration/retours-joueur/`, `animations/CONSIGNES.md`, `roblox/studio/`) la citent encore, avec des fichiers `57B-…` qui n'existent plus ici.
 
 ## Carte des dossiers
 
@@ -43,7 +44,7 @@ Les sept dessins sont validés par l'auteur. Chalumeau et Gyroscope ont un aspec
 | `roblox/outils/` | la chaîne de conversion Blender vers Roblox | `README.md` |
 | `roblox/import/` | ce qu'on met dans Roblox : modèles `.fbx`, fiches, images, script de montage | `README.md` |
 | `roblox/effets/` | effets de tir et lueurs, un module Luau par arme | `README.md` |
-| `roblox/studio/` | montage des neuf modèles dans Roblox Studio, notes brutes : fiches par arme, captures, réglages de lumière, rapport de contrôle | `README.md` |
+| `roblox/studio/` | montage des modèles dans Roblox Studio, notes brutes : fiches par arme, captures, réglages de lumière, rapport de contrôle | `README.md` |
 | `integration/` | les armes à l'essai dans une copie du jeu : journal, scripts ajoutés au jeu, retours d'un testeur, captures | `README.md` |
 | `animations/` | mains et gestes à la première personne : moteur commun, un module par arme, journal des choix, planches | `README.md` |
 

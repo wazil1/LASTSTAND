@@ -29,7 +29,6 @@ Ces règles viennent des décisions de l'auteur du projet et des erreurs déjà 
 | 54B Croc | Le croc avant est fixe, une branche de chaque côté, **rien devant les canons**. Les mains gelées du tambour doivent être lisibles des deux côtés |
 | 54C Azote | La poignée avant est fixe et penche, le bas vers le tireur. Peu de cristaux |
 | 55C Bonbonne | C'est une **sarbacane** : ni poignée, ni détente, ni crosse. La vipère de la bouteille doit rester lisible en vue joueur. La gueule de vipère est la vedette |
-| 57B Chalumeau | Une seule forme ronde, tout encastré. Version de base : métal gris, **seul le feu est coloré**. Une trappe vissée remplace le ventilateur refusé |
 | 58A Gyroscope | Arme de poing à **une main** : ni crosse, ni prise avant. Les griffes sont d'un seul tenant avec les barres de la roue et **ne tournent pas**. La roue et son trou noir sont la vedette |
 
 Les textes gravés (« 750 V », « 57 », « AZOTE », « HALLES N°3 », « DANGER DE MORT ») se lisent à l'endroit des deux côtés : ne jamais fabriquer un côté par simple miroir.

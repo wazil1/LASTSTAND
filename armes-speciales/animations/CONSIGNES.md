@@ -1,5 +1,7 @@
 # Animations des armes spéciales : consignes communes
 
+> **Note du 29/12/2026.** Le Chalumeau (57B, base et amélioré) a été abandonné par l'auteur et retiré du dépôt. Ce texte le cite encore, tel qu'il a été écrit : les fichiers `57B-…` dont il parle n'existent plus ici. Il reste six armes et sept modèles.
+
 Pour les 7 discussions d'armes. Tenu par le chef Studio. À lire en entier avant de commencer.
 
 ## 0. PRIORITÉ (27/12, 20 h 20) : l'utilisateur choisit sur des CAPTURES PRISES EN JEU

@@ -1,5 +1,7 @@
 # Ce qui partirait sur Roblox
 
+> **Note du 29/12/2026.** Le Chalumeau (57B, base et amélioré) a été abandonné par l'auteur et retiré du dépôt. Ce texte le cite encore, tel qu'il a été écrit : les fichiers `57B-…` dont il parle n'existent plus ici. Il reste six armes et sept modèles.
+
 Liste arrêtée le 27/12/2026 à 00:25. **Rien n'est envoyé : accord de l'utilisateur attendu.** Un fichier absent de cette liste, ou modifié depuis, demande un nouvel accord.
 
 **Total : 8 modèles et 271 images, 181 Mo.** La Bonbonne n'est pas comprise. Une image partagée par deux armes n'est comptée qu'une fois.

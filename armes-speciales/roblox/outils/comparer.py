@@ -16,7 +16,7 @@ def miroir():
 def viser(sortie):      # meme studio, camera deplacee ensuite, sans flou
     p, v, foc = R.JOUEUR; arme.studio(Vector(c['cible']), [(Vector(c['cam']), 50, os.path.join(bpy.app.tempdir, 'jete.png'))], 1, (64, 36)); sc = bpy.context.scene; sc.cycles.samples = int(a[2]); sc.render.resolution_x, sc.render.resolution_y = L, H
     k = sc.camera; k.data.lens = foc; k.location = p; k.rotation_euler = (Vector(v)-Vector(p)).to_track_quat('-Z','Y').to_euler(); sc.render.filepath = sortie; bpy.ops.render.render(write_still=True)
-def tourner(sortie, ci, cam, foc, o):      # vue du cote gauche sans miroir : lumieres et fond passent derriere, comme dans 57B/arme.py
+def tourner(sortie, ci, cam, foc, o):      # vue du cote gauche sans miroir : lumieres et fond passent derriere, comme le faisait l'ancien 57B/arme.py (arme retiree)
     from mathutils import Matrix
     arme.studio(ci, [(cam, foc, os.path.join(bpy.app.tempdir, 'jete.png'))], 1, (64, 36)); sc = bpy.context.scene; sc.cycles.samples = int(a[2]); sc.render.resolution_x, sc.render.resolution_y = L, H
     T_ = Matrix.Translation(ci) @ Matrix.Rotation(np.pi, 4, 'Z') @ Matrix.Translation(-Vector(ci)); ob = [q for q in sc.objects if q.type == 'LIGHT' or (q.type == 'MESH' and q.data.materials and q.data.materials[0] and q.data.materials[0].name.startswith('fond'))]

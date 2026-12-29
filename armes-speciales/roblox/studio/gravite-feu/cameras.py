@@ -23,7 +23,7 @@ def cadrer(pts,d,marge=.90):
         u,v,w=rot(d); q=pts-(c+d); X=q@u/(q@w); Y=q@v/(q@w); c=c+u*(X.max()+X.min())/2*16+v*(Y.max()+Y.min())/2*16
     k=max((X.max()-X.min())/2/marge,(Y.max()-Y.min())/2*16/9/.72); return c,c+d,18/k
 R=sys.argv[1]
-for a in ('58A-gyroscope-amelioree','57B-chalumeau'):
+for a in ('58A-gyroscope-amelioree',):
     P=points(os.path.join(R,a,a+'.glb')); m=json.load(open(os.path.join(R,'import',a,'manifeste.json'),encoding='utf8')); cam=json.load(open(os.path.join(R,a,'camera.json')))
     print('==',a,'bornes brutes',P.min(0).round(3),P.max(0).round(3))
     # repere du glb : retrouve en comparant aux dimensions ; assembler.py exporte deja en repere Roblox X=-y Y=z Z=-x

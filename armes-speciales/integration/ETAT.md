@@ -1,5 +1,7 @@
 # LASTSTAND, copie de travail : état au 27/12/2026
 
+> **Note du 29/12/2026.** Le Chalumeau (57B, base et amélioré) a été abandonné par l'auteur et retiré du dépôt. Ce texte le cite encore, tel qu'il a été écrit : les fichiers `57B-…` dont il parle n'existent plus ici. Il reste six armes et sept modèles.
+
 Étape 1 (le jeu tourne sur la copie) : faite. Étape 2 (les 9 armes spéciales dans la copie) : faite en version d'essai, voir « Armes spéciales : ce qui est en place » à la fin, avec ses écarts.
 
 ## D'où vient cette version

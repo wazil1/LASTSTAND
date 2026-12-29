@@ -20,8 +20,6 @@ local REGLAGES = {
 	["54B-croc"] = { genre = "rayon", degats = 160, portee = 120, cadence = 0.4, chargeur = 8, recharge = 2.6 },
 	["54C-azote"] = { genre = "rayon", degats = 70, portee = 200, cadence = 0.3, chargeur = 12, recharge = 2, gel = 4 },
 	["55C-bonbonne"] = { genre = "rayon", degats = 45, portee = 180, cadence = 0.5, chargeur = 16, recharge = 2.4, venin = 12, dureeVenin = 5 },
-	["57B-chalumeau"] = { genre = "cone", degats = 14, portee = 30, angle = 18, cadence = 0.1, chargeur = 200, recharge = 3 },
-	["57B-chalumeau-amelioree"] = { genre = "cone", degats = 22, portee = 38, angle = 20, cadence = 0.1, chargeur = 300, recharge = 3 },
 	["58A-gyroscope"] = { genre = "rayon", degats = 90, portee = 250, cadence = 0.4, chargeur = 8, recharge = 2, zone = 10, partZone = 0.6 },
 	["58A-gyroscope-amelioree"] = { genre = "rayon", degats = 140, portee = 250, cadence = 0.4, chargeur = 12, recharge = 2, zone = 16, partZone = 0.6 },
 }

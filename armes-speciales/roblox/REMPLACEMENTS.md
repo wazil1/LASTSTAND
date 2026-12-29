@@ -15,15 +15,6 @@ Modèles, pièces, pivots et dépliage inchangés : ne renvoyer que les images. 
 | `54B_tuyaux_normale_ddcee76fceae.png` | `54B_tuyaux_normale_a14bbfd1e937.png` | 237991 |
 | `54B_tuyaux_rugosite_77188e2b0d9a.png` | `54B_tuyaux_rugosite_13889af6fb5e.png` | 97007 |
 
-## 57B-chalumeau (mêmes images pour la version améliorée)
-
-| Ancienne | Nouvelle | Octets |
-|---|---|---|
-| `57B_details_couleur_4b3d3ea1c649.png` | `57B_details_couleur_613043413e8c.png` | 962099 |
-| `57B_details_metal_a0c8334f6dab.png` | `57B_details_metal_d0aeec18dc8a.png` | 10418 |
-| `57B_details_normale_bba76847df2c.png` | `57B_details_normale_bf2b9c71ea35.png` | 386550 |
-| `57B_details_rugosite_1023fd64e897.png` | `57B_details_rugosite_0641af7bcc7e.png` | 131214 |
-
 ## 58A-gyroscope
 
 | Ancienne | Nouvelle | Octets |
